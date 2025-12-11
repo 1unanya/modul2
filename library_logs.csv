@@ -1,0 +1,5001 @@
+student_id,timestamp,action,category,resource_name
+1052,2025-12-02,login,Math,
+1083,2025-11-26,view,Physics,Mechanics
+1024,2025-09-03,view,Physics,Mechanics
+1030,2025-10-08,view,Physics,General Physics
+1076,2025-10-28,download,CS,Python Basics
+1091,2025-10-29,view,CS,Algorithms
+1062,2025-11-01,login,CS,
+1055,2025-11-03,download,Physics,General Physics
+1021,2025-11-12,view,Physics,Mechanics
+1014,2025-12-20,view,CS,Algorithms
+1044,2025-09-08,view,Physics,Mechanics
+1050,2025-12-05,view,Math,Calculus I
+1063,2025-09-18,login,Physics,
+1062,2025-12-15,view,Math,Calculus I
+1062,2025-10-10,login,History,
+1053,2025-09-24,view,CS,Python Basics
+1041,2025-09-29,login,CS,
+1071,2025-09-09,login,CS,
+1088,2025-11-02,login,History,
+1035,2025-10-05,login,CS,
+1041,2025-09-28,login,Math,
+1034,2025-10-03,view,CS,Python Basics
+1099,2025-10-14,search,Physics,
+1065,2025-12-08,login,History,
+1090,2025-09-14,download,Math,Statistics
+1090,2025-10-12,download,CS,Algorithms
+1052,2025-12-04,view,CS,Algorithms
+1029,2025-10-06,login,Math,
+1086,2025-09-28,login,Physics,
+1057,2025-09-06,download,CS,Data Science Intro
+1062,2025-11-14,view,CS,Python Basics
+1062,2025-12-06,search,CS,
+1077,2025-12-05,download,CS,Python Basics
+1097,2025-10-21,view,CS,Algorithms
+1032,2025-12-19,view,Physics,Mechanics
+1012,2025-10-09,download,CS,Python Basics
+1056,2025-11-20,view,Physics,Mechanics
+1054,2025-11-26,view,Physics,General Physics
+1002,2025-10-23,download,Physics,Mechanics
+1068,2025-10-25,login,CS,
+1038,2025-09-24,download,Physics,Mechanics
+1011,2025-12-08,view,CS,Python Basics
+1003,2025-09-20,view,CS,Data Science Intro
+1067,2025-09-19,view,CS,Python Basics
+1033,2025-10-10,view,Physics,General Physics
+1011,2025-12-17,login,Physics,
+1099,2025-09-07,search,Physics,
+1060,2025-12-22,view,Physics,General Physics
+1032,2025-09-09,view,History,History of Ukraine
+1003,2025-09-20,login,History,
+1024,2025-11-14,login,History,
+1084,2025-12-24,search,CS,
+1082,2025-11-05,search,Math,
+1041,2025-11-30,download,CS,Algorithms
+1067,2025-09-17,view,Math,Statistics
+1086,2025-09-22,view,Physics,General Physics
+1051,2025-10-24,login,CS,
+1021,2025-09-30,search,Math,
+1097,2025-11-08,view,CS,Algorithms
+1064,2025-10-19,view,Physics,Mechanics
+1093,2025-10-16,login,CS,
+1037,2025-09-24,view,Math,Statistics
+1099,2025-10-30,login,CS,
+1085,2025-10-02,login,CS,
+1018,2025-09-25,view,Physics,General Physics
+1046,2025-09-24,view,Math,Statistics
+1066,2025-09-27,view,CS,Python Basics
+1009,2025-10-13,login,Math,
+1042,2025-09-26,login,Physics,
+1013,2025-10-30,download,Math,Calculus I
+1020,2025-11-04,view,CS,Data Science Intro
+1076,2025-12-01,view,Math,Linear Algebra
+1051,2025-09-25,view,Physics,Mechanics
+1058,2025-10-28,view,CS,Data Science Intro
+1015,2025-10-24,download,CS,Python Basics
+1060,2025-12-06,view,CS,Data Science Intro
+1047,2025-12-19,view,Physics,Mechanics
+1030,2025-09-19,login,CS,
+1092,2025-10-28,view,CS,Python Basics
+1062,2025-09-23,download,Math,Calculus I
+1058,2025-09-01,download,CS,Data Science Intro
+1048,2025-11-28,search,CS,
+1016,2025-10-31,login,Math,
+1022,2025-12-11,download,CS,Data Science Intro
+1057,2025-09-29,view,CS,Python Basics
+1094,2025-12-04,download,CS,Python Basics
+1039,2025-12-09,download,CS,Data Science Intro
+1069,2025-12-09,view,Math,Linear Algebra
+1096,2025-09-01,download,Math,Statistics
+1002,2025-12-19,download,CS,Python Basics
+1033,2025-10-31,download,Physics,General Physics
+1065,2025-10-03,search,CS,
+1029,2025-09-13,view,CS,Python Basics
+1035,2025-11-26,view,CS,Data Science Intro
+1074,2025-11-29,view,CS,Algorithms
+1068,2025-10-28,search,Math,
+1029,2025-10-06,download,Physics,Mechanics
+1010,2025-12-02,login,CS,
+1082,2025-12-23,login,Math,
+1012,2025-12-22,login,CS,
+1017,2025-12-15,view,CS,Algorithms
+1049,2025-12-09,login,CS,
+1071,2025-09-28,login,Physics,
+1083,2025-12-20,view,Math,Statistics
+1085,2025-12-15,login,CS,
+1042,2025-10-28,view,Math,Calculus I
+1035,2025-11-26,download,History,World History
+1076,2025-09-09,login,Math,
+1007,2025-10-16,login,CS,
+1050,2025-09-27,login,CS,
+1037,2025-10-08,login,CS,
+1065,2025-11-25,login,Physics,
+1089,2025-10-15,login,CS,
+1031,2025-09-19,login,Math,
+1091,2025-11-13,login,CS,
+1067,2025-10-15,view,CS,Data Science Intro
+1020,2025-12-08,login,Math,
+1092,2025-11-01,download,CS,Python Basics
+1056,2025-10-03,view,Physics,Mechanics
+1045,2025-10-02,download,CS,Data Science Intro
+1085,2025-11-14,login,CS,
+1019,2025-09-20,view,CS,Python Basics
+1014,2025-09-15,download,Math,Linear Algebra
+1003,2025-09-16,login,Physics,
+1074,2025-12-05,view,CS,Python Basics
+1008,2025-12-07,view,Math,Calculus I
+1041,2025-12-21,view,CS,Python Basics
+1084,2025-11-16,search,CS,
+1046,2025-10-05,login,Physics,
+1069,2025-10-17,login,CS,
+1030,2025-12-04,view,CS,Python Basics
+1018,2025-12-10,download,CS,Data Science Intro
+1059,2025-09-27,download,CS,Python Basics
+1099,2025-09-01,view,CS,Python Basics
+1069,2025-12-02,download,History,World History
+1074,2025-11-13,view,CS,Python Basics
+1001,2025-10-21,view,CS,Python Basics
+1032,2025-10-04,view,CS,Data Science Intro
+1034,2025-10-24,login,Math,
+1012,2025-11-04,download,Math,Linear Algebra
+1057,2025-09-17,view,CS,Algorithms
+1085,2025-09-14,login,CS,
+1038,2025-11-03,view,CS,Data Science Intro
+1082,2025-09-30,download,CS,Data Science Intro
+1052,2025-10-08,download,Physics,Mechanics
+1051,2025-11-20,login,CS,
+1056,2025-09-17,download,CS,Python Basics
+1034,2025-09-06,download,CS,Algorithms
+1043,2025-12-14,view,CS,Algorithms
+1075,2025-09-16,search,CS,
+1056,2025-09-25,login,CS,
+1093,2025-10-02,view,CS,Algorithms
+1021,2025-09-05,view,CS,Data Science Intro
+1021,2025-11-09,view,CS,Data Science Intro
+1046,2025-10-04,view,CS,Algorithms
+1073,2025-09-26,login,Math,
+1056,2025-12-03,view,CS,Python Basics
+1008,2025-12-19,view,CS,Data Science Intro
+1014,2025-11-29,login,Math,
+1002,2025-12-18,view,CS,Algorithms
+1023,2025-12-12,login,CS,
+1015,2025-11-03,view,CS,Data Science Intro
+1039,2025-10-27,login,CS,
+1044,2025-09-25,login,Math,
+1068,2025-09-10,login,CS,
+1100,2025-12-14,login,CS,
+1083,2025-10-12,view,CS,Data Science Intro
+1064,2025-12-07,download,CS,Python Basics
+1033,2025-10-23,view,CS,Algorithms
+1004,2025-12-03,view,CS,Algorithms
+1009,2025-09-03,download,CS,Algorithms
+1006,2025-11-05,download,Physics,General Physics
+1006,2025-12-05,search,Physics,
+1079,2025-11-14,download,CS,Python Basics
+1070,2025-09-26,view,CS,Python Basics
+1020,2025-11-30,search,CS,
+1037,2025-09-11,login,CS,
+1003,2025-10-03,view,CS,Python Basics
+1023,2025-09-10,login,CS,
+1002,2025-11-23,view,Math,Calculus I
+1009,2025-11-14,download,Math,Statistics
+1094,2025-12-11,download,Physics,General Physics
+1009,2025-10-04,view,CS,Data Science Intro
+1060,2025-11-03,login,Physics,
+1014,2025-10-30,view,CS,Python Basics
+1083,2025-11-17,download,CS,Python Basics
+1042,2025-11-28,search,CS,
+1014,2025-10-02,download,CS,Algorithms
+1063,2025-09-15,download,CS,Algorithms
+1066,2025-11-17,view,CS,Algorithms
+1051,2025-11-09,login,Math,
+1072,2025-10-12,view,History,World History
+1033,2025-12-03,login,History,
+1027,2025-10-25,view,CS,Data Science Intro
+1010,2025-09-05,login,CS,
+1038,2025-09-13,view,Physics,Mechanics
+1052,2025-10-26,download,Math,Calculus I
+1047,2025-11-07,login,History,
+1095,2025-12-03,login,Math,
+1020,2025-09-11,login,CS,
+1006,2025-11-11,download,CS,Algorithms
+1012,2025-11-29,download,Math,Calculus I
+1097,2025-12-10,login,Math,
+1068,2025-09-05,login,History,
+1092,2025-10-01,search,CS,
+1029,2025-11-17,login,Physics,
+1023,2025-09-01,view,Physics,Mechanics
+1036,2025-10-24,login,CS,
+1054,2025-10-25,view,Math,Statistics
+1073,2025-10-23,view,Physics,General Physics
+1026,2025-10-11,view,CS,Data Science Intro
+1075,2025-10-08,view,CS,Data Science Intro
+1091,2025-09-17,download,CS,Algorithms
+1051,2025-10-24,view,CS,Data Science Intro
+1088,2025-10-03,view,Math,Linear Algebra
+1026,2025-09-28,view,Math,Calculus I
+1084,2025-12-14,download,CS,Python Basics
+1049,2025-11-10,download,CS,Algorithms
+1051,2025-10-26,login,CS,
+1029,2025-10-19,view,CS,Algorithms
+1018,2025-09-01,login,CS,
+1066,2025-12-05,login,CS,
+1008,2025-09-29,view,History,History of Ukraine
+1074,2025-11-22,search,CS,
+1087,2025-10-25,view,History,World History
+1008,2025-11-04,download,CS,Algorithms
+1059,2025-11-11,view,History,World History
+1051,2025-12-07,view,CS,Data Science Intro
+1032,2025-10-16,login,CS,
+1037,2025-10-24,view,CS,Data Science Intro
+1007,2025-11-13,view,CS,Algorithms
+1019,2025-10-06,search,History,
+1001,2025-10-17,search,CS,
+1002,2025-11-06,download,CS,Python Basics
+1037,2025-10-08,login,CS,
+1053,2025-10-14,view,Physics,Mechanics
+1024,2025-11-20,login,CS,
+1087,2025-12-18,download,History,History of Ukraine
+1025,2025-12-12,search,CS,
+1026,2025-10-28,login,Math,
+1037,2025-11-14,login,Math,
+1042,2025-12-01,download,Math,Linear Algebra
+1076,2025-11-26,view,CS,Algorithms
+1057,2025-10-01,login,Math,
+1012,2025-12-06,download,Physics,General Physics
+1092,2025-11-01,download,CS,Data Science Intro
+1065,2025-10-21,view,History,World History
+1021,2025-09-11,view,CS,Python Basics
+1059,2025-10-09,search,Physics,
+1055,2025-12-21,login,CS,
+1036,2025-12-20,download,CS,Data Science Intro
+1098,2025-11-12,login,CS,
+1073,2025-10-10,login,CS,
+1043,2025-12-06,view,CS,Algorithms
+1094,2025-12-18,view,Physics,General Physics
+1061,2025-09-17,login,CS,
+1047,2025-09-12,download,Physics,Mechanics
+1095,2025-09-21,login,History,
+1080,2025-11-09,login,Physics,
+1012,2025-09-15,search,CS,
+1026,2025-10-17,view,Math,Calculus I
+1023,2025-09-26,download,Physics,Mechanics
+1079,2025-09-07,view,Physics,Mechanics
+1059,2025-11-26,login,History,
+1039,2025-12-09,search,Math,
+1024,2025-12-12,view,Math,Linear Algebra
+1055,2025-11-26,view,CS,Python Basics
+1004,2025-12-12,search,Physics,
+1042,2025-12-17,view,Physics,Mechanics
+1013,2025-09-13,view,Physics,General Physics
+1039,2025-10-16,view,History,World History
+1062,2025-12-23,view,CS,Data Science Intro
+1025,2025-11-30,view,CS,Data Science Intro
+1030,2025-12-23,view,CS,Python Basics
+1053,2025-12-19,view,CS,Algorithms
+1037,2025-10-31,view,Math,Statistics
+1056,2025-11-02,login,CS,
+1077,2025-12-07,login,CS,
+1020,2025-12-20,login,CS,
+1098,2025-10-27,view,CS,Algorithms
+1006,2025-09-05,view,Physics,General Physics
+1009,2025-12-16,view,CS,Data Science Intro
+1082,2025-11-01,login,Physics,
+1099,2025-12-14,view,Physics,General Physics
+1098,2025-09-11,login,CS,
+1092,2025-09-29,login,Physics,
+1076,2025-10-12,login,Math,
+1005,2025-09-11,view,CS,Algorithms
+1038,2025-11-11,search,CS,
+1018,2025-11-09,login,CS,
+1028,2025-11-08,login,CS,
+1045,2025-12-18,login,CS,
+1098,2025-10-10,download,CS,Data Science Intro
+1088,2025-09-19,login,CS,
+1059,2025-10-29,view,CS,Python Basics
+1089,2025-10-23,search,Math,
+1038,2025-10-30,view,Physics,Mechanics
+1031,2025-09-23,view,Physics,General Physics
+1030,2025-10-09,view,Physics,Mechanics
+1077,2025-12-02,view,CS,Algorithms
+1017,2025-12-13,search,Math,
+1035,2025-12-21,login,Math,
+1096,2025-12-14,login,CS,
+1068,2025-09-20,search,CS,
+1091,2025-11-03,login,CS,
+1010,2025-11-04,view,CS,Data Science Intro
+1050,2025-09-14,login,Physics,
+1036,2025-12-11,view,CS,Data Science Intro
+1079,2025-10-02,login,Math,
+1026,2025-12-07,login,CS,
+1013,2025-12-14,login,Math,
+1032,2025-09-02,login,CS,
+1075,2025-09-27,login,Physics,
+1056,2025-12-14,download,Math,Linear Algebra
+1019,2025-10-27,download,CS,Data Science Intro
+1038,2025-09-15,login,CS,
+1025,2025-09-24,view,Physics,Mechanics
+1027,2025-11-11,view,CS,Python Basics
+1053,2025-09-08,login,Physics,
+1071,2025-09-03,login,CS,
+1024,2025-10-30,login,CS,
+1015,2025-09-25,view,Math,Linear Algebra
+1084,2025-12-15,download,CS,Data Science Intro
+1002,2025-11-27,download,Physics,General Physics
+1072,2025-09-21,view,CS,Data Science Intro
+1095,2025-10-08,view,Math,Calculus I
+1041,2025-09-08,login,History,
+1041,2025-09-17,view,Math,Statistics
+1080,2025-10-24,search,History,
+1074,2025-10-10,view,CS,Data Science Intro
+1097,2025-10-03,login,CS,
+1077,2025-09-26,view,CS,Algorithms
+1090,2025-10-16,search,Physics,
+1044,2025-10-19,login,CS,
+1006,2025-09-09,login,CS,
+1032,2025-10-11,login,Physics,
+1050,2025-12-14,login,CS,
+1084,2025-11-19,download,Physics,Mechanics
+1003,2025-10-11,view,CS,Data Science Intro
+1012,2025-11-26,search,CS,
+1019,2025-10-25,download,History,World History
+1053,2025-10-25,view,CS,Data Science Intro
+1018,2025-11-22,view,Physics,General Physics
+1059,2025-09-03,view,CS,Python Basics
+1093,2025-10-24,view,CS,Python Basics
+1094,2025-11-24,login,History,
+1020,2025-10-07,view,CS,Data Science Intro
+1049,2025-10-21,download,CS,Python Basics
+1098,2025-12-01,login,Math,
+1058,2025-09-12,view,CS,Python Basics
+1015,2025-12-06,login,Physics,
+1087,2025-10-12,view,Physics,General Physics
+1037,2025-11-08,view,CS,Data Science Intro
+1060,2025-12-06,view,Math,Linear Algebra
+1017,2025-11-28,login,CS,
+1005,2025-11-04,login,CS,
+1045,2025-09-23,download,CS,Algorithms
+1014,2025-11-19,download,CS,Data Science Intro
+1001,2025-09-05,view,Math,Calculus I
+1057,2025-11-03,view,CS,Algorithms
+1037,2025-10-17,search,CS,
+1044,2025-10-26,download,Physics,Mechanics
+1061,2025-09-20,view,CS,Algorithms
+1037,2025-09-20,view,Math,Statistics
+1070,2025-12-04,view,Math,Linear Algebra
+1020,2025-10-23,download,Math,Linear Algebra
+1098,2025-11-28,search,Physics,
+1095,2025-10-26,download,CS,Data Science Intro
+1084,2025-09-23,view,CS,Data Science Intro
+1008,2025-12-23,login,CS,
+1005,2025-12-20,search,Physics,
+1090,2025-10-13,search,CS,
+1017,2025-09-26,login,Math,
+1076,2025-11-30,login,Math,
+1033,2025-09-01,view,Math,Calculus I
+1048,2025-11-08,download,CS,Data Science Intro
+1064,2025-11-09,view,Physics,General Physics
+1048,2025-09-13,login,Math,
+1075,2025-11-07,search,History,
+1004,2025-12-01,login,History,
+1083,2025-12-23,view,Math,Calculus I
+1015,2025-11-04,view,CS,Python Basics
+1019,2025-10-30,download,Math,Calculus I
+1035,2025-10-14,view,Math,Linear Algebra
+1078,2025-11-13,login,Math,
+1085,2025-09-26,login,Physics,
+1028,2025-12-11,view,Math,Statistics
+1044,2025-12-15,download,History,History of Ukraine
+1043,2025-12-10,view,Math,Statistics
+1025,2025-10-06,login,CS,
+1021,2025-09-13,view,CS,Python Basics
+1068,2025-12-13,view,Physics,General Physics
+1008,2025-09-16,view,History,History of Ukraine
+1049,2025-11-16,download,CS,Algorithms
+1007,2025-12-06,download,History,History of Ukraine
+1042,2025-10-31,view,Physics,Mechanics
+1007,2025-10-24,download,CS,Data Science Intro
+1047,2025-09-13,search,Physics,
+1086,2025-12-01,view,Math,Linear Algebra
+1042,2025-11-11,login,Math,
+1091,2025-10-07,view,History,History of Ukraine
+1060,2025-10-09,search,CS,
+1036,2025-11-13,download,Math,Statistics
+1049,2025-11-30,view,CS,Python Basics
+1015,2025-10-05,search,Math,
+1010,2025-11-12,view,Math,Linear Algebra
+1025,2025-09-02,view,Math,Linear Algebra
+1067,2025-10-12,download,History,World History
+1075,2025-12-13,view,History,History of Ukraine
+1032,2025-10-09,login,CS,
+1097,2025-10-06,view,CS,Algorithms
+1070,2025-10-11,search,CS,
+1060,2025-09-02,search,CS,
+1032,2025-09-21,view,Math,Statistics
+1044,2025-10-28,view,Math,Statistics
+1044,2025-09-02,view,Physics,General Physics
+1030,2025-09-08,download,CS,Python Basics
+1077,2025-12-24,view,CS,Data Science Intro
+1055,2025-09-16,view,CS,Algorithms
+1016,2025-09-30,view,CS,Data Science Intro
+1005,2025-11-23,login,Math,
+1030,2025-09-21,view,CS,Algorithms
+1032,2025-10-03,search,Math,
+1098,2025-09-14,view,CS,Python Basics
+1066,2025-12-14,login,Math,
+1075,2025-11-06,view,CS,Data Science Intro
+1055,2025-09-06,login,CS,
+1086,2025-10-30,login,CS,
+1049,2025-10-12,download,Math,Linear Algebra
+1088,2025-12-05,view,CS,Data Science Intro
+1073,2025-09-15,download,CS,Data Science Intro
+1035,2025-11-21,login,Math,
+1010,2025-09-25,download,CS,Python Basics
+1036,2025-12-13,login,Physics,
+1052,2025-09-03,login,Physics,
+1013,2025-12-07,view,CS,Python Basics
+1060,2025-09-12,login,CS,
+1013,2025-10-01,download,CS,Algorithms
+1006,2025-10-02,view,Math,Statistics
+1083,2025-10-01,view,History,History of Ukraine
+1089,2025-09-02,download,History,World History
+1056,2025-11-18,login,CS,
+1099,2025-09-21,view,CS,Algorithms
+1007,2025-11-19,search,Math,
+1004,2025-12-12,view,CS,Python Basics
+1052,2025-10-06,download,CS,Algorithms
+1063,2025-11-01,search,CS,
+1027,2025-12-06,login,History,
+1055,2025-09-02,view,CS,Data Science Intro
+1079,2025-09-21,login,CS,
+1039,2025-09-05,view,CS,Data Science Intro
+1085,2025-10-23,login,Physics,
+1036,2025-11-20,view,Math,Statistics
+1021,2025-10-22,view,CS,Data Science Intro
+1068,2025-10-04,view,History,History of Ukraine
+1099,2025-12-05,view,Physics,General Physics
+1064,2025-09-17,search,Physics,
+1002,2025-10-30,view,CS,Data Science Intro
+1058,2025-10-30,login,Physics,
+1034,2025-09-08,login,Math,
+1079,2025-09-17,view,Math,Statistics
+1069,2025-10-02,login,CS,
+1008,2025-11-16,view,History,World History
+1051,2025-09-24,view,CS,Python Basics
+1058,2025-10-01,view,CS,Algorithms
+1083,2025-09-07,login,CS,
+1058,2025-09-05,download,Physics,Mechanics
+1064,2025-09-10,view,CS,Python Basics
+1095,2025-09-08,login,Math,
+1066,2025-11-18,view,CS,Data Science Intro
+1068,2025-11-17,view,Physics,General Physics
+1062,2025-12-03,view,Physics,Mechanics
+1013,2025-10-23,login,Math,
+1032,2025-12-07,view,Physics,General Physics
+1073,2025-09-25,view,Math,Linear Algebra
+1089,2025-12-19,view,CS,Data Science Intro
+1021,2025-12-22,login,CS,
+1047,2025-09-18,search,CS,
+1008,2025-10-16,login,History,
+1096,2025-11-14,view,History,World History
+1022,2025-12-01,view,CS,Algorithms
+1052,2025-09-27,login,CS,
+1023,2025-11-27,view,CS,Python Basics
+1061,2025-12-21,download,Math,Statistics
+1025,2025-12-10,download,CS,Python Basics
+1005,2025-09-03,login,CS,
+1096,2025-11-03,login,CS,
+1010,2025-09-21,login,Math,
+1027,2025-11-05,view,History,History of Ukraine
+1036,2025-11-25,login,Physics,
+1012,2025-11-20,view,History,World History
+1020,2025-11-14,login,Physics,
+1070,2025-10-26,download,CS,Algorithms
+1004,2025-09-20,login,CS,
+1026,2025-10-07,search,CS,
+1021,2025-11-13,search,CS,
+1057,2025-10-15,view,Math,Calculus I
+1014,2025-09-03,view,Math,Statistics
+1004,2025-09-24,search,Physics,
+1031,2025-10-30,login,CS,
+1083,2025-09-22,search,History,
+1058,2025-12-11,login,Math,
+1045,2025-12-09,login,CS,
+1063,2025-12-14,login,Physics,
+1045,2025-10-03,download,Math,Statistics
+1091,2025-09-15,download,Physics,General Physics
+1009,2025-11-29,download,CS,Python Basics
+1010,2025-10-20,view,History,History of Ukraine
+1070,2025-11-20,login,History,
+1019,2025-10-12,login,CS,
+1069,2025-12-19,login,CS,
+1005,2025-12-09,view,History,History of Ukraine
+1035,2025-09-01,login,CS,
+1041,2025-10-24,view,CS,Python Basics
+1031,2025-11-23,search,Physics,
+1030,2025-09-24,view,CS,Algorithms
+1035,2025-10-25,login,CS,
+1080,2025-09-16,login,CS,
+1077,2025-11-09,view,CS,Algorithms
+1084,2025-11-21,login,CS,
+1068,2025-10-20,download,CS,Algorithms
+1015,2025-11-21,login,Math,
+1088,2025-09-15,login,CS,
+1026,2025-12-13,login,Physics,
+1082,2025-11-08,search,CS,
+1088,2025-10-19,download,Physics,Mechanics
+1012,2025-10-31,view,CS,Algorithms
+1071,2025-11-25,download,Math,Calculus I
+1061,2025-12-10,view,History,World History
+1098,2025-11-09,view,Physics,Mechanics
+1085,2025-09-05,login,Physics,
+1066,2025-11-13,download,CS,Python Basics
+1039,2025-11-25,view,History,History of Ukraine
+1060,2025-10-29,download,CS,Algorithms
+1049,2025-11-03,view,Physics,Mechanics
+1068,2025-12-14,view,Physics,Mechanics
+1092,2025-09-14,view,CS,Data Science Intro
+1028,2025-09-26,download,Math,Linear Algebra
+1003,2025-11-11,view,CS,Algorithms
+1006,2025-10-09,search,Physics,
+1050,2025-10-13,login,Physics,
+1012,2025-11-13,view,CS,Python Basics
+1036,2025-12-22,search,CS,
+1082,2025-10-12,download,Math,Linear Algebra
+1007,2025-11-19,login,Physics,
+1040,2025-12-11,view,CS,Python Basics
+1032,2025-10-18,view,CS,Data Science Intro
+1019,2025-10-02,view,History,World History
+1016,2025-09-01,download,Physics,General Physics
+1030,2025-09-13,view,Physics,Mechanics
+1095,2025-10-29,view,CS,Python Basics
+1003,2025-12-06,login,CS,
+1005,2025-12-08,login,Physics,
+1050,2025-09-06,login,CS,
+1011,2025-11-05,login,CS,
+1085,2025-11-27,download,Physics,Mechanics
+1030,2025-11-29,view,CS,Data Science Intro
+1062,2025-10-03,view,CS,Python Basics
+1051,2025-10-17,view,Math,Statistics
+1048,2025-09-22,login,Physics,
+1094,2025-09-15,view,CS,Python Basics
+1016,2025-10-04,view,Math,Statistics
+1039,2025-11-09,login,CS,
+1072,2025-11-26,view,CS,Data Science Intro
+1025,2025-10-17,view,CS,Algorithms
+1057,2025-10-23,search,Physics,
+1076,2025-09-17,login,History,
+1077,2025-11-18,view,Physics,General Physics
+1091,2025-09-23,view,CS,Data Science Intro
+1038,2025-09-14,login,Math,
+1035,2025-09-19,login,CS,
+1084,2025-12-22,login,Physics,
+1087,2025-09-22,login,CS,
+1051,2025-09-03,login,Physics,
+1084,2025-10-15,login,History,
+1019,2025-10-17,download,CS,Python Basics
+1061,2025-10-06,view,CS,Python Basics
+1052,2025-11-28,login,CS,
+1059,2025-11-17,login,CS,
+1068,2025-12-08,view,CS,Algorithms
+1055,2025-09-16,view,History,History of Ukraine
+1012,2025-10-05,view,History,World History
+1021,2025-11-08,view,CS,Python Basics
+1073,2025-10-31,view,Physics,Mechanics
+1088,2025-12-12,search,CS,
+1054,2025-11-15,download,CS,Algorithms
+1026,2025-10-22,download,Math,Statistics
+1038,2025-09-20,login,Math,
+1055,2025-11-10,view,CS,Python Basics
+1067,2025-11-25,view,CS,Algorithms
+1055,2025-12-22,download,Physics,Mechanics
+1017,2025-10-31,download,CS,Algorithms
+1065,2025-10-27,view,CS,Data Science Intro
+1035,2025-10-18,view,CS,Python Basics
+1061,2025-12-16,view,CS,Python Basics
+1090,2025-10-09,login,Math,
+1062,2025-12-15,login,CS,
+1037,2025-10-19,search,CS,
+1051,2025-10-29,download,Physics,General Physics
+1064,2025-09-11,view,CS,Algorithms
+1046,2025-10-15,view,CS,Python Basics
+1012,2025-10-31,view,Physics,General Physics
+1092,2025-11-08,view,Math,Statistics
+1030,2025-12-16,search,Math,
+1066,2025-11-07,view,CS,Data Science Intro
+1019,2025-12-19,login,CS,
+1015,2025-10-11,login,Math,
+1074,2025-11-05,login,Math,
+1014,2025-11-21,view,CS,Algorithms
+1028,2025-09-03,login,CS,
+1002,2025-12-02,download,CS,Python Basics
+1041,2025-09-12,view,CS,Python Basics
+1079,2025-11-29,login,Physics,
+1095,2025-09-25,login,Math,
+1028,2025-09-21,search,CS,
+1099,2025-10-15,view,CS,Data Science Intro
+1030,2025-10-30,view,CS,Algorithms
+1028,2025-10-14,login,CS,
+1075,2025-10-18,view,CS,Data Science Intro
+1100,2025-10-03,download,Math,Calculus I
+1007,2025-11-07,view,History,World History
+1020,2025-09-19,view,Math,Statistics
+1043,2025-12-20,download,CS,Data Science Intro
+1064,2025-11-08,download,Physics,Mechanics
+1076,2025-12-03,view,Physics,Mechanics
+1088,2025-10-29,download,CS,Data Science Intro
+1027,2025-10-16,view,CS,Data Science Intro
+1051,2025-10-20,view,CS,Python Basics
+1030,2025-10-12,login,CS,
+1042,2025-12-05,search,Physics,
+1029,2025-11-16,search,CS,
+1017,2025-12-21,download,CS,Python Basics
+1013,2025-10-04,view,CS,Algorithms
+1051,2025-09-03,view,CS,Algorithms
+1085,2025-10-16,search,CS,
+1011,2025-11-30,download,CS,Algorithms
+1013,2025-12-03,download,Physics,Mechanics
+1082,2025-12-23,search,CS,
+1085,2025-09-08,view,CS,Data Science Intro
+1019,2025-11-03,download,Math,Linear Algebra
+1045,2025-10-17,login,CS,
+1011,2025-12-12,login,CS,
+1046,2025-09-12,login,Physics,
+1026,2025-10-18,view,History,History of Ukraine
+1055,2025-12-09,view,History,World History
+1027,2025-11-14,login,CS,
+1081,2025-10-21,login,CS,
+1092,2025-10-21,search,Math,
+1007,2025-12-08,view,CS,Python Basics
+1097,2025-12-05,view,CS,Python Basics
+1013,2025-10-17,search,Physics,
+1080,2025-12-21,login,Math,
+1042,2025-11-03,view,CS,Data Science Intro
+1041,2025-09-24,login,Math,
+1094,2025-10-17,login,CS,
+1026,2025-12-22,view,CS,Python Basics
+1037,2025-09-01,view,CS,Python Basics
+1060,2025-11-12,login,Physics,
+1066,2025-11-02,view,CS,Data Science Intro
+1078,2025-09-04,download,CS,Algorithms
+1072,2025-09-03,search,Math,
+1096,2025-10-04,view,CS,Data Science Intro
+1016,2025-11-05,view,Math,Linear Algebra
+1016,2025-12-11,view,CS,Algorithms
+1031,2025-10-04,view,Physics,Mechanics
+1055,2025-09-27,view,Math,Statistics
+1065,2025-09-17,search,Physics,
+1021,2025-09-19,view,Math,Linear Algebra
+1031,2025-11-20,login,Physics,
+1074,2025-09-10,login,Math,
+1020,2025-10-02,download,CS,Data Science Intro
+1053,2025-09-24,view,Math,Calculus I
+1059,2025-11-26,login,CS,
+1031,2025-11-17,login,Physics,
+1075,2025-12-14,view,CS,Python Basics
+1026,2025-09-18,view,History,World History
+1088,2025-10-20,download,CS,Python Basics
+1064,2025-09-29,login,Physics,
+1019,2025-09-09,login,CS,
+1100,2025-11-21,login,CS,
+1049,2025-11-09,view,Physics,General Physics
+1017,2025-10-28,view,Math,Statistics
+1089,2025-10-25,view,CS,Python Basics
+1013,2025-12-11,view,Math,Calculus I
+1094,2025-11-12,view,History,History of Ukraine
+1037,2025-10-12,view,CS,Algorithms
+1028,2025-10-11,download,CS,Data Science Intro
+1099,2025-12-17,login,CS,
+1013,2025-12-15,view,Physics,Mechanics
+1056,2025-11-25,view,Math,Calculus I
+1034,2025-09-09,view,Math,Linear Algebra
+1003,2025-09-28,login,CS,
+1028,2025-11-30,login,CS,
+1099,2025-09-13,view,CS,Data Science Intro
+1053,2025-10-14,view,Math,Calculus I
+1037,2025-12-21,login,Physics,
+1035,2025-09-25,login,CS,
+1012,2025-10-24,view,History,World History
+1100,2025-10-30,view,History,World History
+1028,2025-09-16,login,Math,
+1058,2025-11-15,view,CS,Algorithms
+1047,2025-12-04,view,CS,Python Basics
+1025,2025-10-03,login,CS,
+1057,2025-09-12,view,CS,Python Basics
+1007,2025-12-08,download,Physics,General Physics
+1089,2025-11-11,view,CS,Algorithms
+1029,2025-12-01,download,History,World History
+1044,2025-11-29,download,Physics,General Physics
+1005,2025-10-26,login,Math,
+1015,2025-10-02,view,CS,Algorithms
+1090,2025-12-24,search,History,
+1045,2025-11-22,view,Physics,Mechanics
+1068,2025-12-20,search,Physics,
+1047,2025-10-22,view,History,World History
+1047,2025-10-01,login,CS,
+1005,2025-11-23,search,CS,
+1054,2025-10-03,login,Math,
+1015,2025-12-20,login,Math,
+1062,2025-11-25,login,Math,
+1046,2025-09-13,download,Math,Linear Algebra
+1093,2025-09-08,view,CS,Python Basics
+1081,2025-12-17,login,CS,
+1070,2025-10-11,view,Physics,Mechanics
+1056,2025-11-03,login,Math,
+1076,2025-09-11,download,Physics,General Physics
+1055,2025-12-05,view,History,World History
+1098,2025-09-17,login,Math,
+1066,2025-10-04,login,CS,
+1008,2025-12-14,view,CS,Python Basics
+1059,2025-11-23,download,History,History of Ukraine
+1044,2025-09-09,login,History,
+1092,2025-09-28,view,Math,Linear Algebra
+1066,2025-10-25,login,CS,
+1027,2025-12-12,view,Physics,Mechanics
+1027,2025-10-04,login,CS,
+1093,2025-11-10,view,CS,Python Basics
+1094,2025-10-05,view,CS,Data Science Intro
+1078,2025-09-17,login,CS,
+1084,2025-10-23,view,Math,Linear Algebra
+1001,2025-10-28,login,Physics,
+1087,2025-09-10,login,History,
+1005,2025-11-04,view,Physics,General Physics
+1041,2025-12-10,download,CS,Data Science Intro
+1019,2025-12-14,login,Physics,
+1005,2025-09-21,login,Physics,
+1084,2025-09-15,download,CS,Python Basics
+1019,2025-12-13,view,CS,Algorithms
+1099,2025-10-07,download,CS,Algorithms
+1040,2025-11-02,view,Math,Linear Algebra
+1004,2025-11-06,download,CS,Python Basics
+1023,2025-12-18,view,History,World History
+1060,2025-10-24,view,History,History of Ukraine
+1007,2025-12-19,view,CS,Algorithms
+1068,2025-12-18,search,History,
+1069,2025-09-13,download,CS,Data Science Intro
+1025,2025-12-13,view,CS,Algorithms
+1100,2025-10-09,view,History,History of Ukraine
+1021,2025-11-11,search,CS,
+1031,2025-10-12,login,CS,
+1009,2025-11-20,login,CS,
+1017,2025-11-07,login,Math,
+1021,2025-12-10,download,Math,Calculus I
+1088,2025-11-05,search,History,
+1070,2025-09-01,view,CS,Python Basics
+1057,2025-11-20,view,CS,Python Basics
+1013,2025-11-09,view,Physics,General Physics
+1081,2025-11-02,login,Math,
+1055,2025-11-03,download,CS,Algorithms
+1100,2025-10-02,view,Physics,General Physics
+1083,2025-10-13,login,CS,
+1058,2025-10-03,login,CS,
+1004,2025-11-27,login,Physics,
+1097,2025-10-19,download,CS,Python Basics
+1027,2025-11-19,login,CS,
+1064,2025-11-01,download,CS,Algorithms
+1043,2025-11-13,login,Math,
+1044,2025-09-23,view,Physics,General Physics
+1072,2025-09-07,view,Physics,Mechanics
+1016,2025-11-22,search,CS,
+1072,2025-12-20,view,CS,Python Basics
+1006,2025-12-13,search,CS,
+1033,2025-11-01,view,CS,Data Science Intro
+1069,2025-11-05,view,CS,Python Basics
+1013,2025-11-23,search,Math,
+1014,2025-11-26,download,History,History of Ukraine
+1020,2025-09-29,view,Physics,General Physics
+1057,2025-09-08,view,Math,Calculus I
+1066,2025-09-06,download,Physics,General Physics
+1069,2025-11-21,login,CS,
+1091,2025-10-19,view,CS,Data Science Intro
+1098,2025-11-28,login,Math,
+1024,2025-11-13,search,CS,
+1055,2025-10-09,view,Physics,Mechanics
+1091,2025-10-11,view,Math,Statistics
+1066,2025-09-30,search,History,
+1006,2025-11-18,download,CS,Data Science Intro
+1059,2025-12-09,view,CS,Algorithms
+1026,2025-11-28,view,Physics,Mechanics
+1051,2025-10-18,view,History,History of Ukraine
+1098,2025-09-30,search,CS,
+1045,2025-11-07,login,Math,
+1083,2025-09-01,view,History,History of Ukraine
+1032,2025-10-02,view,Math,Linear Algebra
+1027,2025-10-24,view,Physics,General Physics
+1025,2025-09-28,login,Physics,
+1073,2025-09-27,view,Math,Calculus I
+1043,2025-10-11,view,History,History of Ukraine
+1039,2025-12-14,login,CS,
+1063,2025-12-06,view,CS,Algorithms
+1061,2025-10-20,login,Math,
+1075,2025-09-16,view,Physics,Mechanics
+1082,2025-10-08,view,CS,Algorithms
+1077,2025-10-16,view,Math,Statistics
+1091,2025-12-19,login,CS,
+1006,2025-12-16,login,Physics,
+1037,2025-09-09,view,History,History of Ukraine
+1061,2025-10-28,view,History,History of Ukraine
+1040,2025-10-06,download,CS,Algorithms
+1092,2025-09-18,login,CS,
+1011,2025-10-28,view,CS,Algorithms
+1061,2025-12-03,view,CS,Algorithms
+1078,2025-10-08,search,CS,
+1038,2025-11-24,view,CS,Data Science Intro
+1092,2025-09-21,login,History,
+1047,2025-11-23,download,Physics,General Physics
+1068,2025-09-12,view,Math,Statistics
+1025,2025-09-21,login,CS,
+1088,2025-09-25,login,CS,
+1055,2025-12-13,view,Math,Statistics
+1080,2025-12-08,view,Physics,General Physics
+1022,2025-10-11,login,Math,
+1081,2025-11-15,login,History,
+1057,2025-11-25,view,CS,Algorithms
+1013,2025-10-02,search,CS,
+1023,2025-10-15,view,CS,Data Science Intro
+1006,2025-12-21,download,CS,Data Science Intro
+1032,2025-10-12,login,CS,
+1036,2025-10-04,download,Math,Linear Algebra
+1039,2025-10-17,view,CS,Algorithms
+1028,2025-09-24,search,Math,
+1047,2025-10-03,download,Math,Linear Algebra
+1040,2025-10-17,login,CS,
+1098,2025-11-30,search,Math,
+1077,2025-10-18,search,CS,
+1029,2025-10-09,view,Math,Statistics
+1013,2025-11-08,login,Math,
+1058,2025-10-19,login,History,
+1062,2025-09-17,login,Math,
+1003,2025-11-18,login,CS,
+1026,2025-09-16,view,History,History of Ukraine
+1056,2025-11-04,download,Physics,General Physics
+1051,2025-12-18,login,CS,
+1015,2025-09-03,view,CS,Python Basics
+1018,2025-10-21,view,CS,Data Science Intro
+1006,2025-11-15,view,History,World History
+1092,2025-10-27,login,CS,
+1077,2025-10-15,login,CS,
+1093,2025-12-18,view,History,History of Ukraine
+1059,2025-10-25,view,CS,Algorithms
+1095,2025-12-10,login,Physics,
+1009,2025-12-01,login,Math,
+1025,2025-10-06,login,Math,
+1045,2025-11-01,login,Math,
+1081,2025-12-11,login,CS,
+1009,2025-12-16,view,Math,Calculus I
+1064,2025-11-29,login,Math,
+1086,2025-11-01,view,CS,Python Basics
+1011,2025-10-24,view,Math,Calculus I
+1040,2025-12-18,download,Physics,Mechanics
+1011,2025-11-18,download,Math,Linear Algebra
+1012,2025-12-17,login,CS,
+1062,2025-10-08,download,Math,Statistics
+1094,2025-10-31,view,CS,Python Basics
+1013,2025-09-27,download,CS,Algorithms
+1053,2025-11-18,login,CS,
+1070,2025-11-27,view,Math,Calculus I
+1028,2025-09-08,view,CS,Data Science Intro
+1021,2025-12-05,download,CS,Data Science Intro
+1048,2025-09-06,download,CS,Algorithms
+1029,2025-11-10,login,Physics,
+1002,2025-09-08,view,Math,Linear Algebra
+1048,2025-09-27,login,CS,
+1031,2025-11-30,login,Physics,
+1091,2025-10-05,download,CS,Python Basics
+1035,2025-11-14,view,History,World History
+1030,2025-10-18,view,CS,Algorithms
+1078,2025-09-24,search,History,
+1032,2025-10-25,login,Math,
+1099,2025-09-03,search,Physics,
+1010,2025-11-22,download,Physics,General Physics
+1019,2025-10-13,search,CS,
+1025,2025-09-20,download,Physics,General Physics
+1098,2025-10-25,search,Math,
+1005,2025-10-21,download,CS,Data Science Intro
+1042,2025-11-23,login,Math,
+1032,2025-09-11,login,CS,
+1054,2025-11-21,view,Physics,Mechanics
+1005,2025-11-26,search,Math,
+1054,2025-11-13,download,History,World History
+1004,2025-11-04,view,History,History of Ukraine
+1047,2025-11-20,login,CS,
+1020,2025-10-20,login,Math,
+1043,2025-11-18,login,Physics,
+1094,2025-10-08,download,CS,Data Science Intro
+1013,2025-11-16,download,Physics,Mechanics
+1036,2025-10-24,download,Math,Statistics
+1022,2025-09-20,view,CS,Data Science Intro
+1081,2025-11-23,login,Physics,
+1062,2025-12-16,login,Physics,
+1048,2025-09-27,login,CS,
+1073,2025-10-05,view,CS,Python Basics
+1095,2025-10-27,download,Physics,Mechanics
+1020,2025-12-11,login,Physics,
+1094,2025-09-29,view,CS,Data Science Intro
+1071,2025-12-17,download,CS,Data Science Intro
+1032,2025-10-22,download,Math,Calculus I
+1040,2025-11-11,download,CS,Algorithms
+1064,2025-09-08,view,CS,Data Science Intro
+1039,2025-09-28,view,Math,Calculus I
+1026,2025-11-25,login,History,
+1038,2025-11-27,view,CS,Data Science Intro
+1031,2025-09-11,download,Physics,General Physics
+1064,2025-12-13,view,CS,Data Science Intro
+1087,2025-09-17,download,Physics,Mechanics
+1057,2025-10-25,view,CS,Python Basics
+1022,2025-09-13,view,Math,Calculus I
+1015,2025-12-22,login,Physics,
+1009,2025-10-10,view,CS,Data Science Intro
+1077,2025-11-19,search,Math,
+1038,2025-11-22,search,CS,
+1048,2025-09-18,view,Math,Statistics
+1089,2025-12-05,view,Physics,General Physics
+1006,2025-11-22,login,Math,
+1014,2025-12-06,login,History,
+1059,2025-12-11,login,CS,
+1067,2025-09-28,download,CS,Data Science Intro
+1096,2025-10-08,login,Math,
+1057,2025-09-06,view,History,World History
+1059,2025-11-15,download,Physics,General Physics
+1069,2025-11-01,login,CS,
+1031,2025-11-24,login,CS,
+1022,2025-09-04,view,Physics,Mechanics
+1049,2025-09-20,view,CS,Python Basics
+1001,2025-09-15,view,CS,Data Science Intro
+1091,2025-12-07,view,CS,Algorithms
+1013,2025-10-09,view,History,World History
+1016,2025-09-02,login,Math,
+1030,2025-12-17,view,Physics,General Physics
+1043,2025-11-24,login,CS,
+1081,2025-10-10,view,Math,Linear Algebra
+1095,2025-10-23,view,CS,Python Basics
+1057,2025-10-22,login,Physics,
+1044,2025-12-15,view,CS,Python Basics
+1078,2025-10-27,view,Physics,Mechanics
+1065,2025-12-18,login,CS,
+1017,2025-12-06,search,Math,
+1023,2025-10-26,view,CS,Python Basics
+1064,2025-12-08,view,CS,Python Basics
+1021,2025-12-24,view,Math,Statistics
+1017,2025-09-06,search,CS,
+1066,2025-10-08,login,Physics,
+1068,2025-11-25,view,CS,Data Science Intro
+1013,2025-10-22,search,Math,
+1100,2025-10-30,login,CS,
+1099,2025-12-19,download,CS,Data Science Intro
+1048,2025-10-10,download,Physics,Mechanics
+1080,2025-12-11,view,CS,Algorithms
+1088,2025-09-14,download,Physics,General Physics
+1024,2025-12-19,login,Math,
+1067,2025-09-24,login,History,
+1080,2025-12-22,view,Math,Linear Algebra
+1047,2025-10-04,login,CS,
+1012,2025-11-26,view,CS,Python Basics
+1089,2025-11-05,view,CS,Python Basics
+1084,2025-10-19,login,CS,
+1097,2025-10-08,search,Physics,
+1052,2025-11-18,download,CS,Python Basics
+1005,2025-11-09,login,CS,
+1047,2025-11-26,search,Physics,
+1092,2025-12-22,search,CS,
+1010,2025-11-28,login,CS,
+1075,2025-10-31,login,CS,
+1053,2025-10-25,view,CS,Data Science Intro
+1093,2025-11-08,view,Math,Calculus I
+1060,2025-10-21,search,Math,
+1076,2025-10-09,view,Math,Statistics
+1064,2025-10-31,view,CS,Data Science Intro
+1073,2025-12-20,view,CS,Algorithms
+1052,2025-11-28,search,CS,
+1040,2025-11-30,view,Math,Linear Algebra
+1021,2025-11-18,login,CS,
+1080,2025-09-08,view,CS,Data Science Intro
+1090,2025-09-13,view,CS,Data Science Intro
+1045,2025-09-06,download,CS,Python Basics
+1015,2025-10-24,login,History,
+1031,2025-10-05,view,Math,Linear Algebra
+1049,2025-09-23,download,CS,Python Basics
+1090,2025-09-20,view,Math,Linear Algebra
+1018,2025-09-04,download,History,World History
+1007,2025-10-14,view,Math,Statistics
+1035,2025-11-20,search,CS,
+1035,2025-10-02,login,CS,
+1024,2025-10-31,download,Physics,Mechanics
+1065,2025-12-12,download,Math,Calculus I
+1079,2025-12-20,download,CS,Data Science Intro
+1004,2025-10-15,view,Math,Linear Algebra
+1031,2025-09-03,view,Math,Statistics
+1031,2025-11-12,view,Physics,General Physics
+1057,2025-11-19,download,History,History of Ukraine
+1069,2025-12-01,login,CS,
+1069,2025-12-13,view,History,History of Ukraine
+1032,2025-12-07,download,CS,Data Science Intro
+1084,2025-09-06,view,CS,Algorithms
+1011,2025-10-13,login,Physics,
+1068,2025-11-20,login,CS,
+1086,2025-11-09,download,CS,Data Science Intro
+1011,2025-11-16,login,CS,
+1060,2025-11-15,search,Math,
+1073,2025-09-23,view,Physics,General Physics
+1047,2025-11-26,download,CS,Python Basics
+1025,2025-11-13,login,CS,
+1058,2025-12-03,view,Math,Linear Algebra
+1010,2025-12-08,login,Physics,
+1007,2025-11-20,view,Physics,Mechanics
+1042,2025-11-21,view,CS,Python Basics
+1018,2025-12-08,download,CS,Algorithms
+1047,2025-12-20,download,CS,Algorithms
+1002,2025-11-29,view,History,World History
+1072,2025-09-07,view,Math,Statistics
+1012,2025-09-13,login,Physics,
+1081,2025-10-06,login,Physics,
+1080,2025-10-06,download,CS,Python Basics
+1030,2025-09-23,view,History,World History
+1052,2025-10-07,login,CS,
+1047,2025-10-16,download,CS,Python Basics
+1064,2025-10-07,login,CS,
+1020,2025-09-25,view,CS,Data Science Intro
+1096,2025-09-16,view,Physics,Mechanics
+1045,2025-09-19,search,CS,
+1062,2025-12-19,login,CS,
+1019,2025-10-08,view,Math,Calculus I
+1020,2025-09-09,download,CS,Python Basics
+1020,2025-11-26,login,CS,
+1058,2025-11-07,view,CS,Data Science Intro
+1009,2025-12-03,login,History,
+1035,2025-10-27,download,Math,Statistics
+1053,2025-10-02,search,CS,
+1002,2025-11-05,view,Math,Linear Algebra
+1039,2025-10-01,search,Physics,
+1085,2025-09-04,search,Math,
+1012,2025-12-10,login,CS,
+1092,2025-10-23,login,CS,
+1024,2025-09-04,view,CS,Data Science Intro
+1043,2025-11-14,login,CS,
+1027,2025-12-16,search,Math,
+1030,2025-11-23,view,History,World History
+1010,2025-10-30,login,CS,
+1042,2025-10-17,view,CS,Data Science Intro
+1057,2025-11-23,login,CS,
+1080,2025-10-04,view,Math,Calculus I
+1076,2025-11-29,view,CS,Data Science Intro
+1048,2025-09-20,download,History,World History
+1036,2025-09-24,download,Math,Calculus I
+1078,2025-11-05,view,Physics,Mechanics
+1084,2025-12-09,download,Physics,Mechanics
+1014,2025-10-04,login,CS,
+1070,2025-10-06,login,History,
+1080,2025-10-31,login,History,
+1033,2025-10-15,search,Physics,
+1067,2025-09-23,view,CS,Algorithms
+1069,2025-11-07,view,CS,Algorithms
+1095,2025-11-17,login,CS,
+1087,2025-09-14,view,CS,Algorithms
+1044,2025-09-17,login,Physics,
+1098,2025-09-05,view,CS,Algorithms
+1078,2025-11-18,login,CS,
+1099,2025-09-17,download,CS,Data Science Intro
+1087,2025-10-02,login,Physics,
+1035,2025-09-05,download,CS,Python Basics
+1095,2025-09-22,search,Physics,
+1091,2025-11-28,view,CS,Algorithms
+1096,2025-11-14,login,Physics,
+1075,2025-09-29,view,CS,Data Science Intro
+1067,2025-11-04,view,CS,Python Basics
+1081,2025-11-05,search,Math,
+1029,2025-12-21,search,CS,
+1091,2025-12-12,view,Physics,General Physics
+1019,2025-12-11,login,Math,
+1057,2025-11-25,view,CS,Python Basics
+1086,2025-10-13,view,CS,Data Science Intro
+1090,2025-12-21,view,CS,Python Basics
+1020,2025-10-26,view,CS,Algorithms
+1095,2025-10-25,view,Math,Statistics
+1011,2025-10-08,download,CS,Data Science Intro
+1046,2025-11-30,login,Math,
+1052,2025-10-17,view,Math,Calculus I
+1068,2025-09-25,login,History,
+1012,2025-10-13,login,Math,
+1053,2025-11-27,login,Physics,
+1054,2025-10-27,login,Math,
+1096,2025-10-19,search,CS,
+1092,2025-10-24,download,History,History of Ukraine
+1028,2025-12-24,view,CS,Data Science Intro
+1078,2025-10-05,search,Physics,
+1080,2025-12-12,view,Physics,General Physics
+1047,2025-10-23,download,Math,Linear Algebra
+1064,2025-11-26,download,History,World History
+1082,2025-12-22,download,Math,Calculus I
+1050,2025-11-30,view,CS,Data Science Intro
+1004,2025-09-17,search,Math,
+1004,2025-09-01,view,CS,Python Basics
+1035,2025-09-08,view,Physics,Mechanics
+1043,2025-09-27,download,CS,Python Basics
+1016,2025-12-08,download,Math,Calculus I
+1039,2025-10-18,view,CS,Python Basics
+1004,2025-09-30,view,CS,Data Science Intro
+1036,2025-09-18,view,CS,Python Basics
+1001,2025-10-28,login,CS,
+1006,2025-11-09,search,Physics,
+1019,2025-12-04,view,Physics,Mechanics
+1012,2025-12-03,login,CS,
+1029,2025-10-03,download,CS,Data Science Intro
+1052,2025-12-21,view,CS,Data Science Intro
+1038,2025-10-07,login,Physics,
+1095,2025-09-11,login,Math,
+1098,2025-12-02,view,Physics,Mechanics
+1025,2025-10-27,view,CS,Algorithms
+1014,2025-10-09,search,CS,
+1049,2025-09-09,view,Physics,General Physics
+1087,2025-11-08,login,Math,
+1074,2025-10-09,view,Math,Statistics
+1003,2025-11-22,login,CS,
+1035,2025-09-06,view,Physics,General Physics
+1019,2025-11-06,view,Physics,Mechanics
+1047,2025-09-04,view,CS,Algorithms
+1016,2025-11-16,login,CS,
+1078,2025-11-16,view,Physics,General Physics
+1098,2025-10-11,login,Math,
+1044,2025-09-01,view,Math,Calculus I
+1089,2025-10-20,view,CS,Data Science Intro
+1078,2025-10-11,view,CS,Data Science Intro
+1069,2025-10-13,view,Physics,General Physics
+1078,2025-09-28,view,CS,Python Basics
+1092,2025-10-21,view,History,World History
+1096,2025-11-23,download,CS,Python Basics
+1098,2025-12-07,download,Physics,General Physics
+1094,2025-10-15,view,CS,Data Science Intro
+1082,2025-12-20,download,CS,Algorithms
+1063,2025-11-15,view,CS,Python Basics
+1055,2025-11-14,login,CS,
+1026,2025-12-12,view,CS,Algorithms
+1043,2025-11-25,view,History,History of Ukraine
+1076,2025-10-25,view,History,World History
+1019,2025-09-28,login,Physics,
+1049,2025-10-07,search,CS,
+1099,2025-10-10,download,CS,Algorithms
+1054,2025-09-22,view,Math,Calculus I
+1046,2025-11-11,view,Physics,General Physics
+1026,2025-12-13,download,CS,Algorithms
+1064,2025-11-26,download,CS,Data Science Intro
+1077,2025-12-14,view,CS,Algorithms
+1091,2025-10-15,view,CS,Algorithms
+1040,2025-10-21,view,History,History of Ukraine
+1091,2025-09-06,view,History,World History
+1031,2025-09-21,login,Math,
+1077,2025-10-19,view,CS,Python Basics
+1092,2025-09-17,search,CS,
+1058,2025-12-10,view,History,World History
+1075,2025-09-14,view,CS,Python Basics
+1099,2025-12-06,search,Math,
+1088,2025-12-18,search,CS,
+1049,2025-12-15,download,Physics,General Physics
+1025,2025-09-16,view,CS,Data Science Intro
+1019,2025-12-06,view,CS,Data Science Intro
+1089,2025-10-15,download,CS,Python Basics
+1048,2025-12-16,view,Math,Linear Algebra
+1060,2025-11-27,download,Physics,General Physics
+1004,2025-11-02,login,CS,
+1026,2025-09-04,view,CS,Python Basics
+1052,2025-11-08,download,Math,Linear Algebra
+1002,2025-12-09,login,CS,
+1008,2025-11-06,view,CS,Python Basics
+1094,2025-09-11,view,CS,Python Basics
+1036,2025-09-13,search,CS,
+1073,2025-10-22,download,Math,Statistics
+1040,2025-11-03,search,Physics,
+1078,2025-11-29,login,History,
+1089,2025-10-01,login,CS,
+1081,2025-12-12,download,Math,Statistics
+1070,2025-11-06,view,CS,Data Science Intro
+1084,2025-11-03,search,CS,
+1060,2025-11-22,download,Physics,Mechanics
+1088,2025-12-24,view,History,History of Ukraine
+1049,2025-11-22,login,CS,
+1083,2025-10-19,view,CS,Algorithms
+1072,2025-11-21,view,Physics,Mechanics
+1017,2025-11-02,login,Physics,
+1010,2025-10-04,view,Physics,Mechanics
+1087,2025-09-06,search,CS,
+1081,2025-10-16,search,Math,
+1098,2025-09-28,login,Physics,
+1078,2025-10-21,login,CS,
+1056,2025-12-07,login,CS,
+1086,2025-10-29,login,Physics,
+1029,2025-11-02,view,Math,Statistics
+1003,2025-12-18,login,CS,
+1071,2025-10-14,view,Physics,Mechanics
+1033,2025-10-20,download,Math,Statistics
+1081,2025-12-15,login,History,
+1062,2025-12-15,search,CS,
+1017,2025-09-24,view,Math,Linear Algebra
+1078,2025-12-23,login,Math,
+1036,2025-09-08,search,Math,
+1077,2025-12-14,login,Math,
+1094,2025-12-22,view,CS,Data Science Intro
+1093,2025-12-07,download,CS,Python Basics
+1025,2025-10-08,view,CS,Data Science Intro
+1081,2025-12-23,download,CS,Python Basics
+1022,2025-10-05,login,Physics,
+1043,2025-09-17,view,CS,Python Basics
+1039,2025-12-16,login,CS,
+1020,2025-11-03,view,CS,Python Basics
+1069,2025-10-12,view,CS,Data Science Intro
+1064,2025-11-25,login,CS,
+1038,2025-12-06,login,CS,
+1088,2025-09-04,download,CS,Algorithms
+1059,2025-10-02,login,CS,
+1055,2025-12-15,view,History,History of Ukraine
+1056,2025-12-17,download,History,World History
+1039,2025-10-31,download,Physics,General Physics
+1054,2025-12-24,download,CS,Algorithms
+1018,2025-12-05,view,Math,Linear Algebra
+1049,2025-10-22,login,CS,
+1090,2025-11-17,login,CS,
+1042,2025-10-21,view,CS,Algorithms
+1038,2025-11-11,view,CS,Algorithms
+1071,2025-11-22,download,CS,Algorithms
+1062,2025-09-30,download,Physics,Mechanics
+1029,2025-12-01,login,CS,
+1018,2025-09-17,view,Math,Statistics
+1056,2025-09-22,login,CS,
+1057,2025-10-14,view,History,World History
+1052,2025-11-24,download,CS,Algorithms
+1001,2025-11-30,login,CS,
+1061,2025-10-24,view,Math,Calculus I
+1100,2025-11-13,download,CS,Algorithms
+1023,2025-09-07,view,CS,Algorithms
+1034,2025-10-16,login,History,
+1016,2025-11-10,download,History,History of Ukraine
+1081,2025-12-21,login,Math,
+1054,2025-12-05,login,CS,
+1097,2025-09-23,login,CS,
+1079,2025-10-14,login,History,
+1036,2025-12-24,login,Math,
+1097,2025-11-19,login,CS,
+1078,2025-09-29,view,Math,Statistics
+1029,2025-10-04,download,Math,Statistics
+1003,2025-10-28,search,Physics,
+1007,2025-12-13,search,Physics,
+1010,2025-11-10,login,Math,
+1021,2025-10-30,view,CS,Algorithms
+1042,2025-10-21,search,Math,
+1041,2025-10-02,view,Physics,General Physics
+1064,2025-12-01,view,Math,Calculus I
+1015,2025-11-28,search,CS,
+1063,2025-11-29,view,CS,Python Basics
+1048,2025-10-13,view,CS,Data Science Intro
+1097,2025-09-17,view,Physics,Mechanics
+1062,2025-11-27,view,Physics,General Physics
+1050,2025-12-10,view,CS,Python Basics
+1024,2025-11-13,download,CS,Python Basics
+1045,2025-11-21,view,Physics,General Physics
+1095,2025-09-04,login,History,
+1047,2025-12-16,view,CS,Python Basics
+1019,2025-11-29,login,CS,
+1026,2025-10-16,login,CS,
+1053,2025-09-03,view,Physics,General Physics
+1033,2025-11-15,login,CS,
+1049,2025-10-25,login,Physics,
+1100,2025-09-07,view,Math,Calculus I
+1054,2025-11-01,download,CS,Data Science Intro
+1080,2025-09-16,download,History,History of Ukraine
+1006,2025-09-16,download,Math,Linear Algebra
+1043,2025-09-26,view,CS,Data Science Intro
+1045,2025-11-23,view,Physics,General Physics
+1026,2025-11-14,search,Physics,
+1049,2025-09-12,login,Math,
+1078,2025-11-27,search,Math,
+1021,2025-09-28,download,CS,Data Science Intro
+1073,2025-11-26,view,Math,Linear Algebra
+1048,2025-09-02,view,History,World History
+1055,2025-09-12,login,Physics,
+1078,2025-09-16,view,Physics,Mechanics
+1006,2025-11-16,login,CS,
+1012,2025-10-22,login,Math,
+1051,2025-12-15,download,CS,Python Basics
+1048,2025-09-07,login,CS,
+1064,2025-09-03,view,History,World History
+1009,2025-09-15,view,CS,Data Science Intro
+1021,2025-11-11,view,Math,Linear Algebra
+1088,2025-10-05,view,CS,Data Science Intro
+1012,2025-10-08,download,CS,Python Basics
+1010,2025-09-17,view,CS,Algorithms
+1001,2025-09-12,view,CS,Data Science Intro
+1085,2025-11-25,login,Math,
+1019,2025-09-02,view,History,History of Ukraine
+1008,2025-10-21,download,CS,Python Basics
+1002,2025-09-08,view,CS,Data Science Intro
+1085,2025-11-23,view,History,History of Ukraine
+1076,2025-09-14,login,History,
+1086,2025-09-21,view,CS,Algorithms
+1007,2025-09-09,view,History,History of Ukraine
+1061,2025-10-14,view,Physics,Mechanics
+1006,2025-09-17,search,CS,
+1051,2025-09-10,search,CS,
+1070,2025-11-24,view,CS,Python Basics
+1059,2025-09-18,view,CS,Data Science Intro
+1027,2025-11-13,download,History,History of Ukraine
+1026,2025-09-25,view,CS,Data Science Intro
+1087,2025-12-06,download,Physics,Mechanics
+1047,2025-10-03,view,Math,Statistics
+1018,2025-12-07,view,CS,Data Science Intro
+1087,2025-10-22,login,Physics,
+1090,2025-10-06,download,CS,Python Basics
+1068,2025-10-12,search,CS,
+1019,2025-10-28,login,CS,
+1065,2025-09-12,login,CS,
+1008,2025-09-18,login,Math,
+1030,2025-10-24,view,CS,Data Science Intro
+1058,2025-11-15,login,History,
+1082,2025-11-16,login,Math,
+1007,2025-09-26,login,CS,
+1023,2025-10-10,login,Physics,
+1015,2025-12-10,login,Math,
+1053,2025-12-09,download,Math,Statistics
+1015,2025-12-21,view,CS,Data Science Intro
+1061,2025-10-07,login,CS,
+1091,2025-12-12,view,CS,Python Basics
+1068,2025-12-20,view,CS,Data Science Intro
+1097,2025-12-04,login,CS,
+1056,2025-12-08,login,History,
+1058,2025-11-17,view,CS,Python Basics
+1033,2025-11-10,login,History,
+1051,2025-11-13,view,CS,Algorithms
+1005,2025-12-18,view,Physics,General Physics
+1018,2025-11-19,login,Physics,
+1076,2025-12-02,search,Physics,
+1043,2025-10-05,download,Math,Linear Algebra
+1078,2025-09-04,download,CS,Data Science Intro
+1079,2025-09-28,view,CS,Python Basics
+1098,2025-12-16,view,CS,Algorithms
+1046,2025-10-12,search,CS,
+1062,2025-10-08,login,CS,
+1059,2025-11-12,download,CS,Python Basics
+1088,2025-12-14,view,Physics,General Physics
+1043,2025-12-16,login,Math,
+1077,2025-09-15,download,Physics,Mechanics
+1030,2025-10-06,login,Math,
+1049,2025-11-15,download,CS,Algorithms
+1044,2025-10-01,view,CS,Algorithms
+1023,2025-09-28,view,CS,Python Basics
+1037,2025-11-16,search,Math,
+1078,2025-11-01,download,History,World History
+1044,2025-09-07,view,CS,Algorithms
+1034,2025-11-05,view,Physics,Mechanics
+1041,2025-11-16,view,CS,Data Science Intro
+1091,2025-10-30,login,Math,
+1065,2025-12-13,view,CS,Python Basics
+1017,2025-11-08,view,CS,Python Basics
+1040,2025-10-08,download,CS,Data Science Intro
+1033,2025-09-13,login,Physics,
+1093,2025-10-13,download,CS,Data Science Intro
+1095,2025-09-06,login,History,
+1091,2025-09-21,login,CS,
+1087,2025-09-20,download,Physics,General Physics
+1021,2025-09-18,view,Physics,General Physics
+1097,2025-11-04,download,Physics,General Physics
+1040,2025-11-06,login,CS,
+1055,2025-11-23,view,CS,Python Basics
+1056,2025-10-25,login,CS,
+1077,2025-12-16,search,Physics,
+1007,2025-11-02,search,Physics,
+1073,2025-09-17,view,Math,Linear Algebra
+1100,2025-09-19,login,Physics,
+1071,2025-11-20,login,CS,
+1004,2025-12-11,view,Physics,General Physics
+1073,2025-11-07,download,Math,Linear Algebra
+1042,2025-10-27,search,CS,
+1030,2025-11-27,login,CS,
+1001,2025-11-18,view,CS,Python Basics
+1035,2025-11-25,login,CS,
+1020,2025-11-04,view,History,History of Ukraine
+1047,2025-10-29,view,CS,Data Science Intro
+1018,2025-12-17,search,Physics,
+1082,2025-10-14,download,Physics,Mechanics
+1071,2025-10-06,view,CS,Algorithms
+1009,2025-11-12,view,Physics,General Physics
+1082,2025-09-05,download,Math,Statistics
+1084,2025-11-03,download,CS,Algorithms
+1078,2025-09-22,view,CS,Python Basics
+1038,2025-10-25,view,CS,Python Basics
+1007,2025-10-27,view,Physics,Mechanics
+1050,2025-10-12,view,Physics,Mechanics
+1066,2025-11-13,download,Math,Calculus I
+1068,2025-11-10,search,History,
+1034,2025-11-09,download,Physics,General Physics
+1034,2025-10-14,search,Physics,
+1032,2025-11-06,login,Math,
+1051,2025-11-06,view,CS,Python Basics
+1007,2025-09-13,download,CS,Algorithms
+1088,2025-09-17,view,History,History of Ukraine
+1074,2025-09-09,view,CS,Data Science Intro
+1004,2025-09-24,login,Physics,
+1040,2025-10-18,view,CS,Python Basics
+1040,2025-11-16,login,Physics,
+1027,2025-09-06,search,CS,
+1099,2025-11-20,login,CS,
+1052,2025-11-05,view,Math,Linear Algebra
+1022,2025-12-20,login,Physics,
+1012,2025-11-27,login,Physics,
+1013,2025-10-11,view,Math,Calculus I
+1074,2025-12-21,download,CS,Algorithms
+1005,2025-11-29,download,Physics,Mechanics
+1010,2025-12-02,view,CS,Algorithms
+1066,2025-11-09,view,Math,Calculus I
+1098,2025-10-20,download,Math,Statistics
+1017,2025-10-15,login,History,
+1091,2025-12-01,login,Math,
+1079,2025-12-04,login,CS,
+1005,2025-12-21,view,CS,Algorithms
+1064,2025-09-10,view,CS,Data Science Intro
+1087,2025-12-06,download,CS,Data Science Intro
+1094,2025-09-13,download,CS,Algorithms
+1092,2025-10-23,view,History,World History
+1091,2025-12-03,view,CS,Data Science Intro
+1047,2025-10-23,view,CS,Data Science Intro
+1053,2025-09-15,download,Math,Statistics
+1009,2025-11-03,view,Math,Statistics
+1039,2025-09-04,download,History,World History
+1011,2025-12-10,login,Physics,
+1095,2025-12-03,login,Math,
+1065,2025-11-02,view,Math,Statistics
+1001,2025-09-25,login,Math,
+1063,2025-10-21,view,CS,Python Basics
+1064,2025-11-13,view,CS,Data Science Intro
+1061,2025-10-01,search,CS,
+1085,2025-10-19,view,Physics,General Physics
+1074,2025-09-05,view,Math,Calculus I
+1090,2025-12-07,view,Math,Calculus I
+1016,2025-10-07,view,History,World History
+1080,2025-10-25,download,Physics,General Physics
+1038,2025-11-29,view,CS,Data Science Intro
+1089,2025-09-11,view,CS,Algorithms
+1064,2025-12-11,login,Physics,
+1064,2025-09-20,download,Math,Linear Algebra
+1093,2025-12-09,download,CS,Python Basics
+1037,2025-11-25,login,CS,
+1093,2025-11-19,download,CS,Algorithms
+1014,2025-12-24,download,CS,Data Science Intro
+1029,2025-10-21,view,Physics,Mechanics
+1087,2025-12-06,search,CS,
+1058,2025-10-16,view,History,World History
+1001,2025-11-26,search,CS,
+1054,2025-11-06,search,CS,
+1053,2025-11-05,view,Math,Linear Algebra
+1076,2025-09-22,login,Physics,
+1084,2025-11-04,view,CS,Python Basics
+1094,2025-12-14,login,CS,
+1086,2025-11-03,download,Physics,General Physics
+1024,2025-11-13,login,Math,
+1080,2025-12-13,search,CS,
+1016,2025-09-15,search,Math,
+1079,2025-11-29,view,CS,Algorithms
+1013,2025-09-10,view,Physics,General Physics
+1050,2025-11-26,login,CS,
+1076,2025-09-07,login,CS,
+1048,2025-11-18,view,Math,Linear Algebra
+1036,2025-10-02,search,CS,
+1056,2025-10-05,view,CS,Python Basics
+1055,2025-11-28,download,Math,Calculus I
+1051,2025-09-22,download,History,World History
+1053,2025-12-09,login,Physics,
+1050,2025-11-19,search,Math,
+1021,2025-12-06,view,CS,Data Science Intro
+1085,2025-09-17,login,Math,
+1073,2025-12-04,view,CS,Data Science Intro
+1059,2025-12-06,view,Physics,Mechanics
+1041,2025-11-22,login,Physics,
+1004,2025-09-12,download,CS,Algorithms
+1005,2025-11-20,view,CS,Algorithms
+1081,2025-11-08,login,History,
+1033,2025-12-09,view,Physics,General Physics
+1078,2025-09-25,view,History,World History
+1079,2025-12-02,download,CS,Algorithms
+1080,2025-11-14,search,CS,
+1062,2025-12-15,view,Physics,General Physics
+1020,2025-10-28,view,Physics,General Physics
+1068,2025-11-17,search,CS,
+1008,2025-10-14,login,Math,
+1069,2025-10-01,view,CS,Python Basics
+1067,2025-09-30,view,History,History of Ukraine
+1057,2025-09-30,view,CS,Algorithms
+1046,2025-11-07,download,CS,Algorithms
+1055,2025-11-26,view,CS,Python Basics
+1044,2025-11-03,login,History,
+1096,2025-11-21,view,CS,Data Science Intro
+1044,2025-11-13,login,CS,
+1089,2025-10-04,search,CS,
+1070,2025-10-25,view,CS,Python Basics
+1024,2025-10-23,view,CS,Python Basics
+1042,2025-11-15,download,Math,Statistics
+1098,2025-11-29,view,Math,Linear Algebra
+1044,2025-09-22,view,CS,Algorithms
+1030,2025-09-08,login,Physics,
+1020,2025-12-04,view,CS,Algorithms
+1087,2025-09-27,view,Math,Linear Algebra
+1083,2025-10-20,view,CS,Python Basics
+1033,2025-11-22,login,CS,
+1016,2025-09-23,view,CS,Python Basics
+1092,2025-11-08,download,Math,Statistics
+1013,2025-09-28,search,CS,
+1018,2025-12-23,login,History,
+1033,2025-09-26,download,CS,Data Science Intro
+1006,2025-10-16,login,CS,
+1018,2025-09-27,login,Math,
+1017,2025-11-01,view,Physics,Mechanics
+1006,2025-09-26,download,Math,Linear Algebra
+1051,2025-09-23,download,CS,Python Basics
+1013,2025-11-24,download,History,World History
+1009,2025-11-18,download,Physics,Mechanics
+1051,2025-10-28,download,Math,Statistics
+1059,2025-11-09,view,Math,Statistics
+1067,2025-11-21,login,CS,
+1005,2025-11-06,view,History,World History
+1001,2025-11-30,view,CS,Python Basics
+1041,2025-09-02,view,CS,Algorithms
+1022,2025-12-13,login,Math,
+1015,2025-10-30,view,Physics,Mechanics
+1074,2025-10-19,login,CS,
+1002,2025-09-24,view,Math,Statistics
+1026,2025-09-29,view,History,World History
+1048,2025-11-04,view,Math,Linear Algebra
+1009,2025-10-08,login,Physics,
+1021,2025-09-27,login,CS,
+1044,2025-12-09,search,Math,
+1003,2025-11-15,login,CS,
+1046,2025-11-25,login,CS,
+1085,2025-09-11,view,Math,Linear Algebra
+1088,2025-10-01,download,Math,Calculus I
+1092,2025-10-30,view,CS,Data Science Intro
+1027,2025-12-08,download,CS,Python Basics
+1085,2025-12-05,search,CS,
+1032,2025-09-26,download,CS,Python Basics
+1001,2025-10-21,login,CS,
+1048,2025-09-25,view,Math,Linear Algebra
+1005,2025-12-12,view,CS,Python Basics
+1084,2025-10-01,view,History,World History
+1072,2025-11-27,download,Math,Linear Algebra
+1076,2025-11-16,login,Physics,
+1046,2025-12-15,login,CS,
+1087,2025-10-20,search,CS,
+1015,2025-10-06,view,CS,Python Basics
+1074,2025-09-24,login,CS,
+1004,2025-11-29,view,CS,Algorithms
+1090,2025-11-21,download,Physics,General Physics
+1049,2025-10-03,login,Physics,
+1057,2025-12-13,download,Math,Calculus I
+1056,2025-11-16,login,CS,
+1033,2025-12-08,view,CS,Python Basics
+1019,2025-11-30,login,Math,
+1034,2025-11-23,download,Physics,Mechanics
+1085,2025-09-11,view,CS,Python Basics
+1094,2025-12-22,view,Math,Linear Algebra
+1012,2025-10-05,download,Physics,Mechanics
+1017,2025-10-02,view,CS,Python Basics
+1066,2025-09-09,login,CS,
+1003,2025-11-23,login,CS,
+1001,2025-12-10,login,CS,
+1026,2025-09-14,search,CS,
+1031,2025-11-27,view,CS,Python Basics
+1014,2025-12-13,view,CS,Algorithms
+1091,2025-09-25,view,CS,Data Science Intro
+1018,2025-10-07,login,Math,
+1064,2025-11-11,view,Math,Statistics
+1030,2025-10-23,view,CS,Algorithms
+1031,2025-10-19,login,Math,
+1087,2025-09-19,view,CS,Python Basics
+1037,2025-11-18,login,CS,
+1002,2025-11-23,view,CS,Data Science Intro
+1038,2025-09-23,login,Math,
+1028,2025-11-05,view,Physics,General Physics
+1018,2025-10-25,view,CS,Data Science Intro
+1099,2025-09-09,login,Math,
+1076,2025-11-06,view,CS,Algorithms
+1039,2025-09-25,login,History,
+1083,2025-10-18,login,CS,
+1096,2025-10-20,login,Physics,
+1092,2025-11-17,download,CS,Algorithms
+1021,2025-10-28,view,CS,Python Basics
+1081,2025-10-13,view,Physics,Mechanics
+1067,2025-09-12,view,CS,Data Science Intro
+1015,2025-09-23,download,CS,Data Science Intro
+1028,2025-09-14,view,Physics,Mechanics
+1070,2025-12-24,view,CS,Data Science Intro
+1034,2025-10-10,login,Math,
+1024,2025-11-04,login,CS,
+1028,2025-12-22,login,Math,
+1035,2025-12-17,view,History,History of Ukraine
+1053,2025-11-11,view,Physics,General Physics
+1049,2025-12-07,view,CS,Python Basics
+1037,2025-12-07,view,CS,Algorithms
+1078,2025-10-23,view,Physics,Mechanics
+1025,2025-09-07,download,CS,Algorithms
+1020,2025-11-22,search,Math,
+1067,2025-11-26,login,Physics,
+1034,2025-12-08,login,Math,
+1048,2025-10-15,login,History,
+1025,2025-09-19,login,CS,
+1027,2025-12-13,view,CS,Python Basics
+1078,2025-10-03,login,CS,
+1022,2025-09-03,view,CS,Data Science Intro
+1076,2025-10-24,login,CS,
+1093,2025-12-14,view,Math,Linear Algebra
+1055,2025-11-11,view,CS,Algorithms
+1006,2025-12-12,download,History,World History
+1033,2025-10-10,view,CS,Python Basics
+1042,2025-12-22,view,Physics,General Physics
+1054,2025-11-23,search,CS,
+1062,2025-10-25,login,CS,
+1022,2025-09-11,login,CS,
+1035,2025-10-19,view,Math,Calculus I
+1091,2025-12-14,login,CS,
+1047,2025-12-15,view,CS,Python Basics
+1093,2025-11-16,download,Math,Linear Algebra
+1006,2025-11-30,view,CS,Data Science Intro
+1073,2025-12-10,download,CS,Python Basics
+1089,2025-09-11,view,CS,Python Basics
+1090,2025-11-17,login,CS,
+1056,2025-09-04,login,Math,
+1035,2025-11-16,search,Math,
+1087,2025-11-07,login,Physics,
+1093,2025-11-14,search,CS,
+1064,2025-12-22,login,CS,
+1090,2025-12-01,login,Math,
+1036,2025-11-28,download,CS,Python Basics
+1031,2025-12-02,login,Math,
+1079,2025-10-03,login,Math,
+1073,2025-09-23,login,Physics,
+1091,2025-09-25,view,History,World History
+1054,2025-09-05,view,Math,Statistics
+1099,2025-10-17,download,Math,Statistics
+1062,2025-12-18,login,CS,
+1008,2025-11-20,login,Math,
+1081,2025-10-12,download,Math,Statistics
+1008,2025-09-23,login,CS,
+1064,2025-12-15,view,Physics,Mechanics
+1008,2025-10-08,download,CS,Data Science Intro
+1031,2025-10-14,view,CS,Algorithms
+1073,2025-10-09,download,CS,Python Basics
+1018,2025-11-18,download,Physics,General Physics
+1035,2025-12-07,download,CS,Data Science Intro
+1016,2025-09-08,login,CS,
+1086,2025-10-01,login,Physics,
+1076,2025-12-19,download,CS,Algorithms
+1093,2025-11-19,login,History,
+1008,2025-09-20,view,Math,Linear Algebra
+1034,2025-11-14,search,CS,
+1054,2025-10-14,login,Physics,
+1062,2025-09-23,login,CS,
+1089,2025-10-31,download,CS,Data Science Intro
+1044,2025-12-09,download,History,World History
+1091,2025-10-29,view,Physics,General Physics
+1087,2025-10-02,login,Math,
+1062,2025-10-17,login,Math,
+1054,2025-11-15,view,Math,Linear Algebra
+1053,2025-12-14,view,CS,Data Science Intro
+1052,2025-10-18,login,CS,
+1012,2025-12-18,download,CS,Python Basics
+1037,2025-09-24,download,CS,Data Science Intro
+1081,2025-12-02,view,CS,Algorithms
+1073,2025-09-12,search,CS,
+1092,2025-10-27,view,CS,Python Basics
+1039,2025-11-27,login,Physics,
+1071,2025-11-14,download,CS,Python Basics
+1031,2025-09-02,view,Math,Linear Algebra
+1068,2025-11-14,download,Physics,General Physics
+1077,2025-10-07,login,CS,
+1019,2025-11-10,view,Physics,Mechanics
+1041,2025-11-14,login,CS,
+1071,2025-12-10,login,CS,
+1019,2025-11-07,view,Physics,General Physics
+1061,2025-12-08,view,Math,Statistics
+1006,2025-09-18,login,History,
+1065,2025-11-16,download,CS,Algorithms
+1082,2025-12-16,view,History,World History
+1026,2025-10-23,download,Math,Linear Algebra
+1086,2025-09-05,view,Physics,General Physics
+1077,2025-12-22,download,CS,Python Basics
+1021,2025-10-16,login,Physics,
+1084,2025-09-29,view,Math,Calculus I
+1019,2025-12-21,view,Math,Linear Algebra
+1091,2025-09-13,view,CS,Algorithms
+1078,2025-09-24,search,Math,
+1094,2025-12-08,view,CS,Python Basics
+1043,2025-09-17,download,Math,Statistics
+1084,2025-11-03,login,Math,
+1074,2025-11-13,view,Math,Statistics
+1023,2025-09-27,login,CS,
+1006,2025-11-04,view,History,History of Ukraine
+1025,2025-11-18,download,History,History of Ukraine
+1070,2025-12-13,view,Physics,General Physics
+1012,2025-10-12,login,CS,
+1036,2025-10-22,download,Physics,General Physics
+1058,2025-10-26,view,Physics,General Physics
+1010,2025-10-30,search,CS,
+1043,2025-10-01,search,CS,
+1075,2025-09-15,view,History,History of Ukraine
+1047,2025-10-27,login,CS,
+1018,2025-11-21,view,CS,Data Science Intro
+1043,2025-09-26,view,CS,Python Basics
+1011,2025-11-04,download,CS,Data Science Intro
+1085,2025-09-20,login,CS,
+1068,2025-09-12,login,CS,
+1030,2025-12-03,view,CS,Algorithms
+1055,2025-11-16,search,Math,
+1054,2025-09-26,view,CS,Python Basics
+1075,2025-10-21,view,Math,Calculus I
+1058,2025-10-24,view,CS,Algorithms
+1003,2025-09-10,login,CS,
+1047,2025-10-12,login,Math,
+1032,2025-09-26,search,CS,
+1002,2025-11-20,download,History,History of Ukraine
+1091,2025-09-09,download,Physics,General Physics
+1073,2025-11-23,download,Math,Calculus I
+1068,2025-09-09,view,History,History of Ukraine
+1043,2025-10-09,download,CS,Data Science Intro
+1007,2025-11-19,view,History,World History
+1083,2025-10-07,view,Math,Linear Algebra
+1062,2025-11-11,view,Physics,Mechanics
+1020,2025-10-30,view,Physics,Mechanics
+1004,2025-10-07,download,Physics,Mechanics
+1088,2025-11-05,view,History,World History
+1028,2025-10-05,login,CS,
+1065,2025-10-12,search,CS,
+1015,2025-12-08,view,Math,Statistics
+1071,2025-10-26,view,CS,Python Basics
+1006,2025-10-04,login,CS,
+1049,2025-12-06,view,CS,Python Basics
+1062,2025-12-03,view,Physics,Mechanics
+1036,2025-10-18,download,Physics,Mechanics
+1086,2025-11-15,download,CS,Data Science Intro
+1029,2025-11-21,download,CS,Python Basics
+1039,2025-09-21,download,CS,Python Basics
+1020,2025-09-10,login,Physics,
+1048,2025-10-03,download,Physics,Mechanics
+1084,2025-11-04,view,Math,Statistics
+1028,2025-12-12,view,Math,Calculus I
+1014,2025-09-11,search,CS,
+1061,2025-11-03,login,History,
+1010,2025-09-08,view,CS,Python Basics
+1070,2025-09-30,view,Math,Calculus I
+1002,2025-10-07,view,Math,Linear Algebra
+1025,2025-09-03,login,CS,
+1074,2025-10-04,login,Physics,
+1070,2025-12-01,download,CS,Python Basics
+1072,2025-10-18,login,CS,
+1044,2025-09-08,login,CS,
+1019,2025-12-20,search,CS,
+1020,2025-09-21,download,History,History of Ukraine
+1026,2025-09-30,login,CS,
+1042,2025-11-07,download,CS,Data Science Intro
+1017,2025-09-19,login,CS,
+1063,2025-12-24,login,Math,
+1026,2025-10-26,login,Physics,
+1026,2025-10-12,download,CS,Python Basics
+1089,2025-11-05,view,CS,Python Basics
+1035,2025-10-11,view,Math,Linear Algebra
+1098,2025-11-11,view,CS,Data Science Intro
+1096,2025-10-24,login,CS,
+1065,2025-12-14,download,Physics,General Physics
+1075,2025-09-14,view,CS,Algorithms
+1066,2025-11-14,download,Physics,Mechanics
+1020,2025-12-16,login,Physics,
+1042,2025-10-28,view,CS,Algorithms
+1019,2025-11-11,view,Math,Statistics
+1086,2025-11-20,view,Physics,General Physics
+1062,2025-12-04,view,Physics,General Physics
+1047,2025-12-19,view,Physics,Mechanics
+1047,2025-12-15,view,Physics,Mechanics
+1068,2025-09-11,view,CS,Python Basics
+1077,2025-10-18,search,CS,
+1077,2025-10-09,download,CS,Algorithms
+1077,2025-11-16,view,History,History of Ukraine
+1086,2025-11-16,login,Physics,
+1084,2025-09-15,download,History,History of Ukraine
+1062,2025-09-13,login,Physics,
+1016,2025-11-05,view,Physics,Mechanics
+1003,2025-09-12,login,Math,
+1059,2025-10-19,login,Physics,
+1051,2025-10-03,login,Physics,
+1082,2025-12-01,login,CS,
+1062,2025-11-18,download,CS,Data Science Intro
+1064,2025-12-24,download,CS,Algorithms
+1062,2025-11-28,view,CS,Algorithms
+1066,2025-09-22,download,Physics,Mechanics
+1073,2025-12-04,download,CS,Data Science Intro
+1048,2025-12-14,view,Math,Linear Algebra
+1014,2025-10-06,download,Math,Statistics
+1010,2025-10-19,login,CS,
+1057,2025-09-27,view,CS,Algorithms
+1057,2025-12-14,view,CS,Python Basics
+1003,2025-11-12,login,CS,
+1002,2025-09-23,download,Physics,General Physics
+1013,2025-09-28,view,Physics,General Physics
+1038,2025-12-18,login,Math,
+1079,2025-10-13,login,Math,
+1024,2025-10-06,view,Physics,Mechanics
+1020,2025-12-10,login,CS,
+1063,2025-11-23,view,Math,Statistics
+1064,2025-11-12,view,Physics,General Physics
+1099,2025-12-05,view,CS,Python Basics
+1005,2025-12-22,view,CS,Python Basics
+1002,2025-09-14,download,CS,Python Basics
+1016,2025-11-18,download,Math,Linear Algebra
+1093,2025-09-24,download,CS,Data Science Intro
+1002,2025-09-27,login,Math,
+1072,2025-12-01,login,CS,
+1093,2025-11-04,view,Physics,General Physics
+1090,2025-11-20,view,CS,Algorithms
+1013,2025-11-05,search,CS,
+1088,2025-09-11,search,CS,
+1041,2025-09-27,view,Physics,Mechanics
+1065,2025-09-17,view,CS,Python Basics
+1093,2025-11-21,search,CS,
+1070,2025-12-13,login,Math,
+1020,2025-11-18,view,CS,Data Science Intro
+1010,2025-12-04,login,CS,
+1079,2025-11-24,download,Physics,Mechanics
+1009,2025-12-22,login,CS,
+1044,2025-11-25,login,CS,
+1094,2025-10-03,view,CS,Data Science Intro
+1082,2025-11-10,login,Math,
+1030,2025-12-21,login,Physics,
+1009,2025-10-01,search,CS,
+1003,2025-10-05,view,History,History of Ukraine
+1034,2025-12-14,login,CS,
+1085,2025-12-18,view,Physics,Mechanics
+1098,2025-11-03,download,Math,Linear Algebra
+1015,2025-09-06,view,Math,Linear Algebra
+1038,2025-09-26,login,CS,
+1051,2025-11-12,search,Math,
+1059,2025-11-09,login,CS,
+1013,2025-10-13,login,CS,
+1091,2025-11-22,view,Physics,Mechanics
+1082,2025-12-16,login,CS,
+1093,2025-11-07,view,Physics,General Physics
+1002,2025-11-28,download,Math,Statistics
+1027,2025-11-28,login,History,
+1003,2025-11-07,view,History,History of Ukraine
+1038,2025-12-14,view,Math,Linear Algebra
+1049,2025-10-11,view,CS,Algorithms
+1071,2025-11-22,view,History,History of Ukraine
+1098,2025-09-23,view,Math,Linear Algebra
+1041,2025-12-09,view,CS,Algorithms
+1091,2025-10-17,login,CS,
+1011,2025-12-23,login,Math,
+1046,2025-09-18,download,CS,Algorithms
+1010,2025-11-12,login,CS,
+1003,2025-10-25,view,History,History of Ukraine
+1024,2025-11-17,login,CS,
+1024,2025-09-27,login,CS,
+1039,2025-11-02,download,CS,Python Basics
+1001,2025-12-16,login,CS,
+1062,2025-11-20,view,CS,Python Basics
+1013,2025-09-09,view,CS,Data Science Intro
+1070,2025-11-16,view,History,World History
+1047,2025-11-30,view,CS,Algorithms
+1069,2025-10-28,login,Math,
+1071,2025-10-12,download,Physics,Mechanics
+1021,2025-10-30,login,Physics,
+1033,2025-10-08,view,CS,Python Basics
+1041,2025-09-30,login,Physics,
+1049,2025-10-17,download,CS,Data Science Intro
+1089,2025-11-04,download,CS,Data Science Intro
+1003,2025-10-19,search,CS,
+1050,2025-09-02,login,Math,
+1036,2025-10-31,login,CS,
+1020,2025-10-20,login,CS,
+1068,2025-11-20,view,Physics,General Physics
+1033,2025-11-19,view,CS,Python Basics
+1064,2025-11-19,search,CS,
+1088,2025-11-12,view,Math,Calculus I
+1092,2025-10-31,view,Physics,Mechanics
+1074,2025-10-31,login,CS,
+1046,2025-10-01,view,Physics,General Physics
+1099,2025-10-23,view,Physics,Mechanics
+1007,2025-09-04,view,Math,Statistics
+1075,2025-12-21,search,CS,
+1075,2025-09-30,view,Math,Calculus I
+1043,2025-12-04,search,CS,
+1080,2025-11-19,login,CS,
+1019,2025-11-20,login,CS,
+1058,2025-11-02,login,CS,
+1100,2025-10-13,login,CS,
+1038,2025-11-24,download,Math,Calculus I
+1080,2025-09-16,search,Math,
+1072,2025-10-13,download,CS,Python Basics
+1088,2025-11-06,view,CS,Algorithms
+1009,2025-11-22,download,CS,Data Science Intro
+1061,2025-11-26,download,Math,Statistics
+1033,2025-11-17,login,CS,
+1007,2025-10-01,view,Physics,General Physics
+1078,2025-12-15,view,Physics,Mechanics
+1049,2025-11-12,view,Math,Statistics
+1054,2025-11-08,download,Math,Statistics
+1058,2025-11-27,view,Math,Linear Algebra
+1068,2025-10-25,view,Math,Statistics
+1021,2025-10-22,download,CS,Python Basics
+1044,2025-10-02,login,CS,
+1069,2025-11-07,view,CS,Algorithms
+1053,2025-09-04,download,History,History of Ukraine
+1047,2025-12-17,view,CS,Data Science Intro
+1095,2025-10-29,view,Physics,General Physics
+1083,2025-09-29,view,CS,Python Basics
+1090,2025-09-04,download,History,World History
+1022,2025-10-18,login,Math,
+1023,2025-11-07,search,CS,
+1085,2025-09-26,download,CS,Algorithms
+1029,2025-12-20,login,Physics,
+1019,2025-10-16,download,CS,Python Basics
+1014,2025-10-14,view,CS,Python Basics
+1012,2025-10-25,login,Math,
+1033,2025-09-29,view,CS,Algorithms
+1089,2025-12-12,login,CS,
+1041,2025-12-04,view,CS,Python Basics
+1028,2025-11-22,download,CS,Python Basics
+1098,2025-12-23,download,Physics,Mechanics
+1063,2025-11-25,search,CS,
+1060,2025-09-18,view,Math,Calculus I
+1069,2025-12-22,search,Math,
+1034,2025-11-08,view,CS,Data Science Intro
+1026,2025-09-01,download,CS,Data Science Intro
+1033,2025-10-03,view,CS,Python Basics
+1090,2025-11-26,download,CS,Data Science Intro
+1012,2025-11-04,login,CS,
+1090,2025-09-09,search,Physics,
+1078,2025-09-03,login,CS,
+1073,2025-09-13,download,CS,Python Basics
+1019,2025-11-28,view,Math,Calculus I
+1039,2025-11-23,login,Physics,
+1025,2025-11-28,login,History,
+1020,2025-12-05,download,CS,Data Science Intro
+1084,2025-09-03,view,Math,Calculus I
+1095,2025-10-07,download,CS,Python Basics
+1004,2025-11-25,download,Physics,Mechanics
+1099,2025-10-07,view,History,World History
+1012,2025-09-11,login,CS,
+1038,2025-10-30,view,CS,Data Science Intro
+1033,2025-09-10,view,CS,Algorithms
+1092,2025-10-13,login,History,
+1019,2025-09-21,login,Math,
+1027,2025-09-17,download,CS,Data Science Intro
+1033,2025-09-01,download,Physics,General Physics
+1059,2025-11-19,login,CS,
+1083,2025-10-24,view,CS,Python Basics
+1069,2025-10-25,search,CS,
+1095,2025-10-03,login,Physics,
+1016,2025-11-19,login,Physics,
+1078,2025-12-16,login,Physics,
+1022,2025-09-16,download,CS,Python Basics
+1064,2025-11-30,download,Physics,General Physics
+1012,2025-10-11,login,CS,
+1086,2025-10-20,view,CS,Data Science Intro
+1050,2025-09-29,login,CS,
+1017,2025-10-26,view,Physics,Mechanics
+1067,2025-09-23,login,CS,
+1061,2025-09-23,download,Physics,General Physics
+1016,2025-10-11,download,CS,Python Basics
+1086,2025-11-20,download,CS,Python Basics
+1052,2025-09-02,login,CS,
+1086,2025-10-13,login,History,
+1081,2025-09-12,login,Math,
+1041,2025-09-07,login,Physics,
+1069,2025-11-20,view,Math,Statistics
+1080,2025-11-24,search,Physics,
+1079,2025-11-16,login,Math,
+1072,2025-10-13,login,Math,
+1010,2025-10-01,download,CS,Python Basics
+1087,2025-12-06,download,Math,Statistics
+1093,2025-09-30,login,History,
+1060,2025-12-09,login,CS,
+1003,2025-10-06,download,CS,Algorithms
+1090,2025-11-19,view,CS,Python Basics
+1005,2025-12-10,download,Math,Statistics
+1083,2025-10-17,view,CS,Algorithms
+1095,2025-09-09,view,CS,Data Science Intro
+1054,2025-11-13,view,Physics,General Physics
+1070,2025-11-29,view,Math,Statistics
+1050,2025-09-19,view,CS,Python Basics
+1066,2025-10-10,view,CS,Python Basics
+1055,2025-10-21,download,Math,Statistics
+1072,2025-09-09,login,CS,
+1070,2025-11-24,download,History,History of Ukraine
+1014,2025-09-24,search,CS,
+1090,2025-12-17,download,CS,Python Basics
+1066,2025-10-12,search,CS,
+1009,2025-10-06,view,CS,Python Basics
+1042,2025-10-31,search,Physics,
+1018,2025-11-09,download,CS,Python Basics
+1043,2025-10-30,login,Physics,
+1050,2025-10-02,login,Physics,
+1013,2025-10-17,view,CS,Data Science Intro
+1065,2025-09-29,view,CS,Algorithms
+1074,2025-11-22,search,History,
+1045,2025-09-13,login,Math,
+1100,2025-09-25,search,CS,
+1007,2025-10-16,view,Physics,General Physics
+1021,2025-09-01,view,CS,Python Basics
+1004,2025-12-19,view,CS,Data Science Intro
+1055,2025-10-27,view,CS,Algorithms
+1024,2025-11-08,login,CS,
+1076,2025-11-08,view,History,History of Ukraine
+1018,2025-10-14,login,CS,
+1060,2025-09-18,download,CS,Python Basics
+1059,2025-09-02,login,Physics,
+1063,2025-12-01,download,History,World History
+1099,2025-12-10,view,Math,Calculus I
+1048,2025-10-02,view,Physics,Mechanics
+1038,2025-11-02,search,CS,
+1086,2025-11-01,login,CS,
+1062,2025-10-05,download,CS,Data Science Intro
+1056,2025-12-18,login,CS,
+1045,2025-10-06,view,Math,Statistics
+1015,2025-10-30,view,CS,Data Science Intro
+1055,2025-11-16,search,Physics,
+1095,2025-11-19,view,Math,Calculus I
+1006,2025-12-09,download,Physics,General Physics
+1007,2025-12-10,login,CS,
+1017,2025-11-05,login,CS,
+1052,2025-09-22,search,CS,
+1038,2025-09-26,download,Math,Statistics
+1031,2025-11-16,login,CS,
+1018,2025-12-15,login,CS,
+1035,2025-10-15,download,Physics,General Physics
+1009,2025-11-15,view,Physics,Mechanics
+1097,2025-10-21,login,History,
+1044,2025-11-04,login,CS,
+1025,2025-11-26,view,Physics,Mechanics
+1038,2025-09-11,download,CS,Python Basics
+1049,2025-12-22,download,Math,Linear Algebra
+1097,2025-11-10,login,CS,
+1020,2025-10-21,view,Math,Linear Algebra
+1027,2025-12-20,view,History,World History
+1079,2025-09-06,download,CS,Python Basics
+1029,2025-10-31,view,CS,Algorithms
+1010,2025-10-24,login,CS,
+1056,2025-12-11,login,Physics,
+1029,2025-09-02,login,CS,
+1079,2025-12-20,login,Math,
+1066,2025-12-10,view,Physics,General Physics
+1024,2025-10-09,download,Math,Calculus I
+1055,2025-12-18,login,Physics,
+1053,2025-09-30,view,CS,Algorithms
+1049,2025-11-12,login,History,
+1079,2025-10-24,view,CS,Algorithms
+1027,2025-09-08,view,CS,Python Basics
+1063,2025-12-21,search,CS,
+1030,2025-11-25,login,Math,
+1050,2025-10-11,login,Math,
+1051,2025-11-07,view,History,World History
+1030,2025-11-21,search,CS,
+1026,2025-09-23,view,History,World History
+1002,2025-11-27,search,CS,
+1078,2025-09-04,login,CS,
+1072,2025-11-05,login,CS,
+1021,2025-12-02,view,Math,Calculus I
+1052,2025-12-04,view,History,World History
+1070,2025-09-11,view,Math,Linear Algebra
+1093,2025-11-28,login,CS,
+1082,2025-11-27,login,CS,
+1012,2025-09-07,login,CS,
+1026,2025-09-15,view,History,World History
+1047,2025-12-04,login,CS,
+1083,2025-09-25,login,Physics,
+1063,2025-11-16,login,CS,
+1008,2025-11-07,search,CS,
+1039,2025-09-23,view,CS,Algorithms
+1021,2025-12-10,view,CS,Python Basics
+1084,2025-11-26,download,CS,Data Science Intro
+1066,2025-11-02,login,CS,
+1098,2025-11-18,download,Physics,General Physics
+1087,2025-09-17,login,History,
+1073,2025-11-19,download,Math,Statistics
+1095,2025-11-09,view,Physics,Mechanics
+1077,2025-11-19,view,Math,Linear Algebra
+1075,2025-11-27,login,CS,
+1060,2025-11-02,download,Physics,Mechanics
+1076,2025-09-14,view,Physics,Mechanics
+1071,2025-09-10,view,CS,Data Science Intro
+1090,2025-10-20,download,CS,Algorithms
+1042,2025-11-20,download,CS,Data Science Intro
+1039,2025-11-12,view,CS,Python Basics
+1018,2025-09-23,search,CS,
+1068,2025-09-25,view,CS,Algorithms
+1090,2025-10-31,view,Math,Linear Algebra
+1005,2025-11-01,view,Math,Calculus I
+1059,2025-11-07,search,Math,
+1027,2025-09-10,login,CS,
+1061,2025-10-21,view,Math,Calculus I
+1070,2025-11-02,view,History,World History
+1089,2025-10-29,download,Physics,Mechanics
+1048,2025-10-02,login,CS,
+1074,2025-10-04,view,CS,Algorithms
+1053,2025-09-19,view,CS,Python Basics
+1081,2025-10-17,view,CS,Algorithms
+1019,2025-11-01,download,CS,Data Science Intro
+1026,2025-12-13,search,Physics,
+1001,2025-09-08,view,CS,Python Basics
+1047,2025-10-25,view,CS,Python Basics
+1010,2025-10-26,login,Math,
+1017,2025-10-31,download,CS,Data Science Intro
+1017,2025-10-20,view,CS,Python Basics
+1080,2025-11-11,search,CS,
+1088,2025-11-19,view,CS,Algorithms
+1033,2025-09-18,view,CS,Data Science Intro
+1081,2025-11-03,login,CS,
+1010,2025-11-23,login,Physics,
+1029,2025-09-12,view,Math,Statistics
+1012,2025-09-21,login,Physics,
+1054,2025-10-04,view,Physics,General Physics
+1090,2025-12-14,download,Math,Statistics
+1088,2025-09-21,download,CS,Data Science Intro
+1096,2025-10-02,view,Physics,Mechanics
+1004,2025-11-25,view,History,History of Ukraine
+1056,2025-09-24,login,CS,
+1015,2025-11-08,view,Math,Statistics
+1063,2025-10-05,login,Physics,
+1094,2025-09-18,view,CS,Data Science Intro
+1048,2025-10-10,view,CS,Python Basics
+1056,2025-10-01,download,Physics,General Physics
+1083,2025-11-02,download,Math,Calculus I
+1048,2025-12-21,login,CS,
+1029,2025-11-13,login,Math,
+1074,2025-11-22,view,CS,Python Basics
+1097,2025-10-04,view,Physics,Mechanics
+1019,2025-12-18,login,CS,
+1042,2025-09-13,login,CS,
+1020,2025-10-20,login,CS,
+1037,2025-09-12,login,Physics,
+1054,2025-09-02,view,CS,Data Science Intro
+1009,2025-11-01,login,CS,
+1076,2025-09-01,view,CS,Algorithms
+1080,2025-10-01,login,Math,
+1082,2025-09-26,view,Math,Linear Algebra
+1087,2025-09-03,login,History,
+1063,2025-11-30,view,CS,Python Basics
+1037,2025-12-03,search,History,
+1021,2025-12-14,login,Math,
+1014,2025-12-03,login,CS,
+1085,2025-10-27,download,CS,Python Basics
+1091,2025-11-19,download,Physics,General Physics
+1047,2025-09-06,view,CS,Python Basics
+1014,2025-09-16,view,Physics,Mechanics
+1081,2025-09-12,login,CS,
+1041,2025-10-23,download,Math,Calculus I
+1064,2025-09-24,view,CS,Data Science Intro
+1037,2025-11-24,login,Math,
+1041,2025-12-06,view,CS,Algorithms
+1030,2025-10-27,login,Math,
+1030,2025-12-07,view,Math,Statistics
+1018,2025-11-16,view,Math,Calculus I
+1094,2025-10-01,download,Physics,Mechanics
+1077,2025-09-25,download,Physics,General Physics
+1006,2025-09-24,login,History,
+1009,2025-12-05,view,CS,Algorithms
+1069,2025-10-23,view,Physics,General Physics
+1090,2025-09-14,download,CS,Algorithms
+1037,2025-10-23,view,CS,Algorithms
+1001,2025-11-07,login,CS,
+1087,2025-11-30,view,CS,Algorithms
+1080,2025-10-11,view,Math,Linear Algebra
+1096,2025-09-26,view,CS,Algorithms
+1005,2025-11-16,view,CS,Algorithms
+1054,2025-09-11,view,CS,Data Science Intro
+1003,2025-12-09,search,CS,
+1062,2025-09-27,view,Math,Calculus I
+1061,2025-10-14,search,Math,
+1008,2025-10-18,view,History,World History
+1079,2025-11-27,search,History,
+1013,2025-11-12,login,History,
+1058,2025-10-05,login,CS,
+1093,2025-11-26,search,History,
+1054,2025-09-14,login,CS,
+1027,2025-10-17,view,CS,Python Basics
+1044,2025-09-18,view,CS,Algorithms
+1093,2025-12-03,search,Math,
+1047,2025-09-29,view,CS,Python Basics
+1024,2025-09-15,view,CS,Python Basics
+1071,2025-11-11,download,CS,Python Basics
+1081,2025-10-10,login,Physics,
+1001,2025-10-04,login,Math,
+1007,2025-11-04,view,CS,Algorithms
+1095,2025-10-24,login,Math,
+1059,2025-09-06,view,Math,Linear Algebra
+1024,2025-11-20,view,Math,Statistics
+1042,2025-10-09,view,CS,Python Basics
+1021,2025-11-21,view,CS,Python Basics
+1051,2025-11-15,download,CS,Data Science Intro
+1071,2025-09-26,download,Math,Statistics
+1004,2025-09-21,search,Math,
+1015,2025-10-05,download,History,World History
+1042,2025-10-17,view,CS,Python Basics
+1084,2025-10-04,login,Math,
+1069,2025-12-10,download,CS,Algorithms
+1046,2025-09-23,view,CS,Algorithms
+1093,2025-12-16,download,CS,Algorithms
+1063,2025-11-07,login,Physics,
+1053,2025-10-22,login,Math,
+1052,2025-12-16,view,CS,Python Basics
+1075,2025-12-08,view,CS,Data Science Intro
+1067,2025-12-23,search,CS,
+1069,2025-09-09,view,CS,Algorithms
+1003,2025-11-12,view,CS,Python Basics
+1063,2025-10-25,login,History,
+1069,2025-09-15,search,Physics,
+1003,2025-12-12,login,Math,
+1037,2025-11-04,view,Math,Statistics
+1026,2025-10-23,login,Physics,
+1010,2025-11-11,download,CS,Algorithms
+1056,2025-11-13,login,CS,
+1053,2025-10-23,login,CS,
+1062,2025-11-17,login,Physics,
+1027,2025-09-29,view,CS,Python Basics
+1060,2025-12-02,login,CS,
+1034,2025-12-05,login,CS,
+1019,2025-12-20,login,Math,
+1035,2025-12-18,download,Math,Statistics
+1090,2025-09-24,download,CS,Python Basics
+1073,2025-10-27,download,CS,Algorithms
+1001,2025-10-30,download,Math,Statistics
+1058,2025-12-01,view,CS,Algorithms
+1090,2025-09-16,login,CS,
+1083,2025-09-06,view,Physics,General Physics
+1008,2025-11-17,download,History,World History
+1087,2025-09-23,view,CS,Data Science Intro
+1010,2025-10-17,download,CS,Algorithms
+1055,2025-11-19,download,Math,Calculus I
+1028,2025-09-19,view,CS,Python Basics
+1043,2025-09-11,login,CS,
+1050,2025-09-28,download,Math,Statistics
+1039,2025-10-04,download,CS,Python Basics
+1012,2025-09-02,view,Math,Calculus I
+1090,2025-11-06,view,Physics,Mechanics
+1099,2025-11-20,login,Physics,
+1057,2025-12-06,download,History,World History
+1086,2025-12-03,search,Math,
+1098,2025-10-18,download,Physics,Mechanics
+1033,2025-10-14,search,Physics,
+1089,2025-10-06,view,History,World History
+1097,2025-09-30,login,History,
+1049,2025-09-24,view,CS,Python Basics
+1091,2025-11-11,login,Math,
+1020,2025-11-11,view,CS,Data Science Intro
+1043,2025-09-08,download,CS,Algorithms
+1023,2025-10-16,download,CS,Algorithms
+1076,2025-11-03,search,History,
+1069,2025-11-06,login,History,
+1044,2025-12-10,login,Physics,
+1054,2025-11-13,view,CS,Algorithms
+1025,2025-11-25,download,CS,Python Basics
+1030,2025-12-01,view,Math,Calculus I
+1001,2025-10-07,view,CS,Python Basics
+1047,2025-11-24,login,CS,
+1086,2025-09-12,download,History,History of Ukraine
+1090,2025-09-05,view,History,History of Ukraine
+1063,2025-12-19,view,Math,Statistics
+1047,2025-09-08,view,CS,Algorithms
+1053,2025-12-04,login,Math,
+1096,2025-10-22,view,CS,Algorithms
+1082,2025-09-01,view,History,History of Ukraine
+1006,2025-12-17,download,History,History of Ukraine
+1014,2025-09-05,download,CS,Python Basics
+1071,2025-11-19,view,CS,Python Basics
+1033,2025-10-14,view,History,World History
+1032,2025-12-23,login,CS,
+1087,2025-10-24,view,CS,Python Basics
+1061,2025-11-09,login,Math,
+1051,2025-11-15,search,CS,
+1018,2025-12-18,download,Math,Linear Algebra
+1049,2025-10-11,download,Physics,Mechanics
+1025,2025-11-05,view,History,World History
+1042,2025-09-18,login,Math,
+1010,2025-10-07,download,CS,Python Basics
+1009,2025-11-27,download,CS,Algorithms
+1037,2025-09-19,search,CS,
+1094,2025-11-10,view,Physics,Mechanics
+1046,2025-11-14,search,CS,
+1003,2025-09-28,search,CS,
+1035,2025-11-16,view,CS,Algorithms
+1075,2025-10-29,view,History,World History
+1095,2025-12-04,download,CS,Python Basics
+1097,2025-11-01,download,CS,Data Science Intro
+1006,2025-12-03,view,CS,Data Science Intro
+1091,2025-12-11,view,CS,Python Basics
+1072,2025-11-17,login,Math,
+1076,2025-10-27,view,CS,Data Science Intro
+1048,2025-11-17,search,Math,
+1041,2025-12-01,view,CS,Data Science Intro
+1095,2025-11-20,download,Physics,General Physics
+1013,2025-09-19,view,Physics,General Physics
+1037,2025-09-25,login,CS,
+1087,2025-09-14,view,CS,Algorithms
+1012,2025-09-13,view,CS,Algorithms
+1038,2025-10-20,search,CS,
+1061,2025-09-08,view,CS,Algorithms
+1100,2025-10-30,view,CS,Algorithms
+1040,2025-10-15,login,History,
+1095,2025-09-13,view,Math,Linear Algebra
+1093,2025-11-26,view,Math,Calculus I
+1068,2025-12-04,view,CS,Data Science Intro
+1015,2025-12-10,view,Math,Calculus I
+1085,2025-09-09,login,Math,
+1087,2025-10-19,search,Math,
+1054,2025-09-30,view,CS,Data Science Intro
+1077,2025-09-07,view,CS,Python Basics
+1089,2025-11-19,download,Math,Statistics
+1078,2025-10-21,login,Physics,
+1017,2025-10-05,view,CS,Python Basics
+1004,2025-11-26,search,CS,
+1053,2025-11-24,login,CS,
+1052,2025-10-28,view,CS,Python Basics
+1079,2025-10-04,download,Math,Calculus I
+1020,2025-11-12,download,Math,Linear Algebra
+1078,2025-09-17,view,CS,Python Basics
+1027,2025-11-09,view,Physics,Mechanics
+1099,2025-09-23,search,History,
+1092,2025-11-26,download,CS,Algorithms
+1057,2025-12-05,view,CS,Algorithms
+1050,2025-10-22,login,CS,
+1009,2025-10-31,download,History,History of Ukraine
+1081,2025-09-22,login,CS,
+1096,2025-09-30,view,Physics,Mechanics
+1048,2025-10-14,search,CS,
+1085,2025-12-01,login,CS,
+1054,2025-11-17,login,CS,
+1018,2025-12-05,view,CS,Algorithms
+1015,2025-10-23,login,History,
+1080,2025-09-16,view,Physics,Mechanics
+1013,2025-12-17,view,Physics,General Physics
+1029,2025-10-07,view,Math,Statistics
+1034,2025-10-18,download,CS,Python Basics
+1013,2025-11-26,login,History,
+1099,2025-11-04,download,History,World History
+1077,2025-09-05,login,CS,
+1024,2025-09-18,view,Math,Statistics
+1085,2025-11-28,download,Physics,Mechanics
+1023,2025-09-22,view,Math,Statistics
+1099,2025-10-09,login,CS,
+1002,2025-09-24,view,Physics,General Physics
+1060,2025-10-20,download,Math,Statistics
+1065,2025-09-27,download,Math,Statistics
+1059,2025-09-08,download,CS,Python Basics
+1094,2025-12-12,login,Physics,
+1011,2025-09-10,download,Math,Statistics
+1020,2025-11-20,view,History,World History
+1046,2025-10-22,view,Math,Statistics
+1026,2025-10-25,view,CS,Data Science Intro
+1060,2025-11-13,view,Physics,Mechanics
+1021,2025-09-24,search,CS,
+1062,2025-12-14,login,History,
+1042,2025-12-19,download,CS,Algorithms
+1042,2025-10-17,search,Math,
+1037,2025-10-04,login,Math,
+1019,2025-11-17,view,Physics,General Physics
+1042,2025-11-20,download,CS,Python Basics
+1053,2025-12-09,login,CS,
+1017,2025-12-04,view,History,History of Ukraine
+1013,2025-10-18,view,CS,Python Basics
+1026,2025-11-20,search,CS,
+1013,2025-11-08,view,Physics,Mechanics
+1047,2025-09-04,view,Physics,Mechanics
+1006,2025-09-27,login,Math,
+1048,2025-11-06,download,CS,Algorithms
+1071,2025-10-06,download,CS,Algorithms
+1067,2025-11-25,login,Math,
+1069,2025-09-10,login,CS,
+1099,2025-10-21,view,CS,Algorithms
+1083,2025-11-09,login,CS,
+1062,2025-11-30,view,Physics,General Physics
+1019,2025-10-13,download,Physics,Mechanics
+1091,2025-10-11,view,CS,Algorithms
+1048,2025-11-06,login,CS,
+1006,2025-09-20,view,CS,Python Basics
+1013,2025-11-25,search,History,
+1021,2025-12-13,view,Math,Statistics
+1060,2025-09-23,view,CS,Algorithms
+1030,2025-12-05,view,History,History of Ukraine
+1087,2025-12-02,view,CS,Python Basics
+1083,2025-09-11,download,Physics,Mechanics
+1014,2025-10-20,view,Math,Statistics
+1016,2025-10-25,view,Physics,Mechanics
+1100,2025-10-18,download,CS,Data Science Intro
+1080,2025-12-04,login,CS,
+1010,2025-12-13,search,CS,
+1100,2025-12-13,download,Math,Statistics
+1057,2025-11-08,login,Physics,
+1048,2025-11-15,view,CS,Algorithms
+1021,2025-09-27,view,CS,Data Science Intro
+1096,2025-09-26,download,Physics,General Physics
+1068,2025-10-07,view,History,World History
+1042,2025-10-22,search,CS,
+1063,2025-11-20,login,CS,
+1052,2025-09-18,search,CS,
+1005,2025-11-21,download,CS,Data Science Intro
+1007,2025-10-20,view,Physics,General Physics
+1047,2025-12-24,view,History,History of Ukraine
+1070,2025-09-02,search,CS,
+1056,2025-12-08,login,CS,
+1043,2025-11-30,login,Physics,
+1053,2025-09-16,download,Math,Statistics
+1055,2025-09-01,view,History,World History
+1060,2025-10-29,view,Physics,General Physics
+1042,2025-09-27,view,Math,Calculus I
+1024,2025-09-24,view,Math,Statistics
+1066,2025-09-14,view,Math,Statistics
+1040,2025-10-12,view,Physics,Mechanics
+1079,2025-09-26,download,Math,Statistics
+1082,2025-12-18,view,CS,Algorithms
+1039,2025-11-04,search,CS,
+1007,2025-11-11,login,Math,
+1071,2025-11-24,login,Physics,
+1087,2025-10-27,login,CS,
+1027,2025-10-24,download,CS,Algorithms
+1042,2025-09-03,view,Math,Calculus I
+1031,2025-09-10,view,CS,Python Basics
+1021,2025-12-09,download,CS,Python Basics
+1020,2025-12-22,view,Physics,General Physics
+1003,2025-09-02,view,Math,Calculus I
+1071,2025-09-05,view,Math,Calculus I
+1013,2025-09-30,view,Physics,General Physics
+1028,2025-12-01,view,Physics,General Physics
+1057,2025-10-27,view,CS,Python Basics
+1086,2025-10-07,search,CS,
+1054,2025-10-18,download,CS,Algorithms
+1078,2025-10-18,view,CS,Algorithms
+1044,2025-12-17,view,CS,Data Science Intro
+1022,2025-09-16,view,Physics,Mechanics
+1010,2025-09-25,login,CS,
+1033,2025-10-01,view,Math,Calculus I
+1004,2025-11-07,download,CS,Data Science Intro
+1045,2025-09-04,view,Physics,Mechanics
+1022,2025-11-30,view,Physics,Mechanics
+1005,2025-11-19,view,CS,Data Science Intro
+1045,2025-10-17,search,CS,
+1073,2025-11-16,login,CS,
+1081,2025-12-19,view,CS,Algorithms
+1020,2025-11-27,login,CS,
+1092,2025-11-08,download,CS,Algorithms
+1039,2025-09-21,search,CS,
+1054,2025-12-16,view,CS,Algorithms
+1078,2025-10-20,view,Math,Statistics
+1043,2025-11-16,view,CS,Python Basics
+1081,2025-10-31,view,CS,Data Science Intro
+1081,2025-11-01,view,CS,Algorithms
+1064,2025-11-30,view,CS,Python Basics
+1076,2025-10-14,view,Physics,General Physics
+1034,2025-11-26,login,CS,
+1029,2025-10-05,view,CS,Algorithms
+1073,2025-11-17,login,CS,
+1067,2025-12-02,view,CS,Data Science Intro
+1082,2025-10-30,view,CS,Data Science Intro
+1090,2025-12-18,view,Physics,Mechanics
+1050,2025-09-30,login,CS,
+1097,2025-10-12,view,Math,Linear Algebra
+1085,2025-10-28,login,CS,
+1031,2025-09-12,download,CS,Data Science Intro
+1033,2025-09-26,login,CS,
+1059,2025-09-15,download,CS,Data Science Intro
+1065,2025-12-21,view,History,World History
+1030,2025-09-10,view,Physics,Mechanics
+1006,2025-11-06,view,CS,Data Science Intro
+1058,2025-10-30,view,CS,Data Science Intro
+1024,2025-10-10,search,CS,
+1006,2025-12-05,view,CS,Data Science Intro
+1021,2025-11-01,view,CS,Python Basics
+1068,2025-10-09,login,CS,
+1061,2025-10-11,login,Physics,
+1051,2025-10-22,view,History,World History
+1045,2025-11-27,download,CS,Algorithms
+1065,2025-10-04,login,Math,
+1038,2025-09-26,login,CS,
+1021,2025-12-03,view,History,World History
+1032,2025-10-05,login,CS,
+1081,2025-11-07,view,CS,Python Basics
+1066,2025-11-18,view,Physics,Mechanics
+1067,2025-11-08,login,CS,
+1083,2025-10-10,view,CS,Python Basics
+1040,2025-11-13,view,Math,Linear Algebra
+1021,2025-10-05,download,Math,Calculus I
+1037,2025-09-23,download,Physics,Mechanics
+1010,2025-11-18,download,Math,Linear Algebra
+1053,2025-10-09,search,Physics,
+1021,2025-11-12,view,CS,Python Basics
+1088,2025-11-25,view,CS,Algorithms
+1033,2025-10-30,view,Math,Linear Algebra
+1083,2025-11-16,search,CS,
+1100,2025-09-02,login,CS,
+1071,2025-09-20,view,Math,Calculus I
+1004,2025-09-14,login,Math,
+1090,2025-11-29,view,CS,Algorithms
+1001,2025-11-29,view,CS,Algorithms
+1013,2025-10-17,login,CS,
+1003,2025-10-21,view,History,World History
+1001,2025-12-13,view,Math,Statistics
+1027,2025-09-14,view,CS,Python Basics
+1010,2025-09-24,download,CS,Python Basics
+1017,2025-12-12,download,CS,Algorithms
+1036,2025-11-10,view,History,History of Ukraine
+1029,2025-11-13,login,History,
+1069,2025-11-27,download,Math,Statistics
+1003,2025-11-02,download,History,History of Ukraine
+1019,2025-09-18,login,Math,
+1073,2025-09-03,search,CS,
+1068,2025-11-15,login,Math,
+1080,2025-11-02,search,History,
+1077,2025-12-04,search,CS,
+1044,2025-11-06,view,CS,Data Science Intro
+1062,2025-09-01,view,Math,Calculus I
+1073,2025-10-29,view,Physics,General Physics
+1015,2025-11-05,view,Physics,Mechanics
+1006,2025-10-23,login,CS,
+1034,2025-10-27,view,Math,Statistics
+1031,2025-11-21,download,Physics,General Physics
+1100,2025-11-20,login,CS,
+1020,2025-12-18,view,Math,Calculus I
+1027,2025-11-11,download,CS,Python Basics
+1084,2025-10-15,download,CS,Python Basics
+1030,2025-11-23,download,Physics,General Physics
+1005,2025-11-02,view,CS,Python Basics
+1094,2025-09-24,view,Math,Calculus I
+1074,2025-12-09,download,CS,Python Basics
+1036,2025-09-14,view,CS,Data Science Intro
+1037,2025-11-26,login,CS,
+1090,2025-09-04,view,Math,Calculus I
+1074,2025-11-24,search,CS,
+1019,2025-09-29,login,CS,
+1044,2025-09-16,view,CS,Algorithms
+1028,2025-11-04,search,Physics,
+1100,2025-12-19,login,CS,
+1064,2025-10-02,login,History,
+1046,2025-10-22,login,Math,
+1060,2025-11-04,login,CS,
+1055,2025-12-24,view,Physics,Mechanics
+1012,2025-11-10,login,Physics,
+1021,2025-09-14,download,CS,Algorithms
+1070,2025-11-30,download,Math,Linear Algebra
+1037,2025-09-14,view,CS,Python Basics
+1040,2025-12-16,download,CS,Data Science Intro
+1066,2025-11-16,download,CS,Algorithms
+1033,2025-11-27,download,CS,Data Science Intro
+1086,2025-11-08,view,History,World History
+1090,2025-10-01,login,CS,
+1087,2025-10-18,login,CS,
+1018,2025-09-27,login,History,
+1016,2025-11-16,login,Math,
+1028,2025-12-14,view,CS,Algorithms
+1076,2025-10-27,view,Physics,General Physics
+1054,2025-09-16,download,CS,Algorithms
+1017,2025-11-19,view,Math,Calculus I
+1058,2025-12-07,login,CS,
+1015,2025-12-12,login,Math,
+1057,2025-10-28,view,Math,Linear Algebra
+1001,2025-10-11,login,CS,
+1033,2025-10-03,login,Physics,
+1060,2025-11-26,view,CS,Python Basics
+1080,2025-10-09,login,Math,
+1012,2025-12-02,login,CS,
+1020,2025-11-18,download,CS,Data Science Intro
+1028,2025-10-20,download,Math,Linear Algebra
+1051,2025-10-17,view,History,History of Ukraine
+1084,2025-11-14,login,History,
+1037,2025-10-11,view,Math,Calculus I
+1027,2025-09-06,login,CS,
+1028,2025-09-28,login,Math,
+1066,2025-10-31,view,CS,Data Science Intro
+1043,2025-10-29,login,CS,
+1037,2025-11-10,view,CS,Python Basics
+1086,2025-10-01,search,CS,
+1024,2025-11-23,search,CS,
+1017,2025-09-19,search,CS,
+1047,2025-12-13,view,Math,Calculus I
+1042,2025-12-16,login,Physics,
+1050,2025-10-27,view,CS,Algorithms
+1096,2025-10-06,view,Physics,General Physics
+1083,2025-10-01,view,Physics,General Physics
+1044,2025-11-07,login,Physics,
+1004,2025-11-20,login,CS,
+1011,2025-10-01,view,CS,Data Science Intro
+1021,2025-12-19,view,CS,Algorithms
+1034,2025-09-16,login,Physics,
+1091,2025-09-22,view,Math,Statistics
+1064,2025-09-02,login,Math,
+1092,2025-11-22,login,CS,
+1030,2025-12-18,login,CS,
+1067,2025-10-16,download,History,World History
+1046,2025-11-11,view,CS,Algorithms
+1004,2025-11-19,login,Math,
+1055,2025-12-03,download,CS,Data Science Intro
+1034,2025-11-22,view,CS,Algorithms
+1053,2025-10-20,view,CS,Python Basics
+1016,2025-11-25,login,History,
+1099,2025-10-17,login,Physics,
+1054,2025-09-06,view,Physics,General Physics
+1100,2025-10-04,download,CS,Python Basics
+1002,2025-12-15,view,History,World History
+1014,2025-10-24,search,History,
+1018,2025-09-20,login,CS,
+1040,2025-10-09,view,CS,Python Basics
+1027,2025-12-09,view,CS,Python Basics
+1082,2025-09-23,search,Physics,
+1057,2025-11-01,login,CS,
+1052,2025-09-23,download,CS,Python Basics
+1046,2025-11-20,download,CS,Algorithms
+1078,2025-11-05,view,CS,Data Science Intro
+1059,2025-10-02,login,CS,
+1002,2025-12-21,login,CS,
+1013,2025-10-26,login,CS,
+1028,2025-11-03,login,CS,
+1041,2025-12-09,download,Math,Linear Algebra
+1056,2025-10-01,download,CS,Data Science Intro
+1008,2025-10-25,login,CS,
+1020,2025-11-17,login,Physics,
+1025,2025-10-22,view,Physics,General Physics
+1053,2025-10-08,download,CS,Python Basics
+1016,2025-09-16,download,CS,Algorithms
+1052,2025-12-11,download,Math,Statistics
+1049,2025-10-22,download,CS,Data Science Intro
+1025,2025-11-05,view,CS,Python Basics
+1070,2025-12-03,view,History,History of Ukraine
+1075,2025-12-01,search,CS,
+1017,2025-09-07,login,CS,
+1035,2025-10-21,view,CS,Python Basics
+1013,2025-09-18,view,Math,Linear Algebra
+1008,2025-10-18,download,History,World History
+1085,2025-09-27,view,CS,Algorithms
+1043,2025-12-08,login,CS,
+1041,2025-11-11,login,CS,
+1088,2025-11-24,download,Physics,General Physics
+1072,2025-09-07,download,Physics,General Physics
+1029,2025-10-08,download,CS,Python Basics
+1079,2025-09-23,view,CS,Python Basics
+1045,2025-09-08,view,Math,Calculus I
+1050,2025-12-19,download,CS,Algorithms
+1047,2025-12-12,view,CS,Python Basics
+1025,2025-09-27,view,CS,Algorithms
+1044,2025-12-05,download,CS,Data Science Intro
+1037,2025-09-27,login,CS,
+1085,2025-12-11,download,Physics,Mechanics
+1056,2025-09-30,download,Physics,General Physics
+1081,2025-12-15,search,Physics,
+1070,2025-09-20,view,CS,Python Basics
+1090,2025-09-12,download,CS,Data Science Intro
+1083,2025-11-08,login,CS,
+1028,2025-09-26,download,CS,Python Basics
+1001,2025-12-14,download,History,World History
+1077,2025-10-03,view,CS,Algorithms
+1030,2025-11-17,view,Math,Linear Algebra
+1011,2025-11-16,download,CS,Python Basics
+1099,2025-10-06,download,CS,Data Science Intro
+1007,2025-09-15,login,Physics,
+1067,2025-09-30,login,CS,
+1078,2025-10-11,login,CS,
+1013,2025-11-29,download,CS,Python Basics
+1085,2025-10-18,view,History,World History
+1024,2025-12-20,login,CS,
+1054,2025-10-23,view,Physics,General Physics
+1060,2025-12-12,login,CS,
+1021,2025-09-18,login,Math,
+1024,2025-09-30,search,CS,
+1025,2025-10-20,login,History,
+1087,2025-09-30,download,History,World History
+1094,2025-10-27,login,Physics,
+1098,2025-09-16,download,Physics,Mechanics
+1031,2025-11-05,download,CS,Algorithms
+1078,2025-10-10,download,CS,Python Basics
+1026,2025-10-10,view,Math,Linear Algebra
+1030,2025-09-19,login,Physics,
+1033,2025-11-17,view,Physics,Mechanics
+1100,2025-10-08,login,CS,
+1097,2025-09-06,download,CS,Algorithms
+1043,2025-10-17,search,CS,
+1004,2025-09-26,login,CS,
+1035,2025-09-10,view,Physics,General Physics
+1015,2025-10-05,login,CS,
+1085,2025-10-30,download,CS,Algorithms
+1073,2025-09-18,download,Physics,Mechanics
+1074,2025-10-21,download,Math,Calculus I
+1038,2025-10-14,search,CS,
+1034,2025-11-14,view,CS,Data Science Intro
+1043,2025-11-21,view,Physics,General Physics
+1020,2025-11-16,view,CS,Python Basics
+1002,2025-09-28,view,CS,Algorithms
+1006,2025-10-05,view,CS,Data Science Intro
+1094,2025-10-23,login,Physics,
+1059,2025-10-13,login,CS,
+1068,2025-12-15,search,CS,
+1034,2025-11-25,view,CS,Algorithms
+1026,2025-10-13,view,Physics,Mechanics
+1059,2025-12-23,view,History,World History
+1089,2025-10-16,download,Physics,Mechanics
+1012,2025-11-26,view,Physics,Mechanics
+1094,2025-11-13,download,CS,Python Basics
+1041,2025-12-12,download,CS,Algorithms
+1040,2025-10-24,search,Physics,
+1033,2025-12-01,download,Math,Linear Algebra
+1056,2025-10-27,view,History,World History
+1090,2025-11-20,view,CS,Python Basics
+1019,2025-12-22,view,CS,Algorithms
+1058,2025-09-08,login,Math,
+1026,2025-09-18,view,CS,Python Basics
+1003,2025-11-30,view,Math,Calculus I
+1022,2025-12-16,view,CS,Python Basics
+1023,2025-12-23,login,Physics,
+1080,2025-11-02,view,CS,Data Science Intro
+1049,2025-11-02,search,History,
+1097,2025-11-04,view,Math,Linear Algebra
+1028,2025-10-15,login,Math,
+1006,2025-09-27,login,CS,
+1064,2025-09-30,login,Math,
+1012,2025-11-30,login,CS,
+1085,2025-10-30,login,Physics,
+1052,2025-09-29,download,CS,Python Basics
+1018,2025-10-27,download,Physics,Mechanics
+1075,2025-12-19,view,CS,Algorithms
+1063,2025-09-21,login,CS,
+1055,2025-12-22,download,History,History of Ukraine
+1027,2025-10-16,login,CS,
+1096,2025-10-20,view,Physics,Mechanics
+1031,2025-10-08,download,Physics,Mechanics
+1009,2025-11-02,download,Physics,Mechanics
+1032,2025-11-05,view,CS,Data Science Intro
+1008,2025-12-13,download,Math,Linear Algebra
+1084,2025-10-01,download,Physics,General Physics
+1002,2025-09-17,search,CS,
+1044,2025-11-20,view,CS,Algorithms
+1094,2025-09-06,download,Math,Linear Algebra
+1057,2025-11-12,login,History,
+1092,2025-09-30,search,CS,
+1036,2025-11-11,view,CS,Data Science Intro
+1065,2025-11-16,view,Physics,General Physics
+1095,2025-11-17,view,CS,Algorithms
+1029,2025-10-17,login,CS,
+1037,2025-12-24,login,Physics,
+1064,2025-09-18,view,CS,Algorithms
+1090,2025-09-08,download,CS,Algorithms
+1017,2025-11-25,download,CS,Data Science Intro
+1056,2025-10-16,search,CS,
+1016,2025-11-08,search,Physics,
+1054,2025-09-27,login,History,
+1043,2025-11-04,download,CS,Python Basics
+1016,2025-09-28,view,Math,Statistics
+1089,2025-10-20,login,CS,
+1039,2025-11-13,login,Math,
+1052,2025-10-30,download,Math,Linear Algebra
+1090,2025-12-09,login,Math,
+1077,2025-09-27,view,CS,Data Science Intro
+1009,2025-11-25,view,Physics,General Physics
+1088,2025-12-02,view,History,History of Ukraine
+1083,2025-11-02,search,CS,
+1007,2025-11-09,download,Physics,General Physics
+1086,2025-12-21,view,CS,Python Basics
+1018,2025-11-27,view,History,History of Ukraine
+1002,2025-11-05,view,Physics,General Physics
+1056,2025-09-12,view,History,History of Ukraine
+1089,2025-09-04,view,CS,Python Basics
+1017,2025-11-10,view,CS,Algorithms
+1034,2025-12-07,search,CS,
+1050,2025-11-28,login,CS,
+1078,2025-09-25,view,CS,Data Science Intro
+1078,2025-11-04,view,Physics,Mechanics
+1088,2025-10-04,view,History,World History
+1033,2025-11-07,download,CS,Data Science Intro
+1023,2025-10-13,login,Physics,
+1013,2025-09-24,download,CS,Python Basics
+1013,2025-11-01,search,CS,
+1096,2025-09-08,view,Math,Linear Algebra
+1044,2025-10-30,login,CS,
+1086,2025-10-12,search,Math,
+1029,2025-11-19,view,Math,Calculus I
+1019,2025-10-23,view,CS,Python Basics
+1053,2025-12-12,view,CS,Python Basics
+1065,2025-10-07,view,CS,Algorithms
+1096,2025-12-04,view,Physics,Mechanics
+1006,2025-09-15,view,History,World History
+1044,2025-10-12,download,CS,Python Basics
+1003,2025-09-09,login,History,
+1042,2025-10-16,view,Physics,Mechanics
+1022,2025-09-29,login,CS,
+1069,2025-10-10,view,CS,Python Basics
+1062,2025-10-24,view,History,World History
+1022,2025-11-29,download,Math,Statistics
+1010,2025-12-01,view,CS,Data Science Intro
+1067,2025-11-05,login,CS,
+1025,2025-10-05,view,CS,Algorithms
+1075,2025-12-12,login,History,
+1098,2025-09-04,view,Physics,Mechanics
+1009,2025-11-19,search,Math,
+1041,2025-10-29,view,CS,Algorithms
+1014,2025-09-21,view,Physics,Mechanics
+1046,2025-09-16,login,Math,
+1014,2025-09-06,search,CS,
+1034,2025-12-16,view,CS,Algorithms
+1007,2025-10-20,search,Physics,
+1031,2025-10-20,download,Physics,General Physics
+1005,2025-11-03,view,CS,Data Science Intro
+1096,2025-10-06,login,Math,
+1034,2025-10-26,view,CS,Python Basics
+1074,2025-12-17,view,History,History of Ukraine
+1056,2025-11-19,download,History,World History
+1081,2025-09-07,view,Physics,General Physics
+1003,2025-11-22,login,CS,
+1014,2025-09-04,view,CS,Algorithms
+1052,2025-10-08,search,Math,
+1044,2025-10-21,view,CS,Data Science Intro
+1013,2025-11-01,view,CS,Data Science Intro
+1030,2025-10-21,view,Math,Calculus I
+1074,2025-11-21,view,CS,Algorithms
+1041,2025-10-12,login,Math,
+1004,2025-09-05,view,Math,Calculus I
+1061,2025-11-14,view,CS,Python Basics
+1082,2025-12-24,view,CS,Data Science Intro
+1044,2025-09-14,download,Physics,Mechanics
+1082,2025-10-01,view,History,World History
+1035,2025-09-23,download,Math,Statistics
+1100,2025-10-31,view,CS,Algorithms
+1032,2025-12-02,login,CS,
+1036,2025-10-02,view,CS,Python Basics
+1075,2025-11-26,view,CS,Algorithms
+1011,2025-10-20,view,Physics,General Physics
+1075,2025-10-01,view,History,World History
+1084,2025-12-01,login,Physics,
+1069,2025-11-13,download,Physics,Mechanics
+1018,2025-11-16,download,CS,Algorithms
+1075,2025-11-01,view,CS,Data Science Intro
+1038,2025-10-25,login,CS,
+1081,2025-09-22,download,CS,Data Science Intro
+1052,2025-10-06,download,Math,Linear Algebra
+1009,2025-09-21,login,CS,
+1094,2025-12-04,view,CS,Python Basics
+1025,2025-11-08,login,CS,
+1008,2025-09-09,view,Math,Statistics
+1096,2025-11-11,login,Math,
+1083,2025-10-09,download,Math,Calculus I
+1019,2025-11-02,view,Physics,General Physics
+1087,2025-11-06,search,Physics,
+1020,2025-10-28,search,Physics,
+1079,2025-12-22,download,CS,Data Science Intro
+1013,2025-10-17,login,CS,
+1004,2025-12-20,view,Physics,General Physics
+1057,2025-12-18,download,CS,Algorithms
+1026,2025-10-14,view,CS,Data Science Intro
+1086,2025-09-30,view,Physics,General Physics
+1038,2025-10-29,login,CS,
+1061,2025-12-08,view,CS,Data Science Intro
+1079,2025-10-02,view,CS,Python Basics
+1096,2025-10-03,login,CS,
+1074,2025-10-06,download,CS,Data Science Intro
+1024,2025-09-17,login,CS,
+1022,2025-09-15,view,CS,Python Basics
+1053,2025-09-21,view,CS,Python Basics
+1032,2025-09-21,login,CS,
+1090,2025-12-19,view,Math,Statistics
+1030,2025-11-16,login,Physics,
+1013,2025-11-18,view,Math,Statistics
+1036,2025-12-18,download,Math,Calculus I
+1007,2025-12-13,view,CS,Algorithms
+1088,2025-12-18,login,CS,
+1084,2025-09-24,login,CS,
+1006,2025-12-08,login,Math,
+1074,2025-12-15,download,Physics,General Physics
+1069,2025-09-12,download,Physics,Mechanics
+1057,2025-12-12,download,History,World History
+1076,2025-10-21,search,CS,
+1006,2025-11-12,view,CS,Data Science Intro
+1065,2025-11-25,login,History,
+1042,2025-11-01,login,CS,
+1021,2025-09-02,view,Math,Linear Algebra
+1087,2025-11-09,login,CS,
+1078,2025-10-07,search,CS,
+1044,2025-12-06,login,CS,
+1043,2025-10-14,download,CS,Algorithms
+1069,2025-09-11,login,CS,
+1068,2025-12-22,download,Physics,General Physics
+1096,2025-11-13,view,Math,Statistics
+1081,2025-11-24,view,Math,Linear Algebra
+1015,2025-11-04,login,Physics,
+1010,2025-12-19,view,CS,Python Basics
+1073,2025-12-08,search,Math,
+1090,2025-09-08,view,CS,Data Science Intro
+1058,2025-11-25,search,History,
+1062,2025-12-03,search,CS,
+1070,2025-10-17,login,CS,
+1050,2025-09-24,login,CS,
+1077,2025-09-05,search,History,
+1046,2025-11-08,login,History,
+1089,2025-12-02,view,CS,Data Science Intro
+1034,2025-10-23,login,CS,
+1017,2025-10-18,search,CS,
+1095,2025-09-03,view,CS,Data Science Intro
+1087,2025-09-06,search,CS,
+1058,2025-10-15,login,CS,
+1023,2025-12-16,search,Physics,
+1045,2025-11-06,view,CS,Algorithms
+1086,2025-11-21,search,CS,
+1062,2025-09-05,download,CS,Algorithms
+1077,2025-10-08,download,CS,Data Science Intro
+1046,2025-11-09,download,Physics,General Physics
+1081,2025-10-09,view,Physics,General Physics
+1089,2025-10-02,login,CS,
+1030,2025-12-18,search,CS,
+1079,2025-10-06,login,Math,
+1078,2025-12-06,view,CS,Algorithms
+1027,2025-10-15,download,CS,Algorithms
+1007,2025-11-01,view,CS,Data Science Intro
+1020,2025-12-05,login,CS,
+1039,2025-09-20,view,CS,Data Science Intro
+1022,2025-10-23,view,Math,Statistics
+1082,2025-09-23,view,CS,Python Basics
+1007,2025-10-11,download,CS,Data Science Intro
+1032,2025-12-17,search,CS,
+1089,2025-12-13,view,CS,Algorithms
+1016,2025-10-10,login,Physics,
+1018,2025-10-05,search,CS,
+1053,2025-11-30,login,Math,
+1031,2025-10-31,search,CS,
+1098,2025-10-04,search,CS,
+1017,2025-11-17,view,Physics,General Physics
+1029,2025-09-04,login,CS,
+1050,2025-11-29,view,CS,Algorithms
+1059,2025-09-27,login,Physics,
+1076,2025-09-22,login,Physics,
+1051,2025-09-01,view,CS,Python Basics
+1053,2025-10-31,login,CS,
+1049,2025-09-04,view,Math,Statistics
+1079,2025-11-30,login,History,
+1094,2025-10-28,login,CS,
+1022,2025-09-03,view,History,World History
+1078,2025-10-18,view,CS,Data Science Intro
+1080,2025-10-08,view,CS,Python Basics
+1014,2025-10-16,login,History,
+1082,2025-10-14,view,CS,Data Science Intro
+1018,2025-09-22,search,CS,
+1088,2025-10-31,view,Physics,General Physics
+1031,2025-11-05,view,CS,Algorithms
+1022,2025-09-23,view,History,World History
+1087,2025-09-20,download,Physics,General Physics
+1072,2025-09-18,login,CS,
+1015,2025-10-07,search,CS,
+1073,2025-09-07,login,CS,
+1026,2025-11-07,view,Physics,General Physics
+1017,2025-12-06,download,Math,Calculus I
+1003,2025-11-18,login,CS,
+1059,2025-10-22,search,CS,
+1040,2025-12-03,view,CS,Python Basics
+1087,2025-12-24,search,Physics,
+1063,2025-12-21,login,CS,
+1005,2025-10-04,login,Math,
+1088,2025-09-24,login,CS,
+1067,2025-11-18,login,CS,
+1032,2025-11-26,view,CS,Data Science Intro
+1068,2025-11-03,download,CS,Data Science Intro
+1077,2025-12-04,download,CS,Python Basics
+1028,2025-12-04,view,Math,Linear Algebra
+1048,2025-11-14,view,CS,Python Basics
+1041,2025-11-18,download,CS,Python Basics
+1081,2025-11-10,login,Math,
+1081,2025-09-15,download,CS,Python Basics
+1075,2025-10-26,view,CS,Algorithms
+1010,2025-12-20,search,Physics,
+1021,2025-12-21,view,Physics,General Physics
+1033,2025-09-18,view,Physics,General Physics
+1015,2025-10-06,login,CS,
+1058,2025-10-16,login,CS,
+1039,2025-09-23,view,Math,Linear Algebra
+1029,2025-12-06,login,History,
+1037,2025-12-22,view,CS,Data Science Intro
+1050,2025-11-04,view,CS,Algorithms
+1056,2025-09-15,login,CS,
+1010,2025-09-20,view,History,World History
+1096,2025-10-21,login,Physics,
+1039,2025-11-23,login,CS,
+1025,2025-10-06,view,CS,Python Basics
+1050,2025-09-25,download,Physics,Mechanics
+1026,2025-12-22,login,Physics,
+1014,2025-12-14,view,CS,Algorithms
+1021,2025-10-27,view,CS,Algorithms
+1006,2025-09-04,view,CS,Python Basics
+1055,2025-09-15,login,Physics,
+1095,2025-11-10,login,CS,
+1003,2025-09-30,view,Math,Linear Algebra
+1062,2025-10-22,view,CS,Data Science Intro
+1030,2025-11-29,login,History,
+1035,2025-12-19,view,Physics,General Physics
+1024,2025-10-10,download,Physics,Mechanics
+1015,2025-12-03,view,CS,Data Science Intro
+1015,2025-11-09,search,CS,
+1073,2025-12-16,login,Physics,
+1073,2025-11-08,login,CS,
+1030,2025-09-21,login,Physics,
+1042,2025-12-02,view,Physics,Mechanics
+1030,2025-11-02,login,CS,
+1040,2025-10-03,view,CS,Algorithms
+1058,2025-10-09,download,CS,Data Science Intro
+1032,2025-12-15,download,CS,Algorithms
+1075,2025-11-09,view,CS,Python Basics
+1038,2025-12-16,view,Physics,Mechanics
+1056,2025-11-02,login,CS,
+1074,2025-10-06,search,CS,
+1057,2025-11-13,view,Math,Linear Algebra
+1093,2025-11-07,download,CS,Python Basics
+1010,2025-09-27,view,CS,Algorithms
+1021,2025-10-30,search,History,
+1045,2025-09-26,view,Math,Calculus I
+1051,2025-09-03,view,CS,Python Basics
+1091,2025-09-01,login,CS,
+1098,2025-09-14,view,CS,Algorithms
+1098,2025-10-10,view,CS,Data Science Intro
+1095,2025-09-09,login,CS,
+1025,2025-12-11,login,CS,
+1026,2025-10-27,view,CS,Data Science Intro
+1020,2025-09-09,view,CS,Algorithms
+1020,2025-11-26,login,CS,
+1044,2025-10-05,download,CS,Algorithms
+1087,2025-09-15,view,CS,Data Science Intro
+1056,2025-09-23,view,CS,Algorithms
+1017,2025-09-28,search,CS,
+1057,2025-11-16,download,CS,Data Science Intro
+1093,2025-10-07,view,CS,Python Basics
+1092,2025-11-06,view,CS,Python Basics
+1063,2025-10-23,view,History,History of Ukraine
+1001,2025-09-06,view,CS,Algorithms
+1053,2025-11-24,download,CS,Python Basics
+1082,2025-09-29,login,Physics,
+1063,2025-09-27,login,Math,
+1038,2025-11-22,login,CS,
+1021,2025-11-25,login,CS,
+1032,2025-10-19,download,Physics,Mechanics
+1065,2025-11-30,login,CS,
+1047,2025-09-06,login,Math,
+1023,2025-12-18,search,CS,
+1035,2025-09-17,login,Physics,
+1081,2025-12-16,view,CS,Algorithms
+1008,2025-12-04,view,CS,Data Science Intro
+1023,2025-11-01,view,Physics,Mechanics
+1092,2025-12-23,login,History,
+1048,2025-11-03,view,CS,Python Basics
+1017,2025-12-06,download,CS,Algorithms
+1011,2025-12-03,login,CS,
+1040,2025-11-26,search,Physics,
+1038,2025-11-02,download,CS,Algorithms
+1070,2025-09-23,login,CS,
+1048,2025-10-22,view,Math,Calculus I
+1085,2025-10-01,login,CS,
+1052,2025-10-08,download,Physics,General Physics
+1085,2025-09-13,view,CS,Algorithms
+1022,2025-10-09,view,History,History of Ukraine
+1018,2025-12-06,download,History,History of Ukraine
+1013,2025-09-25,view,Math,Calculus I
+1079,2025-11-18,download,CS,Algorithms
+1084,2025-09-15,login,CS,
+1063,2025-09-08,view,Physics,Mechanics
+1045,2025-10-22,download,CS,Data Science Intro
+1092,2025-11-14,login,History,
+1061,2025-09-01,view,Physics,General Physics
+1033,2025-10-02,login,Math,
+1088,2025-09-23,login,History,
+1090,2025-09-20,download,CS,Data Science Intro
+1044,2025-09-25,view,CS,Python Basics
+1015,2025-11-20,view,CS,Python Basics
+1044,2025-09-04,view,CS,Algorithms
+1009,2025-11-26,login,Physics,
+1065,2025-12-20,view,CS,Python Basics
+1055,2025-09-09,view,CS,Algorithms
+1068,2025-09-04,download,Physics,General Physics
+1024,2025-12-12,view,CS,Algorithms
+1051,2025-09-19,login,CS,
+1030,2025-10-16,login,Math,
+1048,2025-11-01,login,Physics,
+1091,2025-12-11,view,History,History of Ukraine
+1087,2025-10-23,view,Physics,Mechanics
+1013,2025-10-12,download,CS,Algorithms
+1008,2025-10-25,view,Math,Calculus I
+1032,2025-09-24,view,CS,Python Basics
+1100,2025-11-29,download,CS,Data Science Intro
+1026,2025-11-25,view,CS,Python Basics
+1052,2025-09-20,login,CS,
+1077,2025-09-14,download,History,History of Ukraine
+1048,2025-12-02,view,Physics,General Physics
+1068,2025-09-05,view,History,World History
+1066,2025-11-15,login,Physics,
+1087,2025-10-03,view,Math,Statistics
+1088,2025-10-19,download,CS,Data Science Intro
+1066,2025-12-03,login,CS,
+1066,2025-11-09,view,Math,Calculus I
+1073,2025-12-01,view,Math,Linear Algebra
+1085,2025-10-31,download,CS,Python Basics
+1073,2025-09-07,view,CS,Algorithms
+1015,2025-11-03,login,CS,
+1007,2025-12-06,download,CS,Data Science Intro
+1084,2025-10-09,search,History,
+1090,2025-11-06,view,CS,Data Science Intro
+1098,2025-11-08,login,CS,
+1001,2025-09-22,login,CS,
+1048,2025-09-09,view,CS,Algorithms
+1045,2025-09-02,view,CS,Data Science Intro
+1016,2025-12-02,download,Math,Linear Algebra
+1096,2025-12-02,view,Physics,Mechanics
+1001,2025-10-14,download,Physics,Mechanics
+1027,2025-12-22,view,Math,Calculus I
+1039,2025-12-13,login,CS,
+1100,2025-11-20,login,Physics,
+1063,2025-12-02,search,History,
+1073,2025-10-16,download,Physics,General Physics
+1100,2025-09-26,view,Math,Linear Algebra
+1069,2025-10-05,download,Math,Statistics
+1018,2025-10-13,view,Physics,Mechanics
+1007,2025-12-12,download,CS,Algorithms
+1009,2025-12-19,view,Math,Calculus I
+1077,2025-10-10,view,Math,Calculus I
+1050,2025-09-24,view,CS,Algorithms
+1033,2025-09-21,download,CS,Python Basics
+1009,2025-12-11,view,Physics,Mechanics
+1053,2025-09-19,view,CS,Python Basics
+1036,2025-11-29,search,CS,
+1060,2025-09-18,login,History,
+1051,2025-11-18,login,History,
+1001,2025-11-30,login,History,
+1100,2025-10-09,login,Physics,
+1050,2025-10-15,view,History,History of Ukraine
+1014,2025-10-16,login,CS,
+1006,2025-09-21,download,Physics,Mechanics
+1082,2025-12-08,download,Math,Linear Algebra
+1034,2025-09-22,view,CS,Python Basics
+1038,2025-12-16,view,Physics,Mechanics
+1067,2025-09-09,search,Physics,
+1082,2025-10-28,view,CS,Python Basics
+1089,2025-11-03,view,CS,Data Science Intro
+1021,2025-09-07,view,Math,Statistics
+1008,2025-11-12,view,Math,Statistics
+1082,2025-11-25,view,CS,Python Basics
+1007,2025-09-03,view,Physics,Mechanics
+1013,2025-09-16,login,History,
+1089,2025-10-08,view,CS,Algorithms
+1048,2025-12-12,download,CS,Algorithms
+1055,2025-09-01,view,CS,Data Science Intro
+1086,2025-12-04,view,History,World History
+1087,2025-10-03,login,CS,
+1005,2025-11-10,view,CS,Data Science Intro
+1077,2025-11-15,login,Physics,
+1037,2025-10-01,download,Physics,General Physics
+1008,2025-10-10,login,CS,
+1028,2025-12-22,login,Math,
+1096,2025-10-21,view,Math,Linear Algebra
+1058,2025-09-03,download,Physics,Mechanics
+1061,2025-12-14,search,Math,
+1038,2025-11-01,view,CS,Python Basics
+1062,2025-10-26,login,CS,
+1008,2025-10-30,view,Math,Linear Algebra
+1041,2025-09-12,view,CS,Python Basics
+1054,2025-11-28,download,Physics,Mechanics
+1046,2025-10-08,download,History,History of Ukraine
+1074,2025-09-07,view,Physics,General Physics
+1004,2025-09-29,view,CS,Algorithms
+1039,2025-09-01,view,History,World History
+1065,2025-11-04,login,Math,
+1096,2025-10-03,download,CS,Data Science Intro
+1004,2025-11-26,view,Physics,General Physics
+1079,2025-11-13,download,History,World History
+1076,2025-11-04,view,CS,Data Science Intro
+1049,2025-11-11,download,CS,Python Basics
+1021,2025-12-10,view,Physics,General Physics
+1024,2025-11-12,search,CS,
+1051,2025-09-02,login,CS,
+1092,2025-10-09,view,Math,Linear Algebra
+1057,2025-09-30,view,CS,Algorithms
+1074,2025-12-02,login,History,
+1091,2025-09-18,download,Physics,General Physics
+1024,2025-11-30,download,CS,Algorithms
+1044,2025-12-08,download,Math,Linear Algebra
+1008,2025-09-22,search,CS,
+1030,2025-12-04,download,CS,Python Basics
+1023,2025-11-18,login,Physics,
+1021,2025-09-02,view,Math,Linear Algebra
+1019,2025-11-26,login,CS,
+1087,2025-12-17,view,CS,Algorithms
+1092,2025-09-01,view,Math,Statistics
+1019,2025-10-01,login,CS,
+1087,2025-11-22,login,Physics,
+1033,2025-10-02,view,CS,Python Basics
+1011,2025-12-06,download,Physics,General Physics
+1052,2025-09-02,login,History,
+1008,2025-11-29,login,CS,
+1020,2025-09-09,search,CS,
+1088,2025-12-12,login,Physics,
+1005,2025-10-05,view,CS,Python Basics
+1095,2025-11-29,view,History,World History
+1021,2025-11-19,view,History,World History
+1015,2025-09-06,download,CS,Python Basics
+1065,2025-09-28,login,Math,
+1065,2025-11-29,login,CS,
+1074,2025-11-15,view,CS,Algorithms
+1081,2025-11-08,download,CS,Python Basics
+1081,2025-10-05,search,CS,
+1036,2025-11-18,view,CS,Python Basics
+1019,2025-12-16,view,Math,Linear Algebra
+1063,2025-11-15,view,CS,Algorithms
+1034,2025-12-17,view,Physics,General Physics
+1005,2025-11-28,search,CS,
+1038,2025-10-03,download,Math,Statistics
+1011,2025-09-24,login,CS,
+1020,2025-09-10,view,CS,Algorithms
+1015,2025-10-14,view,CS,Data Science Intro
+1066,2025-11-15,search,Physics,
+1081,2025-10-01,view,CS,Python Basics
+1012,2025-12-17,download,History,History of Ukraine
+1022,2025-12-19,view,CS,Data Science Intro
+1003,2025-12-02,login,Physics,
+1086,2025-10-05,view,CS,Data Science Intro
+1001,2025-11-22,view,History,World History
+1025,2025-12-17,search,Math,
+1065,2025-10-11,download,CS,Algorithms
+1079,2025-10-20,view,CS,Data Science Intro
+1036,2025-09-20,login,CS,
+1055,2025-11-05,view,CS,Python Basics
+1002,2025-12-01,view,Math,Linear Algebra
+1025,2025-11-23,search,Physics,
+1043,2025-12-11,view,Math,Linear Algebra
+1016,2025-10-25,view,CS,Data Science Intro
+1045,2025-10-21,download,CS,Python Basics
+1053,2025-11-02,login,CS,
+1080,2025-10-20,login,Math,
+1097,2025-10-24,view,CS,Algorithms
+1005,2025-12-09,download,CS,Data Science Intro
+1021,2025-10-17,view,CS,Python Basics
+1041,2025-10-15,view,CS,Python Basics
+1100,2025-11-24,view,Math,Calculus I
+1079,2025-11-23,view,CS,Python Basics
+1032,2025-09-06,view,CS,Python Basics
+1069,2025-09-25,download,CS,Algorithms
+1072,2025-10-30,view,CS,Python Basics
+1084,2025-11-18,view,Math,Calculus I
+1011,2025-09-27,download,History,World History
+1087,2025-10-23,search,History,
+1014,2025-10-22,login,CS,
+1015,2025-10-08,view,Physics,General Physics
+1008,2025-11-11,view,Math,Calculus I
+1075,2025-10-15,view,Math,Linear Algebra
+1053,2025-10-21,login,Physics,
+1092,2025-12-02,view,Math,Linear Algebra
+1003,2025-09-24,search,CS,
+1051,2025-10-12,view,CS,Data Science Intro
+1082,2025-10-27,view,CS,Algorithms
+1060,2025-10-03,view,CS,Data Science Intro
+1004,2025-12-09,view,Math,Calculus I
+1097,2025-09-20,login,Physics,
+1043,2025-09-03,view,CS,Python Basics
+1010,2025-12-21,login,Math,
+1024,2025-11-12,login,Math,
+1009,2025-09-20,login,CS,
+1036,2025-11-12,download,Math,Calculus I
+1083,2025-11-11,view,Math,Statistics
+1037,2025-12-03,login,CS,
+1021,2025-10-11,download,Physics,Mechanics
+1008,2025-12-16,view,Math,Linear Algebra
+1082,2025-10-15,search,Physics,
+1032,2025-12-17,view,CS,Algorithms
+1018,2025-10-05,login,Physics,
+1095,2025-09-10,view,CS,Algorithms
+1039,2025-09-08,download,Math,Linear Algebra
+1084,2025-11-09,login,History,
+1081,2025-10-01,view,CS,Data Science Intro
+1057,2025-12-01,login,CS,
+1072,2025-09-21,view,CS,Algorithms
+1048,2025-09-15,view,CS,Algorithms
+1081,2025-11-07,login,Math,
+1027,2025-12-19,login,CS,
+1009,2025-10-04,view,CS,Python Basics
+1084,2025-11-11,login,CS,
+1016,2025-11-14,login,CS,
+1018,2025-10-05,login,CS,
+1091,2025-10-29,search,CS,
+1047,2025-09-14,search,CS,
+1093,2025-12-18,view,Math,Linear Algebra
+1076,2025-09-25,search,CS,
+1057,2025-10-01,login,Physics,
+1050,2025-09-17,download,CS,Algorithms
+1024,2025-12-22,view,CS,Algorithms
+1066,2025-09-15,download,Physics,General Physics
+1027,2025-11-27,view,Math,Calculus I
+1058,2025-10-19,login,CS,
+1072,2025-10-10,login,CS,
+1001,2025-11-18,view,CS,Algorithms
+1069,2025-09-05,login,Math,
+1014,2025-09-29,view,CS,Python Basics
+1036,2025-10-21,view,Math,Statistics
+1012,2025-10-22,login,CS,
+1098,2025-10-13,login,Math,
+1029,2025-09-22,view,CS,Data Science Intro
+1050,2025-12-22,view,CS,Data Science Intro
+1047,2025-09-21,view,CS,Python Basics
+1001,2025-09-15,search,Math,
+1059,2025-11-22,search,Math,
+1049,2025-09-06,login,Physics,
+1097,2025-11-16,login,Physics,
+1043,2025-09-27,search,CS,
+1089,2025-12-06,search,CS,
+1056,2025-10-24,login,CS,
+1054,2025-09-27,download,CS,Data Science Intro
+1087,2025-10-01,view,Math,Statistics
+1036,2025-09-05,login,CS,
+1006,2025-09-10,view,Math,Calculus I
+1084,2025-10-14,login,CS,
+1058,2025-11-25,view,CS,Algorithms
+1058,2025-09-23,login,CS,
+1095,2025-10-14,download,CS,Data Science Intro
+1018,2025-09-27,view,CS,Data Science Intro
+1049,2025-09-15,login,Physics,
+1051,2025-10-18,download,Physics,General Physics
+1053,2025-10-01,view,Math,Calculus I
+1007,2025-12-01,view,CS,Data Science Intro
+1015,2025-11-10,search,CS,
+1018,2025-09-22,login,Physics,
+1026,2025-12-24,login,CS,
+1093,2025-10-13,download,Physics,General Physics
+1027,2025-11-12,download,CS,Algorithms
+1031,2025-11-04,login,Math,
+1034,2025-12-23,download,Physics,General Physics
+1028,2025-11-12,view,CS,Data Science Intro
+1009,2025-10-01,login,CS,
+1081,2025-12-17,view,Physics,Mechanics
+1050,2025-11-04,login,Physics,
+1010,2025-09-21,login,CS,
+1079,2025-11-13,login,Physics,
+1005,2025-09-25,download,Physics,Mechanics
+1072,2025-11-25,view,Math,Calculus I
+1010,2025-12-21,login,CS,
+1060,2025-12-05,login,Math,
+1045,2025-09-05,download,Physics,General Physics
+1044,2025-10-22,download,CS,Algorithms
+1091,2025-10-22,login,CS,
+1064,2025-12-21,view,Math,Linear Algebra
+1072,2025-12-11,search,CS,
+1044,2025-09-15,view,Physics,Mechanics
+1077,2025-09-08,view,CS,Data Science Intro
+1096,2025-09-21,view,CS,Algorithms
+1090,2025-11-18,login,Physics,
+1052,2025-12-15,login,CS,
+1037,2025-09-18,search,CS,
+1087,2025-12-13,search,CS,
+1001,2025-12-13,view,Math,Linear Algebra
+1065,2025-09-21,view,CS,Data Science Intro
+1031,2025-10-04,view,CS,Algorithms
+1025,2025-09-15,login,Physics,
+1057,2025-10-27,download,CS,Data Science Intro
+1014,2025-11-30,login,CS,
+1033,2025-10-22,login,CS,
+1004,2025-10-06,view,CS,Algorithms
+1080,2025-12-19,view,CS,Data Science Intro
+1022,2025-12-24,view,CS,Algorithms
+1032,2025-10-23,login,CS,
+1021,2025-10-11,search,Physics,
+1048,2025-11-25,download,Physics,Mechanics
+1031,2025-11-13,login,Math,
+1020,2025-11-21,view,CS,Data Science Intro
+1064,2025-10-04,view,Math,Calculus I
+1001,2025-10-08,view,CS,Algorithms
+1017,2025-12-19,login,CS,
+1004,2025-11-26,download,Physics,Mechanics
+1008,2025-11-30,view,Math,Linear Algebra
+1046,2025-10-23,login,CS,
+1067,2025-10-24,view,CS,Algorithms
+1060,2025-10-09,view,Math,Linear Algebra
+1048,2025-09-26,view,CS,Python Basics
+1090,2025-09-21,search,Math,
+1043,2025-10-01,login,Math,
+1081,2025-12-22,download,Physics,General Physics
+1047,2025-10-04,view,Math,Statistics
+1076,2025-09-19,login,Physics,
+1078,2025-10-18,login,CS,
+1050,2025-12-05,download,CS,Data Science Intro
+1020,2025-11-16,login,Physics,
+1061,2025-10-26,login,CS,
+1024,2025-09-29,download,CS,Data Science Intro
+1084,2025-10-24,login,CS,
+1061,2025-10-12,login,CS,
+1051,2025-11-10,login,CS,
+1014,2025-12-13,download,Math,Calculus I
+1100,2025-11-12,view,Math,Statistics
+1099,2025-10-25,search,CS,
+1066,2025-11-18,download,CS,Algorithms
+1052,2025-09-18,login,CS,
+1012,2025-09-23,login,CS,
+1072,2025-12-03,view,History,History of Ukraine
+1070,2025-11-26,view,Physics,General Physics
+1072,2025-12-05,view,CS,Algorithms
+1052,2025-12-24,view,Math,Statistics
+1099,2025-11-07,view,CS,Data Science Intro
+1010,2025-10-24,view,CS,Data Science Intro
+1052,2025-09-15,view,Math,Statistics
+1051,2025-10-28,download,Physics,General Physics
+1026,2025-10-28,view,Math,Calculus I
+1018,2025-12-12,view,Physics,Mechanics
+1029,2025-10-26,view,Math,Statistics
+1077,2025-11-08,download,CS,Data Science Intro
+1073,2025-12-12,download,Physics,Mechanics
+1049,2025-09-03,view,Physics,Mechanics
+1075,2025-11-12,view,CS,Python Basics
+1070,2025-11-04,login,Physics,
+1098,2025-11-20,view,CS,Algorithms
+1038,2025-11-02,login,Math,
+1019,2025-10-22,view,Math,Linear Algebra
+1013,2025-11-23,search,CS,
+1041,2025-10-18,login,CS,
+1034,2025-10-22,view,Physics,General Physics
+1017,2025-09-16,download,Physics,Mechanics
+1010,2025-11-12,download,CS,Algorithms
+1042,2025-09-12,view,Physics,General Physics
+1098,2025-10-12,login,CS,
+1042,2025-10-04,login,CS,
+1029,2025-12-16,view,CS,Data Science Intro
+1017,2025-11-05,login,Math,
+1054,2025-12-21,view,Math,Statistics
+1096,2025-12-16,view,CS,Algorithms
+1050,2025-10-26,view,CS,Data Science Intro
+1019,2025-10-21,search,History,
+1031,2025-12-18,view,Math,Linear Algebra
+1030,2025-12-03,view,CS,Algorithms
+1026,2025-09-03,view,Math,Calculus I
+1029,2025-10-08,login,CS,
+1090,2025-11-23,view,Math,Linear Algebra
+1008,2025-10-18,view,Math,Calculus I
+1086,2025-10-04,download,CS,Algorithms
+1090,2025-11-17,view,CS,Python Basics
+1055,2025-11-19,view,Math,Calculus I
+1056,2025-10-08,download,Physics,General Physics
+1054,2025-10-16,login,CS,
+1093,2025-10-13,view,CS,Python Basics
+1085,2025-09-04,view,CS,Algorithms
+1002,2025-09-09,download,Physics,Mechanics
+1048,2025-10-12,view,Math,Calculus I
+1058,2025-12-05,download,CS,Data Science Intro
+1086,2025-11-11,view,CS,Data Science Intro
+1017,2025-11-04,download,History,History of Ukraine
+1093,2025-10-11,view,CS,Algorithms
+1073,2025-12-11,login,Physics,
+1067,2025-09-13,download,CS,Data Science Intro
+1078,2025-09-30,download,Physics,General Physics
+1052,2025-11-20,view,History,History of Ukraine
+1005,2025-09-07,login,Math,
+1091,2025-11-29,view,CS,Data Science Intro
+1084,2025-11-07,login,Math,
+1048,2025-10-15,download,Math,Linear Algebra
+1018,2025-10-19,download,Math,Calculus I
+1023,2025-11-05,login,Physics,
+1049,2025-11-03,download,Math,Linear Algebra
+1044,2025-09-17,view,Math,Linear Algebra
+1091,2025-11-03,view,CS,Algorithms
+1071,2025-12-11,view,CS,Data Science Intro
+1017,2025-10-20,view,History,History of Ukraine
+1079,2025-12-03,search,CS,
+1098,2025-10-17,login,Physics,
+1051,2025-12-13,login,Math,
+1053,2025-09-06,view,History,World History
+1069,2025-11-29,download,CS,Python Basics
+1076,2025-11-08,login,Math,
+1091,2025-12-12,view,CS,Data Science Intro
+1057,2025-09-10,view,Physics,General Physics
+1008,2025-09-21,download,CS,Python Basics
+1091,2025-10-10,login,Physics,
+1073,2025-10-15,view,History,World History
+1070,2025-11-01,view,Physics,General Physics
+1018,2025-11-17,download,History,History of Ukraine
+1032,2025-12-06,download,Math,Linear Algebra
+1070,2025-09-11,view,Physics,Mechanics
+1008,2025-12-24,view,History,World History
+1024,2025-09-17,view,CS,Python Basics
+1034,2025-12-10,download,CS,Algorithms
+1074,2025-09-24,download,CS,Data Science Intro
+1006,2025-11-05,login,Math,
+1048,2025-11-22,search,CS,
+1048,2025-11-04,login,Math,
+1046,2025-09-19,view,CS,Algorithms
+1050,2025-11-02,search,Physics,
+1004,2025-11-28,download,History,History of Ukraine
+1021,2025-09-15,login,CS,
+1068,2025-10-02,view,Physics,Mechanics
+1027,2025-10-30,view,Math,Linear Algebra
+1036,2025-09-19,view,CS,Algorithms
+1094,2025-11-28,download,CS,Algorithms
+1041,2025-09-26,login,CS,
+1080,2025-10-21,login,Physics,
+1073,2025-10-09,login,Physics,
+1019,2025-11-03,download,CS,Python Basics
+1025,2025-12-09,login,Physics,
+1030,2025-09-05,login,CS,
+1021,2025-11-25,view,CS,Data Science Intro
+1050,2025-11-19,view,Physics,Mechanics
+1058,2025-12-15,download,Physics,General Physics
+1002,2025-10-26,view,History,World History
+1079,2025-09-22,login,CS,
+1032,2025-10-30,login,CS,
+1074,2025-11-23,download,History,World History
+1026,2025-12-06,login,CS,
+1064,2025-09-20,login,CS,
+1016,2025-10-21,search,CS,
+1016,2025-11-26,search,Math,
+1040,2025-11-06,login,CS,
+1052,2025-09-24,login,CS,
+1084,2025-11-21,login,CS,
+1020,2025-10-04,login,CS,
+1091,2025-09-23,login,Physics,
+1012,2025-09-30,view,CS,Data Science Intro
+1006,2025-11-14,search,CS,
+1010,2025-10-21,search,Math,
+1008,2025-11-30,view,CS,Algorithms
+1066,2025-10-05,download,Math,Calculus I
+1059,2025-10-20,view,CS,Python Basics
+1084,2025-12-19,view,CS,Algorithms
+1064,2025-12-06,login,Math,
+1088,2025-09-24,view,Physics,Mechanics
+1054,2025-09-09,view,CS,Algorithms
+1088,2025-11-07,login,History,
+1074,2025-12-04,search,CS,
+1070,2025-10-18,download,CS,Data Science Intro
+1002,2025-12-01,search,Physics,
+1048,2025-12-16,download,Math,Calculus I
+1060,2025-09-29,view,CS,Algorithms
+1007,2025-10-19,view,CS,Data Science Intro
+1042,2025-11-13,login,CS,
+1023,2025-11-12,login,Physics,
+1014,2025-11-10,view,CS,Python Basics
+1044,2025-11-25,download,CS,Python Basics
+1014,2025-09-09,login,CS,
+1081,2025-10-04,login,Math,
+1005,2025-10-20,view,Math,Calculus I
+1072,2025-09-26,login,CS,
+1062,2025-10-17,view,Math,Statistics
+1031,2025-11-09,login,CS,
+1037,2025-11-18,login,CS,
+1092,2025-12-05,download,CS,Algorithms
+1079,2025-11-26,login,CS,
+1030,2025-09-16,view,Physics,Mechanics
+1009,2025-11-04,view,CS,Algorithms
+1052,2025-09-18,login,CS,
+1049,2025-10-02,login,CS,
+1100,2025-12-04,login,CS,
+1078,2025-11-27,login,Math,
+1062,2025-10-05,view,CS,Data Science Intro
+1068,2025-11-14,login,CS,
+1066,2025-10-13,view,CS,Python Basics
+1013,2025-12-06,view,Physics,Mechanics
+1013,2025-11-27,view,CS,Data Science Intro
+1098,2025-12-10,view,Math,Linear Algebra
+1060,2025-09-01,view,CS,Algorithms
+1033,2025-11-26,login,CS,
+1089,2025-12-04,download,CS,Algorithms
+1013,2025-12-09,view,CS,Algorithms
+1050,2025-11-16,download,Math,Statistics
+1017,2025-10-04,login,CS,
+1024,2025-10-24,view,History,World History
+1033,2025-12-04,login,History,
+1010,2025-12-04,search,History,
+1015,2025-09-28,view,CS,Data Science Intro
+1014,2025-12-02,login,CS,
+1079,2025-09-12,login,CS,
+1078,2025-12-02,view,CS,Algorithms
+1066,2025-09-16,download,Physics,General Physics
+1058,2025-09-28,view,CS,Data Science Intro
+1047,2025-10-02,view,CS,Python Basics
+1016,2025-12-01,view,Math,Statistics
+1099,2025-09-28,download,CS,Python Basics
+1087,2025-10-30,download,Math,Calculus I
+1042,2025-09-23,login,Physics,
+1083,2025-11-27,login,CS,
+1099,2025-11-18,view,CS,Algorithms
+1071,2025-11-08,search,CS,
+1048,2025-10-21,view,CS,Algorithms
+1075,2025-11-13,download,Math,Calculus I
+1097,2025-09-20,view,Physics,Mechanics
+1100,2025-11-30,login,History,
+1093,2025-09-10,login,History,
+1013,2025-12-11,view,CS,Algorithms
+1077,2025-09-01,search,Math,
+1053,2025-10-22,download,CS,Data Science Intro
+1099,2025-10-30,view,Math,Statistics
+1008,2025-09-05,login,CS,
+1017,2025-10-08,view,CS,Data Science Intro
+1026,2025-12-24,login,Math,
+1033,2025-09-03,download,CS,Data Science Intro
+1047,2025-12-14,login,Math,
+1029,2025-12-07,download,Math,Statistics
+1040,2025-09-02,view,Physics,Mechanics
+1045,2025-10-19,download,History,History of Ukraine
+1017,2025-10-23,login,CS,
+1022,2025-09-11,view,History,World History
+1010,2025-12-11,view,CS,Algorithms
+1070,2025-09-14,view,Physics,General Physics
+1066,2025-10-08,view,Physics,Mechanics
+1064,2025-11-28,view,Physics,General Physics
+1059,2025-12-10,view,CS,Python Basics
+1018,2025-11-17,view,Physics,Mechanics
+1071,2025-12-18,view,CS,Algorithms
+1093,2025-11-11,login,CS,
+1085,2025-10-11,search,CS,
+1023,2025-11-14,download,Physics,Mechanics
+1052,2025-09-12,download,CS,Algorithms
+1051,2025-09-06,login,Math,
+1092,2025-10-05,download,History,History of Ukraine
+1018,2025-12-09,download,CS,Algorithms
+1078,2025-12-04,login,CS,
+1096,2025-10-01,login,CS,
+1083,2025-09-07,view,CS,Python Basics
+1077,2025-09-03,view,CS,Algorithms
+1100,2025-11-06,download,Physics,Mechanics
+1089,2025-09-10,view,Physics,Mechanics
+1059,2025-11-06,search,CS,
+1097,2025-11-17,view,Physics,General Physics
+1076,2025-12-12,login,CS,
+1038,2025-10-11,view,CS,Data Science Intro
+1011,2025-11-10,login,CS,
+1034,2025-10-16,download,CS,Algorithms
+1038,2025-09-28,download,Math,Linear Algebra
+1030,2025-11-06,search,CS,
+1069,2025-11-22,login,CS,
+1001,2025-12-04,download,Math,Calculus I
+1097,2025-09-25,download,Math,Linear Algebra
+1073,2025-11-06,view,CS,Python Basics
+1023,2025-10-07,view,Math,Calculus I
+1045,2025-12-21,login,CS,
+1089,2025-09-17,view,Physics,Mechanics
+1050,2025-10-30,download,CS,Python Basics
+1059,2025-12-08,download,CS,Python Basics
+1044,2025-11-02,view,Physics,Mechanics
+1081,2025-12-08,view,CS,Data Science Intro
+1065,2025-09-24,view,Physics,Mechanics
+1044,2025-12-03,view,CS,Python Basics
+1092,2025-11-27,download,CS,Data Science Intro
+1051,2025-09-11,download,Physics,General Physics
+1009,2025-12-12,login,CS,
+1048,2025-11-13,login,CS,
+1005,2025-12-23,login,CS,
+1043,2025-09-28,download,CS,Data Science Intro
+1017,2025-09-22,view,CS,Python Basics
+1011,2025-10-31,view,CS,Algorithms
+1035,2025-10-07,download,CS,Algorithms
+1090,2025-11-28,view,Math,Linear Algebra
+1081,2025-09-22,download,CS,Data Science Intro
+1090,2025-12-15,view,CS,Algorithms
+1006,2025-11-07,login,Math,
+1091,2025-10-11,download,Math,Statistics
+1043,2025-10-23,login,CS,
+1056,2025-10-01,view,CS,Data Science Intro
+1073,2025-11-26,login,Physics,
+1083,2025-09-15,search,Physics,
+1019,2025-12-22,view,History,World History
+1018,2025-11-20,view,Physics,General Physics
+1010,2025-10-07,view,CS,Algorithms
+1076,2025-10-06,login,History,
+1073,2025-12-17,view,Math,Calculus I
+1056,2025-09-07,view,CS,Algorithms
+1040,2025-12-09,download,CS,Algorithms
+1088,2025-10-09,login,Physics,
+1096,2025-10-29,view,CS,Algorithms
+1099,2025-10-13,view,CS,Data Science Intro
+1097,2025-12-23,download,Physics,Mechanics
+1022,2025-09-23,view,CS,Data Science Intro
+1068,2025-12-12,view,CS,Algorithms
+1028,2025-12-18,view,CS,Data Science Intro
+1003,2025-11-22,search,Physics,
+1056,2025-11-20,download,Physics,General Physics
+1035,2025-11-17,download,Math,Statistics
+1034,2025-12-22,view,CS,Python Basics
+1031,2025-09-27,view,CS,Python Basics
+1083,2025-10-12,login,CS,
+1040,2025-10-24,view,Physics,General Physics
+1076,2025-10-18,login,CS,
+1072,2025-11-10,download,Math,Linear Algebra
+1071,2025-09-10,login,CS,
+1058,2025-09-25,download,Physics,General Physics
+1040,2025-11-15,view,Physics,Mechanics
+1025,2025-11-10,view,Physics,Mechanics
+1036,2025-10-19,login,CS,
+1007,2025-11-30,view,CS,Data Science Intro
+1022,2025-09-13,view,CS,Python Basics
+1014,2025-12-23,view,CS,Algorithms
+1039,2025-09-01,view,Math,Linear Algebra
+1088,2025-11-18,login,History,
+1063,2025-12-08,view,CS,Python Basics
+1014,2025-12-09,download,Math,Linear Algebra
+1058,2025-10-23,view,Math,Linear Algebra
+1018,2025-09-16,download,CS,Algorithms
+1072,2025-10-24,view,CS,Python Basics
+1073,2025-10-18,download,History,World History
+1011,2025-11-01,view,CS,Data Science Intro
+1074,2025-09-24,view,Physics,General Physics
+1098,2025-09-29,download,Physics,Mechanics
+1017,2025-10-18,login,CS,
+1095,2025-11-30,search,History,
+1001,2025-11-18,login,History,
+1038,2025-10-03,view,CS,Algorithms
+1078,2025-12-21,view,Physics,General Physics
+1100,2025-11-27,download,History,History of Ukraine
+1061,2025-12-17,download,CS,Algorithms
+1083,2025-10-10,login,CS,
+1050,2025-09-12,download,CS,Algorithms
+1063,2025-11-12,login,Math,
+1036,2025-12-15,download,Physics,General Physics
+1095,2025-10-23,login,Physics,
+1096,2025-12-06,login,CS,
+1066,2025-10-21,search,CS,
+1073,2025-12-22,download,CS,Data Science Intro
+1088,2025-10-18,login,Physics,
+1049,2025-09-30,view,CS,Algorithms
+1084,2025-10-02,download,CS,Python Basics
+1035,2025-12-12,login,CS,
+1061,2025-11-15,view,Physics,Mechanics
+1006,2025-12-20,download,CS,Algorithms
+1028,2025-12-11,view,Math,Calculus I
+1080,2025-10-21,download,CS,Python Basics
+1022,2025-12-24,login,Math,
+1077,2025-12-15,view,History,History of Ukraine
+1061,2025-10-21,download,CS,Data Science Intro
+1054,2025-10-09,view,Physics,Mechanics
+1048,2025-11-22,download,Math,Calculus I
+1068,2025-12-03,view,Physics,General Physics
+1054,2025-12-07,login,CS,
+1015,2025-10-02,download,Math,Statistics
+1023,2025-10-17,view,CS,Data Science Intro
+1005,2025-09-09,search,CS,
+1063,2025-11-25,view,CS,Data Science Intro
+1082,2025-11-30,login,Physics,
+1029,2025-10-17,login,CS,
+1078,2025-10-27,search,CS,
+1060,2025-11-09,download,Math,Calculus I
+1050,2025-09-02,login,CS,
+1096,2025-11-24,view,Math,Linear Algebra
+1052,2025-09-23,view,CS,Python Basics
+1057,2025-12-06,view,CS,Data Science Intro
+1098,2025-09-19,search,CS,
+1089,2025-09-26,login,Math,
+1016,2025-11-10,view,CS,Python Basics
+1003,2025-12-04,download,Physics,General Physics
+1008,2025-09-19,login,CS,
+1049,2025-09-11,view,CS,Data Science Intro
+1068,2025-12-23,view,Physics,Mechanics
+1085,2025-09-22,login,CS,
+1044,2025-11-25,download,CS,Python Basics
+1067,2025-09-13,download,History,World History
+1085,2025-09-07,view,Math,Calculus I
+1075,2025-11-16,download,CS,Python Basics
+1030,2025-10-11,login,Math,
+1007,2025-09-14,download,Physics,Mechanics
+1080,2025-12-13,login,CS,
+1067,2025-09-04,login,Physics,
+1009,2025-11-02,login,Math,
+1044,2025-10-18,view,CS,Python Basics
+1095,2025-12-23,view,Physics,General Physics
+1089,2025-09-06,view,History,History of Ukraine
+1068,2025-09-29,login,CS,
+1022,2025-09-08,view,CS,Algorithms
+1018,2025-09-18,download,CS,Algorithms
+1086,2025-12-13,view,Math,Linear Algebra
+1057,2025-09-04,download,Physics,General Physics
+1092,2025-09-11,download,Physics,Mechanics
+1059,2025-09-21,download,CS,Algorithms
+1097,2025-11-23,login,CS,
+1017,2025-10-29,download,Math,Statistics
+1070,2025-09-30,download,History,History of Ukraine
+1075,2025-12-19,view,CS,Data Science Intro
+1012,2025-09-13,login,CS,
+1029,2025-10-05,view,CS,Algorithms
+1061,2025-09-02,download,CS,Python Basics
+1059,2025-10-10,search,CS,
+1038,2025-12-23,search,Math,
+1013,2025-10-09,login,CS,
+1092,2025-09-14,login,CS,
+1063,2025-10-04,view,Physics,Mechanics
+1072,2025-09-21,login,Math,
+1080,2025-09-30,download,CS,Algorithms
+1073,2025-09-22,view,Physics,General Physics
+1037,2025-11-17,search,Math,
+1015,2025-10-14,login,History,
+1044,2025-09-20,download,CS,Data Science Intro
+1033,2025-11-19,login,Physics,
+1066,2025-09-18,login,CS,
+1065,2025-12-20,view,CS,Data Science Intro
+1052,2025-10-06,view,CS,Algorithms
+1001,2025-11-14,view,History,World History
+1023,2025-10-13,view,Math,Linear Algebra
+1039,2025-10-21,view,CS,Algorithms
+1063,2025-12-13,view,CS,Data Science Intro
+1046,2025-12-05,download,Math,Calculus I
+1094,2025-11-08,search,CS,
+1020,2025-12-11,view,CS,Python Basics
+1045,2025-09-11,download,Math,Linear Algebra
+1081,2025-10-02,login,History,
+1005,2025-11-02,login,CS,
+1098,2025-09-16,search,CS,
+1052,2025-10-16,view,CS,Algorithms
+1094,2025-12-20,view,Math,Statistics
+1007,2025-12-22,view,CS,Data Science Intro
+1049,2025-12-20,login,CS,
+1008,2025-12-22,login,Physics,
+1051,2025-09-09,view,Math,Statistics
+1015,2025-11-07,login,Math,
+1080,2025-11-29,login,CS,
+1047,2025-09-17,login,CS,
+1052,2025-09-22,login,CS,
+1013,2025-11-17,login,CS,
+1052,2025-12-08,download,Math,Linear Algebra
+1089,2025-10-16,login,Math,
+1017,2025-10-29,login,Physics,
+1003,2025-12-08,download,CS,Python Basics
+1076,2025-11-25,login,Math,
+1043,2025-11-08,view,CS,Algorithms
+1052,2025-09-23,view,Math,Calculus I
+1043,2025-11-12,view,CS,Algorithms
+1031,2025-11-08,login,Physics,
+1028,2025-09-18,view,CS,Algorithms
+1037,2025-12-15,search,CS,
+1011,2025-11-22,view,Physics,General Physics
+1039,2025-10-14,download,CS,Algorithms
+1028,2025-11-07,view,CS,Python Basics
+1054,2025-10-19,view,CS,Data Science Intro
+1022,2025-11-12,login,CS,
+1002,2025-10-23,login,CS,
+1077,2025-09-20,download,CS,Data Science Intro
+1067,2025-10-29,download,Physics,General Physics
+1017,2025-12-21,download,History,History of Ukraine
+1061,2025-12-02,download,CS,Algorithms
+1064,2025-10-20,view,Physics,General Physics
+1054,2025-09-05,download,Math,Calculus I
+1092,2025-12-04,view,CS,Python Basics
+1093,2025-09-10,login,CS,
+1049,2025-11-10,view,History,World History
+1072,2025-11-20,download,CS,Algorithms
+1039,2025-10-03,view,Physics,Mechanics
+1074,2025-09-12,view,Physics,General Physics
+1004,2025-09-04,download,CS,Algorithms
+1090,2025-12-11,login,Physics,
+1009,2025-11-17,download,CS,Python Basics
+1096,2025-11-22,view,CS,Data Science Intro
+1018,2025-09-13,view,CS,Python Basics
+1086,2025-12-09,search,CS,
+1034,2025-10-18,download,CS,Python Basics
+1084,2025-11-29,download,History,World History
+1023,2025-10-04,login,CS,
+1017,2025-11-03,view,Math,Linear Algebra
+1037,2025-09-07,download,Math,Calculus I
+1061,2025-12-19,view,CS,Algorithms
+1086,2025-09-29,download,Math,Linear Algebra
+1054,2025-11-16,search,Physics,
+1100,2025-09-21,search,CS,
+1004,2025-12-24,login,Physics,
+1016,2025-09-20,login,CS,
+1069,2025-10-28,download,CS,Data Science Intro
+1068,2025-11-26,search,CS,
+1006,2025-09-24,view,CS,Data Science Intro
+1076,2025-11-17,view,Math,Statistics
+1083,2025-12-04,login,CS,
+1033,2025-10-13,login,CS,
+1017,2025-12-01,search,Physics,
+1013,2025-10-08,view,CS,Data Science Intro
+1021,2025-10-24,login,CS,
+1097,2025-12-10,login,Math,
+1097,2025-11-28,login,Math,
+1043,2025-12-05,login,Math,
+1074,2025-11-15,login,CS,
+1028,2025-09-22,login,Math,
+1100,2025-11-01,view,CS,Algorithms
+1091,2025-11-22,search,Physics,
+1049,2025-10-03,search,Physics,
+1070,2025-09-15,login,Physics,
+1027,2025-10-19,login,CS,
+1041,2025-12-19,login,CS,
+1018,2025-11-21,view,Physics,General Physics
+1042,2025-12-09,view,Math,Calculus I
+1011,2025-12-09,search,Physics,
+1008,2025-10-19,download,Physics,General Physics
+1019,2025-09-02,view,Math,Linear Algebra
+1061,2025-09-03,login,Math,
+1066,2025-09-01,search,History,
+1006,2025-10-25,search,Math,
+1051,2025-10-16,login,CS,
+1068,2025-12-06,view,CS,Python Basics
+1007,2025-11-27,download,CS,Data Science Intro
+1032,2025-10-15,search,CS,
+1033,2025-12-22,view,Math,Linear Algebra
+1055,2025-09-10,download,CS,Data Science Intro
+1016,2025-12-24,download,CS,Data Science Intro
+1084,2025-09-18,download,CS,Algorithms
+1018,2025-12-23,view,CS,Data Science Intro
+1085,2025-10-31,view,Physics,Mechanics
+1005,2025-11-03,login,CS,
+1079,2025-12-02,download,Physics,General Physics
+1029,2025-11-05,view,CS,Python Basics
+1006,2025-09-11,login,History,
+1067,2025-12-17,view,Physics,General Physics
+1069,2025-11-13,view,CS,Python Basics
+1077,2025-09-10,view,Math,Linear Algebra
+1095,2025-12-09,download,Physics,Mechanics
+1032,2025-10-25,download,Physics,Mechanics
+1008,2025-12-12,search,CS,
+1075,2025-09-14,login,History,
+1017,2025-11-17,download,Math,Calculus I
+1069,2025-09-12,login,Physics,
+1095,2025-10-07,login,Physics,
+1090,2025-12-14,download,CS,Algorithms
+1093,2025-10-23,view,CS,Data Science Intro
+1077,2025-11-19,download,CS,Python Basics
+1019,2025-11-16,view,Physics,General Physics
+1038,2025-12-24,view,History,World History
+1007,2025-10-28,view,CS,Algorithms
+1087,2025-10-06,download,CS,Algorithms
+1007,2025-12-17,view,CS,Algorithms
+1018,2025-12-02,login,CS,
+1030,2025-09-11,view,CS,Python Basics
+1003,2025-09-30,download,CS,Algorithms
+1072,2025-11-03,view,CS,Algorithms
+1031,2025-09-29,download,CS,Python Basics
+1085,2025-12-24,view,Physics,Mechanics
+1011,2025-12-22,download,Math,Linear Algebra
+1031,2025-12-04,download,Physics,Mechanics
+1073,2025-11-18,login,CS,
+1012,2025-10-30,view,Physics,Mechanics
+1029,2025-10-02,login,CS,
+1096,2025-10-23,view,Physics,Mechanics
+1099,2025-10-12,login,History,
+1016,2025-11-08,login,CS,
+1006,2025-10-03,login,CS,
+1063,2025-09-05,login,CS,
+1081,2025-12-16,view,Math,Statistics
+1077,2025-12-13,login,History,
+1059,2025-10-20,login,Math,
+1047,2025-09-05,login,Math,
+1010,2025-11-19,search,CS,
+1030,2025-09-14,search,CS,
+1019,2025-12-11,search,CS,
+1054,2025-12-05,search,CS,
+1100,2025-10-25,view,CS,Data Science Intro
+1095,2025-12-10,download,CS,Data Science Intro
+1001,2025-09-21,login,History,
+1073,2025-10-26,view,Physics,Mechanics
+1065,2025-10-21,login,CS,
+1036,2025-09-29,view,Physics,General Physics
+1047,2025-11-30,login,CS,
+1089,2025-10-11,view,Math,Calculus I
+1036,2025-12-15,view,CS,Python Basics
+1016,2025-10-05,view,CS,Python Basics
+1004,2025-12-24,view,History,World History
+1028,2025-09-07,search,CS,
+1036,2025-12-16,download,Math,Calculus I
+1012,2025-10-11,view,CS,Python Basics
+1081,2025-10-23,download,Math,Linear Algebra
+1066,2025-12-15,view,CS,Algorithms
+1040,2025-09-26,view,CS,Algorithms
+1014,2025-10-17,view,Math,Statistics
+1019,2025-11-05,download,CS,Data Science Intro
+1013,2025-12-05,download,CS,Algorithms
+1074,2025-10-27,view,Physics,Mechanics
+1036,2025-10-27,download,Physics,General Physics
+1014,2025-11-20,login,CS,
+1051,2025-12-14,download,History,History of Ukraine
+1079,2025-11-18,search,CS,
+1019,2025-12-03,view,Physics,Mechanics
+1096,2025-11-19,download,Physics,General Physics
+1091,2025-11-15,view,CS,Python Basics
+1033,2025-11-20,login,CS,
+1074,2025-09-18,login,CS,
+1062,2025-11-13,login,Math,
+1022,2025-09-27,search,CS,
+1075,2025-10-16,view,Physics,General Physics
+1058,2025-09-07,login,CS,
+1038,2025-09-27,view,CS,Data Science Intro
+1021,2025-11-18,view,Math,Statistics
+1003,2025-10-25,view,CS,Data Science Intro
+1050,2025-12-18,search,CS,
+1039,2025-09-12,download,Math,Linear Algebra
+1048,2025-09-14,search,Physics,
+1087,2025-11-16,login,CS,
+1081,2025-09-16,login,CS,
+1056,2025-11-19,view,Physics,Mechanics
+1038,2025-11-23,login,CS,
+1098,2025-10-29,view,CS,Data Science Intro
+1027,2025-10-02,login,CS,
+1058,2025-12-06,download,Physics,General Physics
+1095,2025-10-12,login,History,
+1040,2025-11-04,view,Physics,General Physics
+1047,2025-09-13,search,Physics,
+1065,2025-11-20,login,History,
+1010,2025-10-08,search,Math,
+1098,2025-10-21,login,Math,
+1059,2025-09-13,view,Math,Calculus I
+1050,2025-10-27,view,CS,Algorithms
+1009,2025-10-30,view,CS,Algorithms
+1003,2025-11-12,login,CS,
+1052,2025-12-12,login,CS,
+1045,2025-10-23,download,Physics,General Physics
+1057,2025-10-24,view,Physics,Mechanics
+1093,2025-12-16,download,History,History of Ukraine
+1056,2025-11-27,login,Physics,
+1009,2025-09-12,download,CS,Data Science Intro
+1089,2025-10-17,download,Math,Calculus I
+1060,2025-11-11,view,Physics,General Physics
+1017,2025-12-09,view,CS,Data Science Intro
+1070,2025-10-17,login,History,
+1020,2025-10-07,view,CS,Python Basics
+1064,2025-09-07,download,Math,Linear Algebra
+1040,2025-10-31,download,CS,Algorithms
+1035,2025-09-01,search,Math,
+1063,2025-11-05,view,CS,Algorithms
+1013,2025-12-06,view,CS,Algorithms
+1093,2025-09-17,login,Physics,
+1044,2025-11-16,download,CS,Python Basics
+1007,2025-10-16,login,Math,
+1010,2025-09-04,view,Physics,Mechanics
+1061,2025-10-08,login,Math,
+1037,2025-09-03,view,CS,Python Basics
+1076,2025-09-08,download,CS,Algorithms
+1018,2025-10-12,login,CS,
+1089,2025-11-16,view,CS,Python Basics
+1098,2025-10-26,view,CS,Algorithms
+1002,2025-12-14,search,CS,
+1080,2025-12-16,login,History,
+1002,2025-12-18,download,Physics,Mechanics
+1056,2025-11-11,login,Math,
+1089,2025-10-29,download,Math,Calculus I
+1041,2025-12-16,download,CS,Algorithms
+1074,2025-11-13,download,CS,Data Science Intro
+1050,2025-12-04,download,History,History of Ukraine
+1019,2025-12-12,download,CS,Python Basics
+1083,2025-10-07,view,Physics,Mechanics
+1100,2025-10-14,view,Physics,General Physics
+1064,2025-09-28,download,Physics,Mechanics
+1063,2025-10-31,download,Math,Calculus I
+1082,2025-09-06,view,CS,Algorithms
+1065,2025-09-05,login,Physics,
+1043,2025-11-21,view,CS,Algorithms
+1004,2025-12-17,view,CS,Algorithms
+1022,2025-11-11,login,CS,
+1084,2025-10-01,download,CS,Data Science Intro
+1071,2025-10-29,login,CS,
+1009,2025-10-24,search,Math,
+1024,2025-10-09,view,Math,Linear Algebra
+1010,2025-09-24,login,CS,
+1031,2025-09-11,login,History,
+1048,2025-09-13,login,CS,
+1041,2025-10-26,login,CS,
+1067,2025-10-04,download,CS,Algorithms
+1027,2025-10-18,login,History,
+1055,2025-12-18,view,CS,Algorithms
+1048,2025-10-24,login,CS,
+1006,2025-09-19,view,CS,Python Basics
+1052,2025-11-12,view,History,History of Ukraine
+1088,2025-09-08,view,Math,Linear Algebra
+1034,2025-10-13,download,CS,Python Basics
+1057,2025-12-08,view,History,World History
+1046,2025-12-09,login,Physics,
+1091,2025-09-10,download,CS,Data Science Intro
+1045,2025-10-20,login,Physics,
+1095,2025-11-01,view,Math,Statistics
+1015,2025-09-14,search,CS,
+1009,2025-09-20,download,CS,Python Basics
+1057,2025-09-16,login,CS,
+1067,2025-09-19,login,Physics,
+1089,2025-10-30,view,CS,Algorithms
+1054,2025-09-17,view,Math,Linear Algebra
+1070,2025-09-07,download,Math,Calculus I
+1005,2025-09-20,view,History,History of Ukraine
+1097,2025-09-30,login,Math,
+1100,2025-10-18,download,Physics,General Physics
+1050,2025-11-19,search,CS,
+1089,2025-09-27,search,CS,
+1071,2025-11-19,view,Physics,Mechanics
+1002,2025-12-04,login,Math,
+1093,2025-09-03,search,Physics,
+1062,2025-12-24,search,Math,
+1022,2025-09-06,download,CS,Data Science Intro
+1012,2025-09-12,login,Physics,
+1091,2025-11-27,view,CS,Algorithms
+1080,2025-11-07,login,History,
+1063,2025-09-18,view,Physics,Mechanics
+1083,2025-12-21,login,History,
+1054,2025-11-26,view,CS,Data Science Intro
+1088,2025-10-06,login,CS,
+1100,2025-12-19,download,CS,Python Basics
+1067,2025-12-16,download,Physics,General Physics
+1051,2025-09-20,view,CS,Python Basics
+1003,2025-12-16,download,Math,Calculus I
+1002,2025-11-05,view,Physics,Mechanics
+1098,2025-11-22,view,CS,Python Basics
+1044,2025-12-09,view,CS,Python Basics
+1084,2025-09-04,view,History,World History
+1005,2025-12-15,login,Physics,
+1078,2025-09-12,view,Physics,Mechanics
+1008,2025-11-13,view,CS,Python Basics
+1045,2025-12-18,download,CS,Algorithms
+1029,2025-09-14,view,Math,Statistics
+1063,2025-12-19,view,Math,Linear Algebra
+1005,2025-10-23,view,Math,Linear Algebra
+1060,2025-11-12,view,Physics,Mechanics
+1036,2025-09-08,view,CS,Python Basics
+1049,2025-10-18,view,CS,Python Basics
+1050,2025-09-04,download,CS,Python Basics
+1095,2025-12-05,view,Math,Calculus I
+1100,2025-11-04,search,CS,
+1051,2025-12-12,view,Physics,Mechanics
+1025,2025-09-10,view,Physics,General Physics
+1096,2025-09-12,download,CS,Python Basics
+1073,2025-12-02,view,CS,Python Basics
+1098,2025-12-02,view,Math,Linear Algebra
+1054,2025-10-02,view,CS,Data Science Intro
+1038,2025-10-24,download,History,World History
+1077,2025-10-17,view,CS,Python Basics
+1003,2025-11-21,view,CS,Data Science Intro
+1092,2025-12-12,login,Math,
+1094,2025-09-21,download,History,World History
+1002,2025-11-30,download,CS,Data Science Intro
+1016,2025-11-09,download,History,World History
+1072,2025-09-06,view,CS,Data Science Intro
+1032,2025-09-17,search,Physics,
+1049,2025-10-31,search,Math,
+1086,2025-11-02,view,History,World History
+1014,2025-09-16,search,CS,
+1094,2025-12-09,view,Math,Statistics
+1071,2025-09-03,login,Physics,
+1004,2025-10-01,login,Math,
+1031,2025-11-02,download,CS,Data Science Intro
+1074,2025-12-03,view,CS,Python Basics
+1046,2025-09-01,download,Physics,General Physics
+1014,2025-10-15,view,Physics,Mechanics
+1032,2025-12-05,download,Physics,Mechanics
+1050,2025-10-08,view,CS,Data Science Intro
+1034,2025-12-20,download,Physics,Mechanics
+1049,2025-10-04,view,Physics,Mechanics
+1092,2025-12-12,login,CS,
+1014,2025-11-08,view,Math,Statistics
+1083,2025-10-29,view,History,History of Ukraine
+1014,2025-10-28,download,Math,Calculus I
+1065,2025-09-01,login,CS,
+1025,2025-11-30,download,CS,Python Basics
+1032,2025-10-03,login,Physics,
+1050,2025-10-31,download,Math,Linear Algebra
+1070,2025-10-01,view,CS,Algorithms
+1019,2025-11-15,login,Physics,
+1044,2025-12-10,view,CS,Algorithms
+1021,2025-10-12,view,CS,Algorithms
+1005,2025-10-03,login,CS,
+1029,2025-09-18,login,Math,
+1032,2025-10-12,login,Physics,
+1011,2025-09-26,login,Physics,
+1027,2025-10-29,view,Math,Statistics
+1044,2025-12-02,download,CS,Python Basics
+1030,2025-12-09,view,CS,Data Science Intro
+1055,2025-10-05,view,Physics,General Physics
+1084,2025-10-31,view,Physics,General Physics
+1087,2025-09-25,view,Physics,General Physics
+1095,2025-11-09,login,CS,
+1063,2025-11-07,download,Math,Calculus I
+1090,2025-12-07,search,CS,
+1013,2025-09-29,download,CS,Algorithms
+1010,2025-10-01,search,Physics,
+1014,2025-12-16,view,CS,Algorithms
+1008,2025-12-05,login,Math,
+1032,2025-09-11,login,Physics,
+1019,2025-10-24,download,CS,Algorithms
+1043,2025-09-27,view,CS,Algorithms
+1056,2025-11-28,download,Math,Statistics
+1090,2025-10-12,login,Math,
+1027,2025-10-28,login,Math,
+1021,2025-09-21,view,CS,Python Basics
+1073,2025-12-01,download,CS,Data Science Intro
+1017,2025-11-12,view,CS,Data Science Intro
+1076,2025-11-09,login,Math,
+1003,2025-12-14,login,CS,
+1009,2025-09-14,login,Math,
+1004,2025-09-02,download,History,History of Ukraine
+1075,2025-11-04,view,Math,Statistics
+1066,2025-09-15,view,Math,Statistics
+1090,2025-10-10,login,CS,
+1041,2025-11-24,download,CS,Algorithms
+1096,2025-09-08,view,Math,Linear Algebra
+1094,2025-12-20,search,Math,
+1089,2025-09-24,view,Physics,Mechanics
+1090,2025-11-22,download,Physics,Mechanics
+1002,2025-09-22,view,History,World History
+1084,2025-11-09,view,CS,Data Science Intro
+1026,2025-10-06,download,History,History of Ukraine
+1018,2025-09-15,view,Math,Calculus I
+1086,2025-11-25,view,CS,Algorithms
+1045,2025-11-02,download,CS,Python Basics
+1042,2025-11-20,view,CS,Data Science Intro
+1007,2025-11-28,view,CS,Python Basics
+1083,2025-10-21,download,History,History of Ukraine
+1031,2025-09-17,search,CS,
+1035,2025-09-30,download,CS,Python Basics
+1090,2025-09-06,view,Math,Statistics
+1013,2025-11-02,login,CS,
+1005,2025-11-14,login,Math,
+1094,2025-12-02,login,CS,
+1002,2025-10-10,search,Physics,
+1098,2025-11-14,view,CS,Data Science Intro
+1058,2025-12-11,view,CS,Data Science Intro
+1033,2025-10-13,search,Math,
+1051,2025-12-19,view,CS,Python Basics
+1035,2025-09-23,view,CS,Algorithms
+1058,2025-12-06,login,CS,
+1062,2025-12-20,view,CS,Algorithms
+1036,2025-09-26,login,Physics,
+1073,2025-09-08,login,CS,
+1055,2025-10-13,view,History,History of Ukraine
+1009,2025-10-04,view,Math,Calculus I
+1041,2025-11-02,login,CS,
+1016,2025-11-19,download,CS,Data Science Intro
+1065,2025-11-18,login,History,
+1062,2025-11-21,download,CS,Python Basics
+1074,2025-11-04,view,History,World History
+1035,2025-11-20,download,CS,Data Science Intro
+1084,2025-10-12,download,CS,Data Science Intro
+1071,2025-10-30,view,Physics,General Physics
+1082,2025-10-16,login,CS,
+1075,2025-12-02,view,Math,Statistics
+1026,2025-12-04,view,CS,Python Basics
+1041,2025-09-05,view,CS,Data Science Intro
+1025,2025-10-14,download,Math,Linear Algebra
+1052,2025-11-05,download,CS,Algorithms
+1073,2025-11-13,view,CS,Algorithms
+1086,2025-10-23,download,CS,Data Science Intro
+1056,2025-12-03,download,CS,Data Science Intro
+1084,2025-09-22,download,CS,Algorithms
+1047,2025-10-01,download,CS,Data Science Intro
+1056,2025-09-17,login,CS,
+1013,2025-10-28,login,History,
+1097,2025-10-20,download,Physics,General Physics
+1036,2025-10-02,view,Math,Linear Algebra
+1089,2025-12-21,download,Math,Statistics
+1097,2025-11-30,download,Physics,General Physics
+1009,2025-09-05,login,Physics,
+1092,2025-11-16,view,Math,Linear Algebra
+1022,2025-12-04,view,CS,Data Science Intro
+1090,2025-11-28,view,CS,Algorithms
+1060,2025-10-30,login,Physics,
+1096,2025-11-14,login,CS,
+1015,2025-11-03,login,CS,
+1074,2025-09-17,search,History,
+1030,2025-11-06,view,History,History of Ukraine
+1005,2025-09-28,search,CS,
+1011,2025-11-11,download,CS,Algorithms
+1048,2025-10-16,view,Math,Linear Algebra
+1082,2025-11-27,view,CS,Algorithms
+1067,2025-10-19,view,CS,Data Science Intro
+1006,2025-11-29,view,History,History of Ukraine
+1093,2025-09-20,view,Math,Linear Algebra
+1014,2025-12-19,view,CS,Algorithms
+1009,2025-11-27,view,CS,Python Basics
+1060,2025-11-06,search,CS,
+1039,2025-09-16,view,History,History of Ukraine
+1046,2025-10-15,login,Math,
+1011,2025-12-17,view,Physics,Mechanics
+1100,2025-09-18,download,CS,Algorithms
+1038,2025-11-18,download,Physics,Mechanics
+1065,2025-09-13,view,History,World History
+1004,2025-11-10,download,Physics,Mechanics
+1044,2025-09-16,search,CS,
+1058,2025-10-01,view,Math,Statistics
+1010,2025-11-20,download,CS,Algorithms
+1071,2025-09-18,search,Physics,
+1086,2025-10-09,view,CS,Data Science Intro
+1020,2025-12-24,download,CS,Data Science Intro
+1039,2025-10-27,view,Math,Statistics
+1005,2025-11-18,view,Math,Calculus I
+1011,2025-09-22,view,Physics,Mechanics
+1096,2025-12-05,view,History,World History
+1022,2025-09-03,view,Physics,Mechanics
+1038,2025-12-05,view,CS,Algorithms
+1041,2025-11-10,view,Math,Linear Algebra
+1048,2025-11-02,view,CS,Python Basics
+1065,2025-12-03,download,Physics,General Physics
+1081,2025-10-23,view,Physics,General Physics
+1027,2025-10-11,download,Math,Statistics
+1019,2025-10-27,view,CS,Algorithms
+1063,2025-11-09,search,Physics,
+1080,2025-12-16,view,CS,Data Science Intro
+1039,2025-09-24,view,Math,Calculus I
+1044,2025-10-06,view,CS,Python Basics
+1092,2025-12-10,login,Math,
+1045,2025-12-24,view,Math,Calculus I
+1089,2025-11-20,login,CS,
+1044,2025-10-27,view,CS,Data Science Intro
+1099,2025-10-31,view,Math,Calculus I
+1065,2025-11-21,login,Physics,
+1091,2025-11-28,login,CS,
+1022,2025-12-24,login,CS,
+1016,2025-12-10,login,Physics,
+1079,2025-11-16,download,Math,Linear Algebra
+1071,2025-09-10,search,CS,
+1100,2025-12-08,login,Physics,
+1051,2025-12-23,view,Math,Linear Algebra
+1010,2025-09-23,download,Math,Statistics
+1017,2025-11-21,login,History,
+1016,2025-10-02,download,Physics,Mechanics
+1034,2025-11-30,download,Physics,General Physics
+1018,2025-11-07,view,CS,Algorithms
+1020,2025-09-11,download,CS,Data Science Intro
+1076,2025-12-15,view,CS,Data Science Intro
+1024,2025-11-05,login,CS,
+1014,2025-09-25,view,CS,Python Basics
+1065,2025-10-24,search,History,
+1094,2025-11-15,download,Math,Linear Algebra
+1029,2025-09-15,view,CS,Data Science Intro
+1099,2025-11-12,login,CS,
+1070,2025-12-24,download,CS,Data Science Intro
+1023,2025-11-02,search,Physics,
+1093,2025-09-05,login,CS,
+1098,2025-09-12,download,Math,Calculus I
+1044,2025-12-21,login,Physics,
+1013,2025-10-12,login,Math,
+1002,2025-11-26,login,History,
+1047,2025-11-28,download,Physics,Mechanics
+1013,2025-09-09,login,Physics,
+1070,2025-12-10,download,Math,Statistics
+1034,2025-09-16,view,History,World History
+1032,2025-10-08,login,CS,
+1017,2025-11-25,login,CS,
+1028,2025-11-16,view,History,History of Ukraine
+1019,2025-12-07,login,CS,
+1028,2025-10-04,login,CS,
+1083,2025-12-13,view,CS,Algorithms
+1017,2025-11-10,view,CS,Data Science Intro
+1046,2025-11-09,view,Math,Statistics
+1081,2025-10-30,download,Math,Calculus I
+1024,2025-11-13,view,Math,Statistics
+1010,2025-10-09,view,CS,Data Science Intro
+1081,2025-11-14,view,Math,Linear Algebra
+1060,2025-09-09,login,CS,
+1097,2025-09-03,login,CS,
+1059,2025-10-31,login,History,
+1012,2025-09-09,search,CS,
+1054,2025-12-02,login,CS,
+1085,2025-09-12,view,CS,Python Basics
+1048,2025-09-08,view,History,World History
+1004,2025-11-29,download,CS,Data Science Intro
+1004,2025-10-11,view,Math,Calculus I
+1047,2025-09-09,login,Physics,
+1048,2025-11-08,view,CS,Data Science Intro
+1087,2025-09-13,login,Math,
+1081,2025-09-30,login,CS,
+1058,2025-11-27,search,Physics,
+1089,2025-09-14,login,CS,
+1017,2025-10-01,view,CS,Data Science Intro
+1037,2025-11-03,login,CS,
+1063,2025-10-19,download,History,World History
+1085,2025-09-19,view,CS,Algorithms
+1079,2025-12-18,search,CS,
+1058,2025-09-15,view,CS,Algorithms
+1043,2025-11-23,download,History,History of Ukraine
+1069,2025-10-30,login,Math,
+1026,2025-11-10,view,Math,Linear Algebra
+1031,2025-09-22,view,Math,Statistics
+1098,2025-10-19,search,Physics,
+1077,2025-09-29,view,Math,Calculus I
+1018,2025-10-20,search,Physics,
+1061,2025-12-08,login,CS,
+1076,2025-10-06,search,Physics,
+1059,2025-12-05,download,CS,Algorithms
+1005,2025-09-16,view,Math,Statistics
+1042,2025-11-26,login,History,
+1010,2025-11-21,login,CS,
+1003,2025-10-29,view,History,History of Ukraine
+1099,2025-09-17,view,History,World History
+1098,2025-11-27,download,CS,Algorithms
+1002,2025-11-24,search,CS,
+1022,2025-11-07,download,Physics,Mechanics
+1089,2025-11-04,view,Physics,Mechanics
+1078,2025-12-22,login,CS,
+1085,2025-10-20,login,Physics,
+1017,2025-10-04,view,CS,Data Science Intro
+1055,2025-10-29,download,Math,Statistics
+1035,2025-12-18,view,History,History of Ukraine
+1022,2025-10-14,login,CS,
+1085,2025-09-03,login,Math,
+1088,2025-12-18,search,CS,
+1014,2025-10-21,view,Physics,Mechanics
+1080,2025-10-28,view,Math,Calculus I
+1028,2025-09-18,view,CS,Data Science Intro
+1045,2025-11-10,login,CS,
+1021,2025-12-11,search,Physics,
+1048,2025-10-22,view,Math,Statistics
+1050,2025-09-06,login,CS,
+1039,2025-09-12,login,CS,
+1053,2025-10-04,login,History,
+1057,2025-11-17,login,Math,
+1004,2025-10-09,view,Physics,Mechanics
+1038,2025-09-04,login,Physics,
+1027,2025-11-25,search,History,
+1096,2025-11-09,login,CS,
+1053,2025-12-14,view,Math,Linear Algebra
+1025,2025-09-28,login,CS,
+1086,2025-10-24,view,CS,Algorithms
+1093,2025-12-06,view,History,History of Ukraine
+1068,2025-10-02,download,Math,Linear Algebra
+1046,2025-10-11,view,Math,Linear Algebra
+1046,2025-12-01,download,CS,Python Basics
+1013,2025-11-28,login,Math,
+1061,2025-10-14,search,Physics,
+1048,2025-11-13,login,Math,
+1011,2025-09-25,login,History,
+1034,2025-11-23,view,Physics,General Physics
+1093,2025-11-15,view,CS,Python Basics
+1060,2025-11-04,download,Math,Calculus I
+1074,2025-11-16,login,Math,
+1064,2025-10-27,view,Math,Calculus I
+1077,2025-09-03,login,CS,
+1083,2025-09-17,download,Physics,Mechanics
+1050,2025-11-12,view,CS,Data Science Intro
+1017,2025-12-10,view,Math,Linear Algebra
+1099,2025-12-15,view,CS,Data Science Intro
+1051,2025-09-24,download,Physics,General Physics
+1019,2025-11-23,view,CS,Data Science Intro
+1095,2025-10-05,view,History,World History
+1006,2025-10-22,login,CS,
+1034,2025-12-24,view,CS,Algorithms
+1080,2025-11-02,view,CS,Algorithms
+1097,2025-11-23,download,Math,Calculus I
+1021,2025-10-07,login,Physics,
+1038,2025-12-15,view,CS,Algorithms
+1049,2025-11-24,view,CS,Data Science Intro
+1019,2025-10-01,view,CS,Algorithms
+1091,2025-11-11,view,CS,Algorithms
+1078,2025-11-10,view,CS,Data Science Intro
+1019,2025-11-21,login,Physics,
+1074,2025-11-05,download,CS,Python Basics
+1071,2025-11-10,download,CS,Algorithms
+1071,2025-09-06,download,Math,Linear Algebra
+1083,2025-10-21,view,History,History of Ukraine
+1002,2025-10-21,search,CS,
+1054,2025-09-15,view,CS,Python Basics
+1050,2025-10-19,view,CS,Python Basics
+1036,2025-11-10,view,CS,Data Science Intro
+1078,2025-10-22,view,History,History of Ukraine
+1077,2025-09-18,download,CS,Algorithms
+1086,2025-10-09,view,Math,Calculus I
+1004,2025-12-12,view,CS,Algorithms
+1007,2025-10-21,view,CS,Algorithms
+1100,2025-11-01,search,CS,
+1028,2025-10-14,download,Physics,Mechanics
+1008,2025-09-14,download,CS,Data Science Intro
+1075,2025-11-02,download,CS,Python Basics
+1017,2025-09-15,view,CS,Python Basics
+1086,2025-09-23,login,Math,
+1074,2025-11-20,view,CS,Data Science Intro
+1030,2025-11-10,download,Math,Statistics
+1039,2025-10-07,download,Physics,General Physics
+1086,2025-10-08,download,CS,Data Science Intro
+1096,2025-10-13,view,CS,Data Science Intro
+1096,2025-11-14,login,History,
+1004,2025-11-07,login,CS,
+1023,2025-10-31,view,CS,Python Basics
+1022,2025-11-30,download,CS,Algorithms
+1052,2025-12-01,view,CS,Algorithms
+1015,2025-09-07,view,CS,Python Basics
+1006,2025-10-27,view,History,History of Ukraine
+1084,2025-10-24,download,CS,Algorithms
+1040,2025-12-01,search,CS,
+1018,2025-09-16,view,Math,Calculus I
+1084,2025-09-23,login,Math,
+1077,2025-12-16,download,History,History of Ukraine
+1042,2025-10-15,view,CS,Data Science Intro
+1075,2025-10-08,view,Math,Statistics
+1044,2025-11-15,download,Math,Linear Algebra
+1087,2025-11-28,download,CS,Data Science Intro
+1067,2025-12-10,view,History,History of Ukraine
+1055,2025-09-06,search,CS,
+1075,2025-12-11,search,CS,
+1016,2025-10-26,view,Physics,General Physics
+1001,2025-10-21,view,CS,Python Basics
+1021,2025-12-16,search,Math,
+1073,2025-10-14,download,Math,Linear Algebra
+1010,2025-10-16,view,Math,Statistics
+1081,2025-09-13,view,CS,Algorithms
+1081,2025-09-05,download,CS,Data Science Intro
+1021,2025-10-12,view,CS,Python Basics
+1066,2025-12-01,login,CS,
+1090,2025-09-01,login,CS,
+1014,2025-11-30,view,CS,Data Science Intro
+1050,2025-09-16,view,CS,Data Science Intro
+1089,2025-10-12,view,History,World History
+1020,2025-12-16,view,History,History of Ukraine
+1002,2025-11-24,download,CS,Data Science Intro
+1049,2025-09-02,download,CS,Data Science Intro
+1076,2025-11-28,login,CS,
+1098,2025-10-02,download,CS,Python Basics
+1061,2025-11-01,download,CS,Data Science Intro
+1048,2025-12-10,view,CS,Python Basics
+1019,2025-10-18,download,Physics,Mechanics
+1046,2025-12-09,view,Physics,Mechanics
+1097,2025-10-16,view,CS,Python Basics
+1005,2025-12-06,login,Math,
+1046,2025-11-30,view,CS,Algorithms
+1032,2025-09-19,login,Math,
+1018,2025-09-12,view,CS,Data Science Intro
+1064,2025-09-16,search,CS,
+1039,2025-10-03,view,CS,Python Basics
+1095,2025-10-10,login,Math,
+1001,2025-11-24,view,Physics,Mechanics
+1074,2025-10-30,download,CS,Python Basics
+1084,2025-10-18,download,Math,Statistics
+1085,2025-12-13,view,History,History of Ukraine
+1046,2025-11-19,view,CS,Algorithms
+1066,2025-10-23,download,CS,Data Science Intro
+1047,2025-09-03,login,History,
+1034,2025-10-20,login,CS,
+1004,2025-09-16,download,Physics,Mechanics
+1052,2025-11-21,view,Physics,Mechanics
+1036,2025-09-03,view,Physics,General Physics
+1082,2025-09-23,download,Physics,Mechanics
+1017,2025-12-13,view,Math,Linear Algebra
+1056,2025-09-15,search,CS,
+1041,2025-10-04,view,CS,Python Basics
+1005,2025-09-30,search,CS,
+1013,2025-12-17,view,Math,Linear Algebra
+1084,2025-10-04,search,History,
+1079,2025-11-20,login,Physics,
+1095,2025-10-20,login,History,
+1060,2025-12-15,download,CS,Algorithms
+1033,2025-09-19,login,CS,
+1080,2025-10-30,login,Math,
+1043,2025-10-02,download,History,World History
+1005,2025-10-19,login,Math,
+1071,2025-10-18,view,CS,Algorithms
+1077,2025-10-12,view,History,World History
+1066,2025-10-10,search,Physics,
+1081,2025-11-19,search,Math,
+1024,2025-12-15,login,CS,
+1003,2025-09-09,login,Physics,
+1004,2025-09-09,download,CS,Algorithms
+1074,2025-09-12,download,CS,Data Science Intro
+1024,2025-09-01,login,Math,
+1099,2025-11-21,view,History,History of Ukraine
+1005,2025-10-15,login,CS,
+1007,2025-09-27,login,Physics,
+1017,2025-12-08,download,Physics,Mechanics
+1026,2025-11-07,view,Physics,Mechanics
+1058,2025-10-25,view,History,World History
+1018,2025-12-23,view,CS,Algorithms
+1063,2025-09-12,download,Math,Calculus I
+1067,2025-12-09,login,CS,
+1022,2025-12-09,search,Physics,
+1077,2025-12-04,login,CS,
+1025,2025-12-22,search,Physics,
+1095,2025-12-08,search,CS,
+1018,2025-09-19,view,CS,Data Science Intro
+1082,2025-09-19,view,Math,Linear Algebra
+1045,2025-10-04,view,CS,Algorithms
+1048,2025-12-20,view,History,History of Ukraine
+1018,2025-10-03,view,History,History of Ukraine
+1038,2025-10-08,download,CS,Data Science Intro
+1035,2025-12-22,login,CS,
+1025,2025-12-16,download,Math,Calculus I
+1042,2025-10-15,login,Math,
+1052,2025-11-19,view,Math,Statistics
+1003,2025-12-02,download,History,World History
+1032,2025-12-19,login,Math,
+1040,2025-12-01,view,CS,Data Science Intro
+1063,2025-12-11,search,CS,
+1059,2025-10-19,search,Physics,
+1012,2025-10-28,view,CS,Algorithms
+1031,2025-11-30,login,History,
+1085,2025-09-01,view,CS,Algorithms
+1063,2025-09-15,login,Math,
+1078,2025-11-07,view,History,World History
+1011,2025-11-11,search,Physics,
+1060,2025-09-10,download,CS,Python Basics
+1085,2025-11-30,download,Math,Calculus I
+1053,2025-10-17,view,History,World History
+1014,2025-09-23,download,History,History of Ukraine
+1036,2025-11-23,view,CS,Data Science Intro
+1038,2025-09-30,login,CS,
+1092,2025-10-24,login,CS,
+1048,2025-10-14,login,CS,
+1069,2025-11-17,download,CS,Python Basics
+1059,2025-09-09,view,Math,Statistics
+1080,2025-12-12,login,Physics,
+1016,2025-12-07,view,History,World History
+1046,2025-09-27,view,CS,Python Basics
+1035,2025-12-15,login,History,
+1095,2025-09-06,view,CS,Python Basics
+1025,2025-12-16,download,CS,Python Basics
+1052,2025-10-24,login,Physics,
+1043,2025-09-20,view,CS,Data Science Intro
+1007,2025-11-09,view,History,History of Ukraine
+1019,2025-09-25,view,Math,Statistics
+1098,2025-11-14,login,Physics,
+1042,2025-09-02,view,CS,Data Science Intro
+1081,2025-10-10,download,CS,Python Basics
+1033,2025-12-15,login,CS,
+1088,2025-11-17,view,Math,Calculus I
+1049,2025-12-03,login,CS,
+1067,2025-09-13,search,Math,
+1087,2025-12-18,view,CS,Data Science Intro
+1012,2025-09-05,view,History,History of Ukraine
+1040,2025-09-13,download,CS,Data Science Intro
+1080,2025-10-27,download,History,World History
+1076,2025-11-21,view,Math,Linear Algebra
+1002,2025-09-03,login,CS,
+1076,2025-10-02,view,CS,Python Basics
+1086,2025-11-10,download,CS,Data Science Intro
+1078,2025-11-17,download,CS,Data Science Intro
+1047,2025-09-23,view,CS,Python Basics
+1076,2025-11-22,search,Physics,
+1029,2025-10-31,search,CS,
+1076,2025-09-07,login,Physics,
+1044,2025-11-09,view,CS,Python Basics
+1073,2025-09-20,download,CS,Data Science Intro
+1054,2025-12-10,view,CS,Algorithms
+1042,2025-09-23,login,CS,
+1059,2025-09-28,login,Math,
+1033,2025-10-17,search,CS,
+1034,2025-10-12,download,CS,Data Science Intro
+1045,2025-12-21,download,Physics,Mechanics
+1025,2025-09-21,view,CS,Data Science Intro
+1071,2025-09-13,search,Physics,
+1006,2025-09-20,view,CS,Algorithms
+1096,2025-11-14,view,CS,Algorithms
+1081,2025-09-25,search,CS,
+1031,2025-11-20,view,CS,Algorithms
+1001,2025-10-28,login,Math,
+1026,2025-10-04,view,Physics,General Physics
+1048,2025-09-25,login,History,
+1094,2025-11-08,view,Math,Linear Algebra
+1069,2025-09-11,download,CS,Algorithms
+1087,2025-09-17,login,CS,
+1082,2025-12-03,view,CS,Python Basics
+1073,2025-12-19,login,CS,
+1087,2025-09-26,view,CS,Python Basics
+1064,2025-10-06,download,CS,Python Basics
+1090,2025-12-20,view,CS,Algorithms
+1081,2025-12-15,view,Math,Calculus I
+1035,2025-12-23,view,Math,Calculus I
+1025,2025-12-04,view,CS,Python Basics
+1033,2025-09-19,view,Math,Statistics
+1011,2025-11-14,download,History,World History
+1055,2025-09-25,view,CS,Data Science Intro
+1012,2025-11-27,download,CS,Algorithms
+1023,2025-10-03,view,CS,Data Science Intro
+1041,2025-11-13,view,CS,Algorithms
+1046,2025-11-06,download,CS,Data Science Intro
+1007,2025-11-20,view,Physics,General Physics
+1059,2025-11-27,view,History,World History
+1011,2025-10-25,login,CS,
+1090,2025-11-25,login,History,
+1060,2025-10-06,search,History,
+1057,2025-12-21,download,Physics,Mechanics
+1093,2025-11-30,login,CS,
+1019,2025-12-07,view,CS,Data Science Intro
+1061,2025-09-21,login,Physics,
+1055,2025-12-13,search,Physics,
+1093,2025-09-08,download,CS,Algorithms
+1068,2025-10-19,view,CS,Data Science Intro
+1012,2025-11-24,login,History,
+1091,2025-12-21,login,Physics,
+1014,2025-11-12,view,Physics,General Physics
+1043,2025-10-07,login,CS,
+1050,2025-12-05,view,CS,Algorithms
+1097,2025-10-29,view,CS,Python Basics
+1048,2025-10-26,login,Physics,
+1073,2025-12-20,login,CS,
+1041,2025-09-29,view,Math,Statistics
+1036,2025-11-18,login,Physics,
+1005,2025-09-18,download,History,World History
+1026,2025-12-01,view,Math,Linear Algebra
+1066,2025-09-27,download,Physics,Mechanics
+1031,2025-12-14,download,Math,Linear Algebra
+1087,2025-12-03,search,Physics,
+1020,2025-09-05,login,CS,
+1079,2025-10-05,download,Math,Calculus I
+1072,2025-11-10,view,CS,Data Science Intro
+1038,2025-10-05,view,CS,Python Basics
+1085,2025-09-13,view,CS,Data Science Intro
+1062,2025-09-19,view,CS,Python Basics
+1023,2025-11-01,view,CS,Python Basics
+1049,2025-10-19,login,History,
+1038,2025-09-22,login,History,
+1039,2025-11-08,search,Math,
+1039,2025-09-20,login,CS,
+1035,2025-09-08,view,CS,Algorithms
+1036,2025-09-06,view,Physics,Mechanics
+1100,2025-11-12,view,Math,Linear Algebra
+1097,2025-09-18,login,CS,
+1047,2025-09-01,login,Math,
+1021,2025-09-01,view,Math,Statistics
+1037,2025-11-30,login,Physics,
+1011,2025-12-22,login,Math,
+1019,2025-10-28,login,Math,
+1089,2025-10-11,view,Math,Statistics
+1084,2025-11-20,login,CS,
+1050,2025-12-09,download,Math,Calculus I
+1095,2025-11-09,view,CS,Data Science Intro
+1051,2025-09-28,view,CS,Python Basics
+1088,2025-09-27,download,History,World History
+1057,2025-12-01,view,Math,Linear Algebra
+1028,2025-09-23,search,CS,
+1061,2025-12-05,login,CS,
+1059,2025-12-06,login,Physics,
+1050,2025-09-07,login,CS,
+1076,2025-10-13,view,CS,Algorithms
+1081,2025-09-11,download,Physics,Mechanics
+1022,2025-10-31,download,CS,Algorithms
+1069,2025-11-29,download,CS,Python Basics
+1095,2025-12-12,login,Math,
+1020,2025-10-04,view,Math,Calculus I
+1079,2025-11-09,search,History,
+1043,2025-09-16,download,Math,Statistics
+1098,2025-10-09,login,CS,
+1006,2025-10-23,view,CS,Python Basics
+1067,2025-12-09,login,Physics,
+1068,2025-09-17,download,CS,Algorithms
+1040,2025-09-30,view,Math,Statistics
+1091,2025-11-27,login,Math,
+1022,2025-10-22,view,Physics,General Physics
+1095,2025-09-25,download,Physics,General Physics
+1086,2025-11-07,view,CS,Python Basics
+1011,2025-10-23,view,CS,Python Basics
+1062,2025-11-28,login,CS,
+1029,2025-12-13,login,CS,
+1088,2025-10-29,login,CS,
+1098,2025-10-06,view,Math,Statistics
+1038,2025-09-17,view,Physics,Mechanics
+1039,2025-09-02,view,Math,Calculus I
+1088,2025-11-27,login,CS,
+1009,2025-09-27,view,CS,Python Basics
+1089,2025-10-13,login,CS,
+1027,2025-10-10,login,History,
+1045,2025-09-26,view,Math,Statistics
+1013,2025-11-02,view,CS,Python Basics
+1040,2025-10-07,download,Physics,General Physics
+1064,2025-10-27,view,Physics,General Physics
+1095,2025-11-17,login,Math,
+1100,2025-10-12,search,Physics,
+1041,2025-09-03,login,Physics,
+1090,2025-09-01,search,Math,
+1012,2025-10-08,login,Math,
+1053,2025-11-29,login,Math,
+1045,2025-10-21,login,History,
+1018,2025-09-01,login,CS,
+1016,2025-10-18,view,Math,Calculus I
+1095,2025-10-12,download,CS,Algorithms
+1095,2025-11-19,view,Physics,Mechanics
+1020,2025-10-02,login,Physics,
+1020,2025-12-01,login,Physics,
+1004,2025-11-30,view,Physics,Mechanics
+1032,2025-10-08,login,History,
+1040,2025-12-14,login,Physics,
+1085,2025-11-29,view,History,World History
+1060,2025-12-07,download,Math,Statistics
+1080,2025-11-02,view,CS,Data Science Intro
+1059,2025-11-03,download,CS,Data Science Intro
+1098,2025-10-14,login,CS,
+1015,2025-10-05,download,CS,Python Basics
+1034,2025-10-08,view,Math,Statistics
+1040,2025-11-09,view,Physics,Mechanics
+1019,2025-11-14,view,Math,Calculus I
+1072,2025-11-22,view,Physics,Mechanics
+1009,2025-09-04,view,CS,Python Basics
+1082,2025-11-14,search,Math,
+1004,2025-10-04,view,Physics,General Physics
+1096,2025-11-30,search,Math,
+1083,2025-09-07,login,Physics,
+1021,2025-09-28,download,CS,Data Science Intro
+1037,2025-10-15,view,CS,Python Basics
+1045,2025-10-02,search,CS,
+1062,2025-10-24,download,CS,Data Science Intro
+1098,2025-09-28,view,Math,Statistics
+1029,2025-12-03,search,History,
+1063,2025-11-23,download,CS,Python Basics
+1100,2025-10-15,download,Physics,Mechanics
+1043,2025-11-07,login,CS,
+1086,2025-12-12,view,CS,Algorithms
+1036,2025-11-30,login,CS,
+1019,2025-10-17,login,Math,
+1067,2025-09-14,view,Physics,General Physics
+1095,2025-10-17,view,History,World History
+1054,2025-11-15,login,Physics,
+1014,2025-09-18,login,Physics,
+1098,2025-10-26,search,CS,
+1053,2025-11-10,search,CS,
+1015,2025-09-26,login,Physics,
+1003,2025-12-02,login,Math,
+1062,2025-12-10,login,History,
+1016,2025-12-24,view,CS,Algorithms
+1039,2025-09-13,view,CS,Data Science Intro
+1043,2025-11-20,login,Math,
+1047,2025-11-25,view,Math,Statistics
+1077,2025-12-17,view,History,World History
+1052,2025-11-24,view,CS,Algorithms
+1012,2025-12-01,download,Physics,General Physics
+1016,2025-12-02,view,CS,Python Basics
+1044,2025-10-20,search,CS,
+1085,2025-11-29,download,CS,Python Basics
+1069,2025-09-24,login,CS,
+1081,2025-09-12,download,History,World History
+1029,2025-11-01,search,CS,
+1091,2025-12-01,search,Math,
+1094,2025-10-29,download,Physics,General Physics
+1081,2025-12-22,login,History,
+1055,2025-10-08,login,History,
+1026,2025-12-02,login,Math,
+1031,2025-11-17,download,CS,Data Science Intro
+1042,2025-09-18,login,CS,
+1061,2025-10-10,download,CS,Python Basics
+1095,2025-11-03,view,Physics,General Physics
+1035,2025-09-15,download,Math,Calculus I
+1013,2025-11-18,view,Math,Statistics
+1094,2025-10-28,download,Math,Statistics
+1001,2025-10-18,view,Math,Linear Algebra
+1035,2025-12-20,login,CS,
+1081,2025-09-06,view,History,World History
+1064,2025-09-07,login,CS,
+1094,2025-09-19,search,CS,
+1029,2025-12-08,login,CS,
+1065,2025-09-23,view,Math,Statistics
+1099,2025-12-13,login,CS,
+1100,2025-10-14,download,CS,Python Basics
+1065,2025-10-28,login,CS,
+1097,2025-09-26,view,History,History of Ukraine
+1025,2025-10-31,login,CS,
+1097,2025-10-21,search,Physics,
+1056,2025-10-07,view,History,World History
+1085,2025-11-17,view,Physics,General Physics
+1062,2025-11-11,login,Physics,
+1075,2025-09-02,view,CS,Algorithms
+1005,2025-10-11,view,CS,Data Science Intro
+1100,2025-09-27,search,Physics,
+1062,2025-12-21,view,Physics,General Physics
+1034,2025-12-19,search,Physics,
+1085,2025-11-22,login,CS,
+1070,2025-09-03,login,CS,
+1001,2025-12-23,view,History,History of Ukraine
+1044,2025-11-21,login,CS,
+1041,2025-11-25,download,History,World History
+1097,2025-12-16,login,CS,
+1006,2025-10-23,view,CS,Python Basics
+1039,2025-10-24,login,History,
+1068,2025-12-12,login,CS,
+1063,2025-10-22,login,CS,
+1057,2025-12-14,view,CS,Algorithms
+1072,2025-10-03,view,CS,Data Science Intro
+1076,2025-11-30,view,Math,Linear Algebra
+1084,2025-09-08,view,CS,Python Basics
+1002,2025-11-15,login,Math,
+1010,2025-11-14,download,CS,Algorithms
+1042,2025-09-04,login,CS,
+1086,2025-11-06,login,Math,
+1021,2025-11-08,view,CS,Algorithms
+1054,2025-12-21,view,Physics,Mechanics
+1001,2025-11-11,download,CS,Data Science Intro
+1093,2025-09-14,login,Physics,
+1017,2025-12-13,view,Physics,Mechanics
+1054,2025-09-01,view,History,History of Ukraine
+1007,2025-09-10,view,Physics,Mechanics
+1046,2025-10-15,view,CS,Python Basics
+1050,2025-10-31,login,Math,
+1085,2025-11-23,search,Physics,
+1075,2025-10-09,view,CS,Python Basics
+1032,2025-09-11,view,History,History of Ukraine
+1034,2025-11-10,download,CS,Data Science Intro
+1096,2025-11-05,view,History,History of Ukraine
+1050,2025-12-10,view,CS,Data Science Intro
+1055,2025-10-04,view,History,World History
+1100,2025-11-16,login,CS,
+1016,2025-11-21,view,CS,Algorithms
+1087,2025-11-26,search,CS,
+1040,2025-11-27,view,CS,Data Science Intro
+1086,2025-10-28,download,CS,Data Science Intro
+1049,2025-09-01,view,Math,Linear Algebra
+1035,2025-10-30,view,CS,Algorithms
+1082,2025-11-18,download,CS,Data Science Intro
+1035,2025-10-27,login,History,
+1042,2025-12-11,download,Math,Linear Algebra
+1011,2025-12-18,download,CS,Python Basics
+1007,2025-09-08,view,CS,Data Science Intro
+1091,2025-09-09,view,CS,Algorithms
+1011,2025-11-13,login,CS,
+1067,2025-10-11,download,CS,Python Basics
+1080,2025-09-16,login,CS,
+1071,2025-11-18,login,Physics,
+1051,2025-11-05,login,CS,
+1100,2025-10-24,view,Math,Statistics
+1041,2025-10-06,search,Math,
+1087,2025-11-05,login,CS,
+1093,2025-11-02,download,Math,Calculus I
+1015,2025-09-07,login,CS,
+1079,2025-10-07,search,CS,
+1063,2025-09-21,view,CS,Algorithms
+1037,2025-10-15,view,Physics,Mechanics
+1084,2025-10-03,download,CS,Algorithms
+1087,2025-11-30,view,CS,Data Science Intro
+1008,2025-12-05,view,Physics,Mechanics
+1064,2025-09-02,view,Math,Calculus I
+1045,2025-12-18,login,CS,
+1023,2025-10-19,view,CS,Python Basics
+1098,2025-10-18,login,CS,
+1093,2025-10-14,search,Physics,
+1078,2025-12-22,view,CS,Algorithms
+1092,2025-11-11,login,Math,
+1071,2025-10-09,view,History,History of Ukraine
+1081,2025-11-13,search,CS,
+1066,2025-12-19,search,CS,
+1018,2025-11-30,view,CS,Algorithms
+1004,2025-09-20,download,CS,Data Science Intro
+1058,2025-10-17,download,Physics,Mechanics
+1095,2025-10-10,download,CS,Python Basics
+1042,2025-12-23,login,CS,
+1084,2025-10-02,login,Math,
+1046,2025-11-15,download,CS,Data Science Intro
+1030,2025-09-23,login,CS,
+1094,2025-11-21,login,CS,
+1065,2025-10-09,login,CS,
+1071,2025-09-27,view,CS,Algorithms
+1053,2025-12-21,login,Math,
+1017,2025-10-04,view,Math,Statistics
+1039,2025-11-19,download,CS,Algorithms
+1080,2025-11-04,download,CS,Data Science Intro
+1076,2025-11-20,view,Physics,General Physics
+1032,2025-10-02,login,CS,
+1090,2025-10-31,search,CS,
+1046,2025-11-07,view,CS,Algorithms
+1067,2025-10-19,view,CS,Python Basics
+1013,2025-10-22,view,Math,Statistics
+1047,2025-11-19,download,History,History of Ukraine
+1025,2025-10-30,download,CS,Data Science Intro
+1034,2025-09-13,view,Physics,Mechanics
+1028,2025-11-30,login,CS,
+1091,2025-12-20,download,CS,Algorithms
+1061,2025-12-11,view,History,History of Ukraine
+1029,2025-11-20,login,History,
+1073,2025-11-04,view,CS,Data Science Intro
+1083,2025-12-07,view,Math,Statistics
+1009,2025-09-19,download,Math,Linear Algebra
+1025,2025-10-15,login,Physics,
+1044,2025-10-29,search,Math,
+1018,2025-10-25,view,CS,Algorithms
+1061,2025-09-11,search,History,
+1048,2025-12-16,search,Physics,
+1059,2025-09-15,view,CS,Algorithms
+1073,2025-11-25,download,CS,Algorithms
+1008,2025-10-21,view,Physics,Mechanics
+1041,2025-10-19,login,History,
+1010,2025-11-17,view,History,World History
+1048,2025-10-07,download,CS,Data Science Intro
+1008,2025-09-07,login,CS,
+1086,2025-10-16,login,Physics,
+1022,2025-11-30,login,Math,
+1017,2025-11-11,download,Math,Linear Algebra
+1010,2025-10-01,view,Math,Statistics
+1010,2025-10-01,view,Physics,Mechanics
+1036,2025-10-05,view,CS,Data Science Intro
+1047,2025-09-06,download,History,World History
+1039,2025-10-05,download,Physics,Mechanics
+1032,2025-12-05,login,Math,
+1005,2025-10-11,view,Physics,General Physics
+1018,2025-11-16,view,Physics,Mechanics
+1006,2025-11-19,login,CS,
+1034,2025-11-22,view,Physics,Mechanics
+1031,2025-11-19,view,CS,Data Science Intro
+1036,2025-11-09,view,Physics,General Physics
+1047,2025-12-15,login,Math,
+1088,2025-10-28,view,Physics,Mechanics
+1015,2025-11-15,login,CS,
+1077,2025-11-12,login,CS,
+1060,2025-09-10,login,CS,
+1015,2025-09-09,view,CS,Algorithms
+1094,2025-11-12,download,Physics,General Physics
+1088,2025-12-24,login,CS,
+1090,2025-09-19,search,History,
+1092,2025-11-25,view,CS,Data Science Intro
+1080,2025-10-26,download,CS,Python Basics
+1034,2025-10-01,view,Physics,General Physics
+1007,2025-10-19,search,History,
+1047,2025-10-14,view,Physics,Mechanics
+1047,2025-12-01,view,CS,Algorithms
+1085,2025-09-13,download,Math,Linear Algebra
+1033,2025-11-17,login,History,
+1007,2025-10-04,view,History,History of Ukraine
+1055,2025-09-07,login,Physics,
+1078,2025-10-10,login,Math,
+1057,2025-11-30,login,Math,
+1005,2025-10-12,login,CS,
+1032,2025-11-27,download,CS,Algorithms
+1007,2025-09-29,view,Physics,Mechanics
